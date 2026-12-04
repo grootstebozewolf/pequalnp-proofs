@@ -557,3 +557,195 @@ Status vocabulary, one per cell: V (explicit μ over ℚ, sympy-expanded, every 
 - UNCHANGED: LS(3,5) = 5 open; L_gct_219 open; no counterexample found.
 
 - R10 final snapshot (runs killed 25 Nov 08:2x Manila / 01:2x CET; box clock jumped so 150 s caps were not honoured): whole-cell fibre empty over ℚ (E) for 18 of 69 positive-dim cells: (8, 9, 10, 11), (4, 8, 10, 11), (5, 8, 9, 11), (6, 8, 9, 10), (5, 8, 9, 10), (4, 5, 10, 11), (4, 6, 9, 11), (4, 7, 9, 10), (5, 6, 8, 11), (5, 7, 8, 10), (6, 7, 8, 9), (4, 5, 9, 11), (4, 6, 8, 11), (4, 6, 9, 10), (4, 7, 8, 10), (5, 6, 8, 10), (5, 7, 8, 9), (4, 5, 9, 10). Timed out/killed: (4, 8, 9, 11), (4, 8, 9, 10), (2, 8, 9, 11), (3, 8, 9, 10), (0, 8, 10, 11), (1, 8, 9, 11), (2, 8, 9, 10), (0, 8, 9, 11), (1, 8, 9, 10), (4, 5, 8, 11). akslice: 31 cells sampled, no non-empty sample fibre.
+
+## Round 11 (go 08:55 Manila / 01:55 CET; steering 09:14, 09:53) — elimination tree / constant-pivot substitution prototype (r11/)
+RGR. Red: r11/test_tree.py written first (r11/red.txt: ModuleNotFoundError). Green: r11/tree.py (flint nmod_mpoly mod
+P = 1073741827; EXACT=1 → fmpq_mpoly + Singular std over ℚ at leaves), r11/subonly.py (substitution only, per user 09:53).
+Generators = R7–R10 cell generators (P_k coefficients after P1 + colex minors ≤ 3, no row rank/FK), exported by r11/dump.py.
+- Constant pivot = unknown v occurring in some generator g only linearly with nonzero constant coefficient (deg_v g = 1,
+  ∂g/∂v ∈ ℚ*); v := −(g − a v)/a. Every substitution comes from a cell generator ⇒ a certificate for the reduced ideal pulls
+  back to a cell certificate. Branch (tree.py only): smallest non-constant coefficient h of a variable; cover h ≠ 0
+  (homogenised substitution, Rabinowitsch t·∏H − 1 at the leaf) ∪ {f = 0 : f | h irreducible}. That is the user's "single
+  low-degree determinant per node" with 1×1 determinants.
+- Positive controls (witness cells 3×5 d5 (0,1,2,3,5) 44 unk., 4×5 d6 (0,1,2,3,5,10) 72 unk., row and column witnesses):
+  - substitution only: never produces a constant; witness vanishes on every reduced generator (4/4). Pinned variants
+    (all but K coordinates fixed to the witness, then substitution): msolve mod 32003 NONUNIT for 355-row pin25 (13 unk.)
+    and 456-row pin30 (10 unk.); 355-col pin30 TIMEOUT 150 s; 456-col pin40 and the unpinned reduced cells: msolve segfault
+    at 1.5 GB (memory). None closed.
+  - tree with branching (DMAX 7, LEAF_U 8): 355 row/col: not closed; witness tracked through every split and its leaf
+    vanishes at the witness; but 33–41 leaves, mostly TIMEOUT/OOM (positive-dimensional leaves) → branches DO multiply on
+    non-empty cells. 4×5 deep/mid variants abort (flint OOM at 3 GB, expression swell in the h ≠ 0 homogenisation).
+- (2,3,5,6,7,10,11) pilot (smoke test only, user runs it over ℚ): tree mod p closes, 3 leaves / 6 nodes, max leaf 31 unk., M_p.
+- **(1,2,5,7,10,11,15)** (T cell, lift OOM in R7): substitution 54 → 31 unknowns (23 eliminations), 4197 → 1129 gens.
+  msolve mod 32003 on the reduced ideal: UNIT (M_p; cell already T). Tree mod P: 2 leaves (1 split), both UNIT ≤ 0.3 s.
+  Std over ℚ of the reduced ideal: see final line below.
+- Source-built msolve (0ae16f2) mod 32003 after substitution:
+  (1,2,3,6,7,10,15): 61 → 54 unk. (7 elims), 1917 → 1061 gens: UNIT (M_p; was M_p).
+  (0,2,5,6,10,11,15): 56 → 37 unk., 4265 → 1201 gens; (0,1,5,6,10,11,15): 57 → 39 unk., 4349 → 1221 gens:
+  segfault (memory) at 2.5 GB; rerun at 3.5 GB see below.
+- Lean reflection data format: sketch in r11/lean_format.md (not built).
+- Ledger R11: no level changes yet unless stated below. Mod-p results stay open (M_p). Branching tree: risk realised on
+  non-empty (control) cells; on the two empty cells tried, substitution alone did almost all the work (0–1 splits).
+- Update: (0,2,5,6,10,11,15) and (0,1,5,6,10,11,15) msolve on the reduced ideal also segfaults at 3.5 GB. Tree mod p (LEAF_U 30, DMAX 7):
+  (0,2,5,6,10,11,15): CLOSED mod P = 1073741827 and mod P = 2147483629, 15 leaves / 39 nodes, max leaf 31 unk., ≤ 2.3 s, ≤ 518 MB
+  per leaf → O → **M_p** (not proof). (0,1,5,6,10,11,15): 10 UNIT, 5 leaf OOM (1.5 GB), 1 node cap → stays O.
+- T cell std over ℚ of the reduced ideal (31 unk., 1129 gens, 3.5 GB, timeout 3000 s): running at report time
+  (r11/red_457_1-2-5-7-10-11-15.std.out). No level change for the T cell yet.
+- Status changes R11: 4×5 (0,2,5,6,10,11,15) O → M_p. Counts 4×5: V 8, E 37, T 1, M_p 8, O 26. 3×5 unchanged.
+
+### R11b: linear_combination capacity benchmark (r11/lc_bench/, 26 Nov, Lean v4.36.0 + Mathlib from pequalnp-proofs/lean, read-only)
+Generator-form standalone `example (vars : ℂ) (h_i : g_i = 0) : (1:ℂ) = 0 := by linear_combination Σ c_i * h_i`, heartbeats via
+IO.getNumHeartbeats around the command (Elab.async false), units = maxHeartbeats units (default limit 200000). Mathlib import
+alone ≈ 4–5 s wall, ≈ 6.0 GB RSS (so the 4 GB cap cannot apply to Lean+Mathlib). Results in r11/lc_bench/summary.json:
+ 3x3 33_21 (9 v, 3 gens, 3 terms) 315 kHB 0.04 s | 33_0 (16 v, 16 gens, 16 t) 3.3k 0.25 s | 33_4 (12 v, 19 g, 64 t) 6.2k 0.5 s |
+ 33_22 (9 v, 11 g, 117 t, deg 4) 6.9k 0.6 s | 33_6 (13 v, 14 g, 197 t) 10.7k 0.9 s | 33_15 (13 v, 18 g, 477 t, deg 4) 26k 2.7 s
+ 4x5 (24–27 v, 31 g, 107–142 t, deg ≤ 2) 4–6k, ≤ 0.6 s | 3x5 0-3-4-5-6-7 (30 v, 30 g, 300 t) 16k 1.5 s |
+ 3x5 1-2-3-6-7-10 (34 v, 49 g, 1219 t, deg 4, 27 KB) 72k 8.4 s | 3x5 0-2-5-6-10-11 (21 v, 26 g, 1436 t, deg 5, 34 KB) 108k 14 s |
+ 3x5 0-1-3-6-7-10 (28 v, 37 g, 3302 t, deg 7, 96 KB) needs maxRecDepth; 347k HB (> default 200k) 60 s, 8.6 GB RSS |
+ 3x5 0-1-5-6-10-11 (30 v, 36 g, 16148 t, 396 KB) > 60 s (timeout).
+In-file 3x3 μ-form cell lemmas (lean5/Level3x3d4.lean): cell 32 whole file 7 s; cell 15 (lc 1334 terms, 191 KB) 53 s.
+Verdict: linear_combination is fine up to ~1.5k cofactor terms (< 15 s, < 110k HB); ~3k terms is the practical ceiling
+(needs maxHeartbeats/maxRecDepth raised, ~1 min, +2.5 GB); ≥ ~10k terms → reflection. Cost tracks cofactor terms/degree,
+not #generators or #vars.
+
+## Round 12 (2026-11-26, Manila) — vJ219 filter, O-cell sweep under 3.5 GB caps
+
+**Origin check (read-only clone /tmp/pnp-check).** The user's R12 work is on `origin/claude/vigilant-bell-zu78zl`: census of the 35 O/M_p/T 4x5 cells at 32003
+(Singular substitution + msolve, 7 GB, 1800 s; commit 340f96b): 10 unit, 19 OOM, 3 timeouts, 3 without a substitution result, no non-unit cell;
+OOM retries at 13 GB (6c6dc95) still OOM for (1,2,3,6,7,8,10), (0,2,3,4,5,6,10), (0,1,2,3,6,10,15); then lift/Macaulay work on (1,2,5,7,10,11,15)
+(912bf63, 3760dc4, c5fd953: no degree-4 certificate on the 85-generator support) and r13 core-slice/215 map. vJ219 itself is a3e6954 on
+`origin/claude/funny-ptolemy-wm1ixh`. Copies: r12/user_census_32003.jsonl, r12/user_retry_oom.jsonl.
+
+**vJ219 filter (r12/vj_filter.py → vj_filter.json).** Exact fact: with RREF rows, rows whose pivot lies outside matrix row i are independent on the
+outside-row-i part, so u_i ≤ #pivots in row i; for i = 3 (positions 15..19) u_3 = #pivots in row 3 exactly. Sufficient closure test: ≥ 4 rows with
+pivot in row i whose every entry outside row i is identically 0 under the degree-1 colex minors (forced-zero coordinates / forced-zero P1 entries).
+Result: **0 of 80 cells closed.** 62 cells have ≤ 3 pivots in every row (vJ219 can never apply). 18 cells have 4–5 pivots in one row — always row 0
+(colex-min form), whose rows carry free entries in rows 1–3, so no row is forced into V_0: 8 E, 9 O, 1 M_p (1,2,3,4,6,7,10). Positive test
+S=(0,1,5,15,16,17,18) is detected (4 rows in V_3). Within those 18 cells vJ219 only removes the sublocus u_0 ≥ 4 (rank of the rows-1..3 block ≤ 3).
+
+**O cells (3.5 GB, 90 s msolve).** Not repeated: plain 32003 census (user did it at 2x our memory and 20x our time).
+- (1,2,3,6,7,10,15) [M_p]: 61→54 u; msolve unit at 32003 AND 1073741789 (3 s each). Singular std over Q: timeout 120 s → stays M_p (2 primes).
+- (0,1,5,6,10,11,15): 57→39 u, 1221 gens; OOM at 3.5 GB at both primes. (2,3,4,5,6,10,11): 64→58 u, 944→720 gens; OOM both primes.
+  (0,1,3,5,7,10,11): 68→56 u, 1465→731 gens; OOM at 32003, timeout at 1073741789. All stay O (user census: unit mod 32003 at 7 GB).
+- Tree fallback: Python under 3 GB → FLINT allocation failure in < 25 s on the first 6 cells tried; (1,2,3,5,6,10,15) at 4 GB reaches the 60-node cap
+  at depth 7 with leaves still at 51 unknowns (63 start) and hits the 110 s wall. The remaining 16 tree runs were stopped as futile at this cap.
+- No non-unit result anywhere: no counterexample candidate.
+**Exact promotion:** no M_p cell has ≤ 24 reduced unknowns (smallest 33), nothing promoted.
+**Counts unchanged:** 4x5 V 8, E 37, T 1, M_p 8, O 26 (r12/status12.json).
+
+## Round 13 (2026-11-26, Manila) — structural track: L-gct-215 case tree at dim 7; chosen case MidCase-u3 (lT) → QEX
+
+**Map / zero overlap.** `L_gct_215.lean` (7559 lines; read-only in the main checkout, untouched): `aDe` splits a dim-8 level
+L into vJ (`aEn`), MidCase = u∈{2,3} (`aGj` = `uR rG pZ sV`; `sV : lT` is the u=3 branch, `uR` reduces u=2 to it through the
+mI machinery around l.1792–2210), mI (`aCb`) + eI (`vV`/`aEw`, needs `aEv`, `aDh`), HighPair (`aFy` = `yG nI4 nI5 nI6`), vK (`aGe`).
+User: vJ219 proved (PR #1 open, `claude/funny-ptolemy-wm1ixh`, a3e6954 + review fixes d2d7e85); `vigilant-bell` has only the
+215 case map (2346210) and a core-slice probe (4f8679e); nothing claimed for MidCase/mI/eI/HighPair/vK. Picked MidCase-u3.
+
+**Sharpness (all at dim 6; only the first is exact).**
+- u=(3,0,0,0): EXACT 6-dim level space `L = {row 0: Σ=0, t(0,2)=0} ⊕ {column 2 with column sum 0}` (r13/wit_u3.py: sympy checks
+  perm(J+t)−120 ≡ 0, dim 6, u=(3,0,0,0), pair ranks 01/02/03=5, others 2). So lT is exactly the step 6→7.
+- Numerical only (r13/lsearch.py, probe_u*.py; real LM, residual at generic points, fresh-point check): 6-dim level spaces with
+  u=(2,0,0,0) (rms ~1e-9), u=(0,1,0,0), u=0 with a pair rank 6 (=dim, HighPair analogue), u=0 with all pair ranks ≤ 6 (vK).
+  Controls: full 6-dim found (rms 1e-11); full 7-dim not found (rms 0.67); equal-column (vI) 5-dim found, 6-dim not (20 restarts).
+  ⇒ every case of the tree is sharp at 6 (numerically); none has slack that a cheaper bound could use. eI at dim 6 looks true.
+
+**Reduction of lT7 (exact algebra).** u L 0 = 3 ⇒ L ⊓ V_0 = U_η = {w : Σw = 0, η·w = 0} (η non-constant, normalised
+η = (0,1,η2,η3,η4) after a column permutation and an affine change). π_{rows1..3} : L → C^{3×5} has kernel U_η, image X of dim 4.
+perm is linear in row 0, so for x ∈ X: G3vec(1+x) ∈ span(1,η) — homogeneous parts separately: column sums c(x), Q2vec(x),
+G3vec(x) ∈ span(1,η); and the row-0 part r(x) matters only through Σr = −T(x) (forced in degree 1) and ρ(x) = η·r (a free
+linear form). So lT7 ⇔ no (η, X ∈ Gr(4,15), ρ ∈ X*) satisfying those identities. r13/lt7_sys.py writes one affine chart.
+
+**Computation (fail fast).** η = e_1 (type (4,1), the witness type), dim 7: two charts, 48→36 unknowns, 167→155 gens after
+constant-pivot substitution; msolve TIMEOUT 90 s at 32003 and 1073741789 (3.5 GB) on both. Dim-6 controls (39→30 u) also TIMEOUT
+(positive-dimensional, did not close — as required). Full coverage would need ~1365 X-charts × 6 η value-partition types
+(5 of them with continuous η). ⇒ **QEX**: brute-force charts are cell-sized (36+ unknowns); no Lean attempted.
+What would unblock: a vJ-style linear collapse — use c(X) ⊂ span(1,η) (rank ≤ 2) to split X = X0 ⊕ (≤2), X0 with zero column
+sums, move X0 to ω-coordinates as in `vN`, and split on η's value partition; target ≤ 6 unknowns per chart like vJ219.
+
+
+## Rounds 14–18 (2026-11-27–28, Manila) — Subcase A 838/840 E; B 40/40 M_p; C 103/180 E, 0 NONUNIT
+
+Round 14 built the 4 × C(10,4) = 840-chart atlas of MidCase u=3, Subcase A (dim X_0 = 4) and showed every chart is UNIT at two primes. Round 15 / 15b / 15c closed 838 of them over ℚ (702 by constant-pivot substitution, 127 by `std`, plus later `modStd` / variable-splitting closures) and verified 817 exact ℚ cofactor certificates. Two charts remain open (`ab_m1_p0-1-2-3`, `ab_m2_p0-1-2-3`). Round 15d closed `ab_m1_p0-1-2-3`/`nz_z0_nz` (string-level locator + 31-gen support, modStd UNIT 112 s) and all of `ab_m2_p0-1-2-3`/`nz_nz_nz` except the specialised 25-gen leaf B=0 ∧ C=0. Round 15e split that 25-gen leaf on the shared cofactor F and on (m3_4+1), (m3_5−m3_7), (m0_4+1), (m1_4+1): eight specialised branches UNIT in 0–85 s. Round 15f closed the LC(P2,e3)=0 half of `m35z_bothnz` (UNIT 9 s) and applied further unit-lc elims (e3, e4, m1_6, m2_7); two subleaves remain (`m35z_P2nz`, `e4_bothnz`, both 180 s TO). The other remaining leaf is still `nz_nz` of the G-fixed cell (11 MB; 90 s shrink_leaf first-check not retried in 15d–15f). A post-hoc `lift` on the already-UNIT 158 KB branch `ab_m2_p0-1-2-5_nz` timed out at 90 s. `ab_m2_p0-1-2-5` was fully E-closed in 15c. Symmetry G = S_5 × ℤ/2 does not permute RREF cells and cannot transport a small closed certificate onto the open sink. Lean QED was not started. Full checkpoint, remaining leaves, coverage audit, and the next step: `gct219/r15/notes.md` and `gct219/r15/summary.json`.
+
+Round 16 (2026-11-27 19:35–20:13 Asia/Manila) split into a strictly bounded R15 closeout and Subcase B. Part 1 ran the two pre-written 300 s scripts `m35z_P2nz_elim427` and `e4_elim_e3_16_27` (both TIMEOUT `rc=124`) and the 90 s `shrink_leaf` first-check on the 11 MB `nz_nz` leaf (TIMEOUT 90.2 s, inconclusive). No new subleaf splits; Subcase A counts stay 838/840 E, 817/840 certs. Part 2 set up Subcase B (`dim X_0=3` plus a 4th vector y with nonzero column sum in `span(1,η)`) in vN / cube-root coordinates on the 40 A3 NONUNIT survivors, as the cover B1 ∪ B2. Positive control first: `wit_u3` is MODE W (`dim X_0=2`, dim 6), not a B point; the existing `Wab_m2_p2-7_fix` Groebner basis modulo 32003 has length 20, not `[1]`, so the algebra does not falsely kill the dim-6 witness. All 40 survivors are UNIT at 32003 and 1073741789 in both B1 and B2 (0 NONUNIT / TO / OOM). 24 mode-charts close immediately by constant-pivot substitution over ℚ (`1` already in the reduced ideal); 48 more close by fast Singular `std` over ℚ (typically 0–7 s); 8 mode-leaves remain `std` TIMEOUT at 15 s and 60 s but are already UNIT at both primes. Thus 72/80 mode-charts are E-closed and 35/40 survivors have both modes E-closed over ℚ. The 6 A3 TIMEOUT charts were probed as B: two B1 UNIT at 2 primes, the rest mostly 60 s TIMEOUT, plus one flint `const_pivots` OOM on `B2ab_m2_p0-1-3` (not a geometric counterexample). Subcase C (`dim X_0=2` plus two y's with `s=1` and `s=η`) is 4×C(10,2)=180 charts; MODE W remains the dim-6 control. Full write-up: `gct219/r16/notes.md` and `gct219/r16/summary.json`. `pequalnp-proofs` left clean on `main` (ahead 181; no commits).
+
+Round 17 (2026-11-28 18:21–18:59 Asia/Manila) ran Subcase C (`dim X_0=2` plus two extra vectors with `s(y1)=1` and `s(y2)=η`; 4×C(10,2)=180 charts). Positive control first: `Wab_m2_p2-7_fix` re-run at 32003 is still NONUNIT (basis length 20, 86 ms); a fresh unfixed `Wab_m2_p2-7` is also NONUNIT. C on the same chart differs from W by the extra `s=1` vector (`w1_*`, `r3`) and by specializing the remaining column sum to `η` (no `lam`). `Cab_m2_p2-7` is UNIT at both primes; that is not a false kill of `wit_u3`. All 180 C charts were generated and given a first pass (easy-first, 15 s msolve after an early 60 s TIMEOUT on `Cab_m1_p0-1`): **41 CONST_Q**, **86 UNIT at both primes**, **18 msolve TIMEOUT**, **35 subonly/flint OOM** under the 4 GiB cap, **0 NONUNIT**. Fast `std` over ℚ on 55 of the 86 UNIT_2P leaves gave 49 UNIT (typically 0–2 s) and 6 TIMEOUT at 15 s; 31 UNIT_2P leaves were not yet attempted. E-closed over ℚ: **90/180** (41 subst + 49 `std`). The 8 Subcase B `std`-TO mode-leaves were not retried. MidCase u=3 remains `qed=false` (A 838/840 E with 2 open leaves; B 40/40 M_p and 35/40 both modes E-closed; C 90/180 E, 0 NONUNIT, unsettled TO/OOM). Full write-up: `gct219/r17/notes.md` and `gct219/r17/summary.json`. `pequalnp-proofs` left clean on `main` (ahead 181; no commits).
+
+Round 18 (2026-11-28 19:01–19:39 Asia/Manila) continued Subcase C from the R17 leftovers (artifacts in `gct219/r18/`). The 31 UNIT_2P charts not yet `std`'d: 15 s gave 10 UNIT and 21 TIMEOUT; a 60 s follow-up on 15 of the 27 `std` TOs added 1 UNIT (`Cab_m4_p0-6`, 38 s) and 14 TIMEOUT (12 not reached). The 35 flint `const_pivots` OOMs were all retried on unreduced gens: 16 UNIT at both primes, 19 TIMEOUT at 15 s, 0 NONUNIT, 0 OOM left; unreduced `std` then closed 2 of those 16 over ℚ. Five of the 17 reduced 15 s msolve TOs were retried at 60 s and still TIMED OUT (`Cab_m1_p0-1` already a 60 s TO in R17). No Subcase B retries. Subcase C is now **103/180 E** (41 subst + 60 reduced `std` + 2 unreduced `std`), 102 UNIT at 2 primes, 0 NONUNIT, 37 msolve TIMEOUT, 0 OOM. MidCase u=3 remains `qed=false`. Full write-up: `gct219/r18/notes.md` and `gct219/r18/summary.json`. `pequalnp-proofs` left clean on `main` (ahead 181; no commits).
+
+## R19 (2026-11-29)
+C 111/180 E, 36 M_p-only, 33 unresolved (25 ms60 timeouts, 2 msolve segfaults, 6 prior hard), 0 NONUNIT. B 74/80 mode-charts E, 35/40 both modes. qed=false.
+- R20 12:41 (Asia/Manila): factor-split driver closes B2ab_m1_p0-3-6, B2ab_m1_p1-3-5, B2ab_m1_p2-3-5 → B 77/80 mode-charts, 38/40 both-modes. C split batch running. No NONUNIT on dim-7.
+
+- R20 final (13:00 Manila, compiled from logs after executor interruption): C 115/180 E (+4 via factor split: m1_p5-9, m3_p0-6, m3_p1-4, m3_p2-4), 32 M_p-only, 33 unresolved, 0 NONUNIT; 19/36 M_p charts split-tried (15 OPEN on budget), 50 charts skipped at deadline. B 77/80 mode-charts, 38/40 both modes; open B1/B2 ab_m1_p1-2-5, B2 ab_m1_p0-2-6. Segfault pair: char-p std 120 s TIMEOUT. qed=false.
+- R21 17:25 (Asia/Manila): split batch launched on 50 R20-skipped + 15 retries; W control still NONUNIT/OPEN.
+- R21 17:44 (Asia/Manila): fixed split driver closed 6/17 skipped M_p-only C charts (C 121/180 E so far); W control OPEN/NONUNIT.
+- R21 (2026-11-30): C 121/180 E, 26 Mp-only, 33 unresolved; B 77/80; A 838/840; U_P cover prototyped (B1ab_m1_p1-2-5 Z piece E); no NONUNIT; qed=false.
+- R22 23:49 (Asia/Manila): B1ab_m1_p1-2-5 closed E via U_P 1-swap cover (m1_4=0 | U_{1,4,5}) + factor split; last leaf modStd UNIT/Q 587 s. B 78/80 mode-charts.
+- R22 (2026-12-01): B 78/80 (B1ab_m1_p1-2-5 E via U_P cover, r12 UNIT/Q 587s); C 121/180; A 838/840 (nz_nz leaves UNIT mod 2p only); no NONUNIT; qed=false.
+- R23 08:40 (Asia/Manila): NOTE modStd UNIT is not an exact Q proof (final test vacuous for G={1}, inhomogeneous); recommend E_modStd vs E_exact audit. Lanes running.
+- R23 (2026-12-01): CAVEAT modStd UNIT != proof over Q; prior E counts need exact audit (std/Q or cofactors). No new closures; B2ab_m1_p1-2-5 U_P Z E_modStd, NZ open; nz_nz TO; qed=false.
+- R24 10:47 (Asia/Manila): exactness audit started (33 modStd-only charts; 65 leaves). W std/Q NONUNIT size 20. audit_list.json written first.
+- R24 (2026-12-02): exactness audit of 33 modStd-only charts. 18 upgraded to exact std/Q (A 832/840, B 75/80, C 115/180 exact E). 15 remain E_modStd. 0 NONUNIT. W stays NONUNIT. qed=false.
+- R25 12:10 (Asia/Manila): exact std/Q upgrade attempt on the 15 E_modStd charts started (2 lanes, 1800s caps, DEADLINE 15:09). W std/Q NONUNIT 20.
+- R25 (2026-12-02 12:09–15:10 Asia/Manila): longer std/Q on the 15 E_modStd charts. One upgrade: B1ab_m1_p0-2-6 UNIT_Q in 2031 s (unsplit) → B 76/80 exact. A 832/840 and C 115/180 unchanged. 14 charts remain E_modStd (5 finished ERR14; ab_m2_p0-1-2-5 has an ERR14 leaf and a TIMEOUT leaf; 1 deadline-kill; 6 unreached). ERR14 = omalloc OOM under the 3 GiB cap, confirmed. W NONUNIT. qed=false.
+- R26 15:17 (Asia/Manila): memory-lean exact std/Q driver (slimgb, notBuckets, sound simplify+interred, no redSB); 3 GiB cap unchanged; DEADLINE 18:17. Validation on W and a known UNIT_Q first, then retry R25 OOM leaves.
+- R26 (2026-12-02 15:17–18:05 Asia/Manila): memory-lean slimgb/Q (simplify+interred, notBuckets, no redSB) under the same 3 GiB cap. 9 of 14 remaining E_modStd charts upgraded to exact E → A 837/840, B 77/80, C 118/180. Five remain E_modStd (3 TIMEOUT without OOM, including r12 at 2.01 GiB; 2 still ERR14 OOM: Cab_m4_p2-3, Cab_m1_p3-4). W NONUNIT size 20. qed=false.
+- R27 10:54 (Asia/Manila): open A/B leftover leaves first, then longer exact slimgb/Q on the four R26 non-OOM timeouts; same 3 GiB cap; DEADLINE 16:51. W smoke check, then two lanes.
+- R27 (2026-12-03 10:55–18:12 Asia/Manila): same memory-lean slimgb/Q under the 3 GiB cap. One chart-level upgrade: B2ab_m1_p0-2-6 unsplit UNIT_Q in 10 s → B 78/80 exact. A 837/840 and C 118/180 unchanged. Open A nz_nz r00/r10 and several B2 p1-2-5 U_P leaves are now exact, but their charts still have TIMEOUT/ERR14 leaves. m36z (R26 TIMEOUT) is UNIT_Q in 7015 s; sibling m36nz_elim timed out at ~2.70 GiB without OOM, so ab_m2_p0-1-2-5 stays E_modStd. B1 NZ r12 SKIPPED_DEADLINE. Cab_m3_p1-4_r11 TIMEOUT without OOM. W NONUNIT size 20. qed=false.
+- R28 (2026-12-04 05:38–07:14 Europe/Amsterdam): exact lean slimgb/Q on seven small unreduced C sources (full unsplit charts) plus B1 NZ r12 after r0=r2=0 substitution; same 3 GiB cap. Five chart-level upgrades, all former Mp_only: Cab_m2_p0-8, Cab_m3_p3-5, Cab_m1_p4-5, Cab_m1_p2-6, Cab_m1_p2-4 → C 123/180 exact. Cab_m3_p2-3 and Cab_m2_p2-4 TIMEOUT without OOM (stay Mp_only). B1 NZ r12 subst TIMEOUT 4086 s / 2.73 GiB, no OOM → B 78/80 unchanged. A 837/840 unchanged. C now 123/180 exact, 3 E_modStd, 21 Mp_only, 33 unresolved. W NONUNIT size 20. qed=false. No commit or PR.
+- t458u (2026-12-04, Europe/Amsterdam): plan rev 3 saved to gct219/plan-rev3.txt. Step 1 port audit: scratch gct219/port/Port7.lean (imports L_gct_215, chain copied as P7*, h8→h7, finrank W 6→5, aCr m 6→5).
+  MidCase7u3 proved modulo k = 6 sorries: s0/s0b in aCr (pN normalization "η 2-valued"; abstract aCr with r(4-set)=5 is false, countermodel r=|S|+1) = new residual (0); sA sV B3 (a); sB aCs a1 (b); sC1 aAk surjectivity, sC2 aAk nonzero kernel (c).
+  pN does NOT survive at dim 7. Step 2: the 62 open C charts (R27 count; 57 after R28) carry no B-case/c-class data → no collapse; m35z_P2nz r2 and e4_bothnz r11 are A leaves of ab_m2_p0-1-2-3, no sorry/c-class attached.
+  Step 4: exact 6-dim witnesses W1 (r13/wit_u3) and T2b have u=(3,0,0,0), both B4, dim W=4, rank W|_B=3<4, dim E=0, dim f(W)=1, dim(W∩ker f)=3. Details: gct219/port-audit.md.
+  Memory: Lean will not start under ulimit -v 4 GiB (thread creation fails); ran without ulimit -v. A total-RSS watchdog at 4 GiB killed Lean while loading (RssFile ≈ 6.4 GB of oleans, anon ≈ 0.2 GB); switched to a watchdog on RssAnon ≥ 4 GiB. Peak RssAnon ≈ 0.70 GB; peak VmRSS ≈ 7.1 GB (mostly file-backed).
+  No commit/push/PR. Chart system not pushed.
+- t458u step 3 checkpoint (2026-12-04 11:46 Europe/Amsterdam): resumed after interruption at ~11:43. Surviving in port/r0: derive*, cube*, family.py, family2.py, numsearch.py, rankfun*.
+  Lost (not on disk): family3–6, sysA, reduceA, fam6 outputs, incl. the msolve-over-Q "[1]" result for the column-supported family (S={2,3,4}); that result was NOT independently verified, so it is not claimed.
+  Findings so far: (i) rank-function enumeration (rankfun3/4) incl. all dO support bounds: 3-valued patterns (3,1,1) 158 and (2,2,1) 51 compatible abstract rank functions → combinatorics alone does not exclude 3-valued η.
+  (ii) Exact identities: G_j(1+x) − G_k(1+x) = Σ_rows (x_row,k − x_row,j)·Φ_otherrows(B; complement of {j,k}) (cube3.py, all degrees).
+  (iii) Scalar conditions in τ: s²: (cs0−cs1)τ + (pr − T² + T cs0)=0; s¹: (Q1−Q0)τ + (r3 − T Q0)=0; s⁰: (Gx1−Gx0)τ − T Gx0 = 0.
+  (iv) Numerical probe (evidence only) calibrated: finds the dim-6 W1 witness (fresh rms 7e-11). Dim-7 runs for (3,1,1)/(2,2,1): best fresh rms ≈ 4.6, no point.
+- t458u step 3 checkpoint (2026-12-04 ~12:15 Europe/Amsterdam): environment after interruption: port/venv gone -> recreated (sympy 1.14, numpy, scipy, python-flint 0.9).
+  msolve binary failed (missing libflint.so.19); fixed with a shim dir port/r0/flshim (symlinks into python_flint.libs). msolve 0.11.0 works again.
+  Rebuilt family6 (X supported on columns S={2,3,4}, one Schubert chart piv 2-3-4-7, eta=(0,0,1,e3,e4), row-0 section incl.): 26 unknowns, 130 gens.
+  msolve over Q: GB = [1]  (reproduced the lost result). After exact linear elimination (8 vars) and stripping (e3-1),(e4-1) factors: still [1] over Q.
+  NOT status V: msolve is a finder only; no cofactor certificate yet. Sparse modular Nullstellensatz search (cert_modp.py): no cert at D=4 (26-var), no cert at D=5 (18-var reduced);
+  stripped system D=5 timed out at 700 s. Singular not installed (apt cannot locate).
+- t458u step 3 checkpoint (2026-12-04 12:2x Europe/Amsterdam): column-supported family (X in the 3x3 block on columns S={2,3,4}):
+  7 Schubert-chart orbit representatives under S3(rows) x S3(cols of S) (126 charts) built with python-flint (family6c.py): all 7 give GB=[1] over Q in msolve
+  (peak RssAnon <= 150 MB). => No 7-dim level L whose X is supported on 3 columns, for any eta=(0,0,1,e3,e4). Finder-only (msolve), not V.
+  Structural fact (exact sympy): if x is supported on columns {2,3,4}, the cubic parts of G_j(1+x) are (per3(x), per3(x), 0, 0, 0), j=0..4.
+  Hence cubic G-vector in span(1,eta) and per3 not == 0 on X  =>  (1,1,0,0,0) in span(1,eta)  =>  eta constant on {0,1} and on {2,3,4}  =>  eta <= 2-valued.
+  So a 3-valued eta with X supported on 3 columns forces per3 == 0 on X.
+- t458u step 3 checkpoint (2026-12-04 12:3x): numerical dim-7 probes rerun, default chart, 8 restarts: (3,1,1) best fresh rms 4.66; (2,2,1) 4.68. No point (evidence only).
+  4-dim subspaces of 3x3 with per == 0 exist (3 of 7 per-vanishing charts have large GB, not unit; the other 4 hit the 4 GiB watchdog and were killed, not rerun).
+  General fact (exact sympy, all supports): cubic part C_j(x) = per(x on columns != j) satisfies, for x supported on a column set S,
+  D_S - C_j = sum_r x_rj * Phi_{bc}(S \ {j}), D_S = derangement sum over S; if j notin S and |S| = 3: C_j = D_S; if j in S, |S| = 3: C_j = 0.
+- t458u step 3 checkpoint (2026-12-04 12:36 Europe/Amsterdam): resumed after 2nd interruption (~12:33). gbmod_br.out: sympy groebner mod 32003 on the reduced branch e3=e4=1 of chart 0-1-2-3 (column-supported family): GB length 1, unit True (independent CAS from msolve; still finder-only, no cofactor certificate).
+  An elim_lin.py loop from before the interruption is still running (chart 0-1-2-3); left alone for now.
+- t458u step 3 checkpoint (2026-12-04 12:45 Europe/Amsterdam): exact checks added: cubic_indicator.py (sympy, elimination of a,b): 1_{S^c} in span(1,eta)  <=>  eta constant on S and on S^c, for every 3-set S
+  (so <= 2 values). Scalar s-expansion under 3-column support (S={2,3,4}, section r0 = (-T-tau) e_0 + tau e_2): s^0 condition = -per3(x) * (tau + T) = 0, so per3 !!= 0 on X  =>  tau = -T.
+  Column-supported family, 7 chart orbits: msolve over Q GB=[1] each (rechecked); branch e3=e4=1 of chart 0-1-2-3 also unit by sympy mod 32003. Finder-only.
+- t458u step 3 checkpoint (2026-12-04 12:50 Europe/Amsterdam): wrote port-audit.md section "Residual (0)".
+  Exact: cubic identity + indicator lemma => X supported on 3 columns and D_S !!= 0 on X => eta two-valued (sympy, cubic_support.py, cubic_indicator.py).
+  Finder-only: column-supported family 7/7 chart orbits GB=[1] over Q (msolve); no certificate. (0) classification: undetermined. k = 6.
+- t458u step 3 checkpoint (2026-12-04 12:39 Europe/Amsterdam): new dispatch: (1) Lean formalization of cubic-support lemma, (2) per3==0 case via quadratic parts / s2,s1 scalars, (3) cofactor certificate for column-supported unit ideal. Starting item 1.
+- t458u step 3 checkpoint (2026-12-04 12:49 Europe/Amsterdam): ITEM 1 DONE (status V, with caveat). port/scratch_g3/CubicSupport.lean (sha256 11367ecd...) builds sorry-free (exit 0), no native_decide; #print axioms cubic_support_identity / indicator_mem_span / cubic_support_lemma = [propext, Classical.choice, Quot.sound]. Theorem cubic_support_lemma: X set of row-triples supported on 3-column S, cubic G-vector in span(1,eta) for all t in X, D_S !!= 0 on X => eta constant on S and on S^c. Caveat: standalone file, aH (line 8) and G3 (line 178) are verbatim copies of L_gct_215 (diffed identical), because building L_gct_215 exceeds the 4 GiB anon-RSS watchdog. Peak RssAnon 312 MB. Next: item 2.
+- t458u/t459u checkpoint (2026-12-04 13:16 Europe/Amsterdam): CUBIC-SUPPORT LINE STOPPED at a clean point (redirect t459u).
+  Item 1 (Lean cubic-support lemma): DONE, status V with caveat. port/scratch_g3/CubicSupport.lean rebuilt now: exit 0, no sorry, no native_decide; #print axioms cubic_support_identity / indicator_mem_span / cubic_support_lemma = [propext, Classical.choice, Quot.sound]. Caveat: standalone file; aH (L_gct_215 line 8) and G3 (line 178) are verbatim copies (diffed identical), since building L_gct_215 exceeds the 4 GiB anon-RSS watchdog.
+  Item 2 (per3==0 within 3-column support): partial, exact sympy (port/r0/it2/).
+    * Outside-different eta position eta=(0,1,e2,e3,e4): linear G-vector in span(1,eta) => all column sums cs_j = 0 (j in S). Then quadratic G-vector in span(1,eta) <=> the three block columns are pairwise h-orthogonal, h(p,q) = 2p0q0 + p0q1 + p1q0 + 2p1q1 (nondegenerate; isotropic lines u = omega v, u = omega^2 v).
+      The variety V of such triples has dim 3 in the 6-dim cs=0 space (sympy GB leading-term dimension; msolve cross-check: 3 random hyperplanes + normalisation => [1], 2 random => nonempty; finder-only). Linear subspaces are irreducible => no 4-dim X. So the outside-different 3-column-support case is excluded at dim X = 4, WITHOUT using per3. Not V (no Lean).
+    * Outside-equal eta=(0,0,1,e3,e4): linear => cs_j = eta_j cs_2; quadratic => (Psi(S\j)-Psi(S)) = eta_j (Psi(S\2)-Psi(S)). rho-eliminant of scalar s^2, s^1 (general row-0, sig = -T): E = b_Q (Psi - T^2) + cs_2 (2 per3 - T Psi), b_Q = Psi(S\2) - Psi(S). Not yet reduced modulo the vector conditions.
+  Item 3 (cofactor certificate): not started.
+- t459u redirect (13:02): aCr rank argument exhausted (r(S)=|S|+1 satisfies its hypotheses). New order: step 3 rank-function brute force per eta type; then monotone reduction d=4..6 search; (3,1,1) reuse; d* lemma per type.
+- t459u step 3 checkpoint (2026-12-04 13:19 Europe/Amsterdam): STEP 3 (rank-function brute force per eta type), dim 7, dim W = 5. Script port/r0/step3/rank_eta.py; survivors in sols_<type>.pkl.
+  Constraints imposed: r(empty)=0, monotone, r(S+j)<=r(S)+3, submodular (sU), r([5])=5, r(4-set)=5 (m, via gJ; every column hit by U in all >=3-valued types), fJ (r(4-set)>=4), dO for EVERY exact support of a nonzero w in U_eta, iY+vZ: r(A)+r(A^c) >= 6 for every 2-set A.
+  Survivors (with iY+vZ): (3,1,1) 153 [158 without iY+vZ]; (2,2,1) 51; (2,1,1,1) 26; (1,1,1,1,1) 26.
+  Minimal survivors (pointwise order): (3,1,1) 10, (2,2,1) 11, (2,1,1,1) 10, (1,1,1,1,1) 10.
+  Family r_T, T a 3-set: r_T(S) = min(5, |S| + [S not subset of T]) (0 for empty). All 10 r_T are survivors in every type, and they are exactly the minimal survivors, except (2,2,1) which has one extra minimal: r({4})=0 (column 4 = the singleton eta value), r=2 on other singletons.
+  Every survivor dominates (pointwise >=) some r_T, except that one (2,2,1) exceptional survivor.
+  The capped countermodel min(5,|S|+1) is a survivor in every type (it is the join of all r_T).
+  The example "r{x,y}=3 on every distinct-eta pair" is NOT shared: distinct-eta pairs have r in {2,3,4} for (3,1,1) and (2,2,1) (some pairs), and r in {2,3} for (2,1,1,1), (1,1,1,1,1).
+  (3,1,1) reuse (B3): survivors realise (r{3,4}, r(B)) = (2,4) 16x, (3,3) 32x, (3,4) 105x. So r{3,4} = 3 with r(B) = 3 occurs; the 3-element supports {j,3,4} give only dO 2r <= 9, i.e. r <= 4, no improvement on r{3,4} <= 3. Combinatorially the weaker bound does not finish B3.
