@@ -749,3 +749,572 @@ C 111/180 E, 36 M_p-only, 33 unresolved (25 ms60 timeouts, 2 msolve segfaults, 6
   The capped countermodel min(5,|S|+1) is a survivor in every type (it is the join of all r_T).
   The example "r{x,y}=3 on every distinct-eta pair" is NOT shared: distinct-eta pairs have r in {2,3,4} for (3,1,1) and (2,2,1) (some pairs), and r in {2,3} for (2,1,1,1), (1,1,1,1,1).
   (3,1,1) reuse (B3): survivors realise (r{3,4}, r(B)) = (2,4) 16x, (3,3) 32x, (3,4) 105x. So r{3,4} = 3 with r(B) = 3 occurs; the 3-element supports {j,3,4} give only dO 2r <= 9, i.e. r <= 4, no improvement on r{3,4} <= 3. Combinatorially the weaker bound does not finish B3.
+
+- Monotone-reduction checkpoint (2026-12-04 15:00 Europe/Amsterdam), t459u/t461u item 1 (d* per eta type). Scripts: port/r0/mono/.
+  Setup: row i = 0 distinguished. U_eta = {row-0 vectors w : sum w = 0, eta.w = 0}, dim 3. L_d = U_eta + span(v_1..v_{d-3}), extras taken modulo U_eta; u_0 = 3 iff the bottom (rows 1..3) parts of the extras are independent.
+  Column spaces: K_j := {matrices supported on column j, rows 1..3 only, with column sum 0}, dim 2. C_j := {supported on column j, column sum 0 over all 4 rows}, dim 3.
+  EXACT (sympy over QQ(lambda), all 4 types, all 5 columns j):
+   (a) d=4: L = U_eta + span(v), v in K_j nonzero, is level, dim 4, u_0 = 3.  [exact_d4c.py]  => 3-valued eta exists at d=4. Status E.
+   (b) d=5: L = U_eta + K_j is level, dim 5, u_0 = 3.  [exact_col.py]  => 3-valued eta exists at d=5. Status E. (Positive controls for d=4 and d=5, as requested.)
+   (c) d=6 column-type: U_eta + C_j is level iff (c0+c1+c2) = 0, i.e. only the bottom-only part; it gives dim 5, not 6, for all 4 types.  [exact_d6f.py]
+       Calibration on 2-valued types [calib_w1.py]: for (4,1) (W1's eta = e_2), U + C_2 IS level (this is W1, dim 6); for other columns and for (3,2) it is not. The encoding accepts W1 where applicable.
+   (d) d=6, three extras each supported on rows 1..3 of one of three distinct columns: unit ideal in all 8 charts per column triple, all 4 types [exact_d6e.py].
+   (e) d=6, three extras with bottoms in K_{j1} + K_{j2} (two columns): unit ideal, all 10 column pairs, (3,1,1) [excl.py].
+   (f) d=6 equal-rows ansatz (each bottom = 1_rows tensor w_m): unit ideal, (3,1,1) [ansatz2.py].
+   (g) 5->6 extension of the column-type L5 = U_eta + K_{j*}: restrict w to the 8-dim space cut by the linear conditions; one Rabinowitsch y*(sum h_i bot_i)*etad - 1 covers "bottom of w outside K" and eta-genericity.
+       Unit ideal for all 5 columns j*: (3,1,1), (2,2,1) [ext6i.py]; (2,1,1,1) columns 0,1,2 done, 3,4 running. So the column-type d=5 does NOT extend to d=6 (exact, QQ). This does NOT exclude d=6 spaces that contain no K_j.
+  NUMERICS (evidence only, and partly invalid):
+   - numsearch.py (d=4, coefficient extraction by Vandermonde on 5 nodes in c and 4 values of s): candidates for all 4 types, independent fresh-sample max|perm-120| ~ 1e-12. Consistent with exact (a), but the candidates are not column-type (their bottoms use several columns); not lifted to exact points.
+   - numgen.py first version (ng5_a.out, ng6_a.out): sampled only ~30 random points, fewer than the number of monomials, so its "residual ~1e-13" is meaningless. Fresh-sample check: max|perm-120| = 6.9 (d=5) and 503.6 (d=6). INVALID, discarded.
+   - numgen.py with unisolvent tensor grid, d=6 seeded by column d=5 (ng6_seed.out): best residual 0.56, no d=6 point found. Weak evidence only.
+  msolve: the gauged general d=4 system (20 unknowns) and reduced fit systems were killed by memory (6 GB anon RSS) -> no msolve verdict on general d=4/d=6.
+  Conclusion item 1 so far: for all 4 types, 3-valued eta exists at d = 3, 4, 5 (E). d=6 is open for all 4 types. Hence d* >= 6 for every type; d* = 6 iff no level L_6 exists.
+
+- Checkpoint (2026-12-04 16:12 Europe/Amsterdam), t461u (a) 5->6 column-type extension, (b) general d=6 mod p, (c) overlap count. Scripts: port/r0/mono/, port/r0/overlap/. 4 GiB anon-RSS watchdog (memwatch.sh) enforced.
+  (a) 5->6 extension of column-type L5 = U_eta + K_{j*}:
+      (3,1,1), (2,2,1): unit ideal, all 5 columns [ext6i.py] (done earlier).
+      (2,1,1,1): unit ideal, columns 3 and 4 [ext6i_2111b.out] -> all 5 columns done. Exact QQ Groebner (sympy), no cofactor certificate: E.
+      (1,1,1,1,1): sympy QQ Groebner killed by 4 GiB watchdog at 15:52 (anon RSS 4.29 GB) [ext6i_11111b.mem]. Restricted-condition listing ext6h also slow (stopped to respect 2-job limit). flint rewrite ext6k.py running (j*=2), no output yet. OPEN.
+  (b) General d=6, type (3,1,1): d6sys.py builds the gauged system: GL(3) gauge on extras (3x3 pivot minor of bottoms = I), exact linear conditions (sigma = al + be eta; row-0 part a_m on (ja,jb)), eta-genericity Rabinowitsch.
+      32 unknowns, 80 generators, maxdeg 5 [d6_311_p1.ms]. S5 is finite and the permanent has no column-scaling symmetry fixing J, so no further continuous gauge was found; ~17 unknowns not reached.
+      msolve -g 1 mod 32003: killed by 4 GiB watchdog at 16:04 (anon RSS 4.21 GB), no output. No M_p verdict.
+      Structure: the 3 row-0 parameters a_m occur linearly; in the c-degree-2, s-degree-0 conditions their coefficient matrix is
+        [[0,0,6be2],[0,6be2,6be1],[0,6be1,0],[6be2,0,6be0],[6be1,6be0,0],[6be0,0,0]].
+      Chart be0 != 0 (rows c0^2, c0 c1, c0 c2; minor -216 be0^3): a eliminated -> 28 unknowns, 76 generators, but generators are huge (5 MB pickle). Not run.
+      Bottom-cubic numerical point (botnum_(3,1,1).npy): bottoms independent (sv 4.16, 2.67, 1.37), middle bottom row = 0, residual 6.7e-15. Necessary condition only; evidence.
+  (c) Overlaps (dim 7, dim W = 5), port/r0/overlap/sfamily.py, overlap.py, inter.py, inter3.py:
+      S-family = 3-sets S with A = S^c a 2-set where r(A) <= 3 is forced by [C] equal-eta pair, [dL] (dim-7 m: r(4-set)=5), or [dO] 2-set U-support.
+        (3,1,1): A in {01, 02, 12, 34} -> 4 sets;  S = {234, 134, 034, 012}.
+        (2,2,1): A in {01, 04, 14, 23, 24, 34} -> 6 sets.
+        (2,1,1,1), (1,1,1,1,1): all 10 pairs.
+      Sum over family of dim X_S = sum (5 - r(A)), over step-3 survivors: (3,1,1) 8..11; (2,2,1) 12..16; (2,1,1,1) and (1,1,1,1,1) 20..23. All > dim W = 5, so overlaps are forced.
+      Pairwise: X_S cap X_S' = W cap ker aK(A u A'). |A u A'| = 4: r = 5 forced -> intersection 0 (1-column S cap S').
+        |A u A'| = 3: dim intersection in [1, 2] over survivors (2-column S cap S').
+      CAVEAT: v in ker aK(A), |A| = 2 means the CENTRED columns aA on A vanish, i.e. the raw columns of A are equal (both = half row sum), not zero.
+        Numerical check [twocol.py, twocol2.py]: raw cubic vector C_j of such v is NOT a multiple of 1_A; only the centred matrix has cubic vector = multiple of 1_A.
+        The level condition is on the raw permanent, so "cubic lemma forces D_S = 0 on X_S" does not apply verbatim. Gap, status O.
+
+- Checkpoint (2026-12-04 16:33 Europe/Amsterdam), t462 (1) centred/raw gap, (2) d=6 split. Scripts: port/r0/centred/, port/r0/mono/d6sys2.py.
+  (1) x in W cap ker aK(A), A = {p,q}, S = A^c.  Exact (sympy): aA_{r,p} = aA_{r,q} = 0  <=>  raw x_{r,p} = x_{r,q} =: u_r AND sum_{k in S} x_{r,k} = 0 (each row) [centred_cond*.py].
+      Corrected cubic identity (exact sympy, polynomial identity) [decomp.py]: write y = x|_S, R_k = per[u|u|y_k], T_k = per[u|y_{S\k}] (3x3 permanents), D_S = per(y_S):
+        a in A:  G_a = D_S + sum_{k in S} T_k          (so G_p = G_q always)
+        j in S:  G_j = sum_{k in S, k != j} R_k + 2 T_j ;  with S-row-sums 0, sum_k R_k = 0, so G_j = -R_j + 2 T_j.
+      u = 0 recovers the old identity (G = D_S 1_A).
+      Consequence: eta_p != eta_q and G in span(1,eta) => G constant (b = 0). eta_p = eta_q => G|_S - G_A in span(eta|_S - eta_p).
+      Does NOT force D_S = 0 pointwise: ideal {G_j - G_A, j in S} + {z D_S - 1} on {equal A-columns, S-row-sums 0} is NOT unit (sympy QQ GB) [counter_exact.py]; numerical points with G = (-2,...,-2), D_S = 1 [counter.py, counter_exact2.py]. Status E (non-unit QQ GB) for "pointwise transfer fails".
+      Subspace version (2-dim X_S, G constant for all x in X_S, D_S not identically 0) NOT decided (numerical job output lost). O.
+  (2) d=6 (3,1,1) split: piece be0=be1=be2=0 (bottom column sums constant): 29 unknowns, 80 gens, maxdeg 4 [d6_311_be0.ms]; msolve -g 1 mod 32003 and 65521 running under 4 GiB watchdog.
+      piece chart be0 != 0 (zb*be0 - 1): 33 unknowns, 81 gens [d6_311_chart0_p1.ms], not yet run.
+      ext6k (1,1,1,1,1) j*=2 ended with empty output, no memwatch log; cause unknown (likely timeout 900 s). (1,1,1,1,1) 5->6 still open.
+
+- Checkpoint (2026-12-04 16:44 Europe/Amsterdam), t462 (1) centred/raw gap: subspace version settled; (2) d=6 split runs.
+  (1) EXACT rational counterexamples (sympy, port/r0/centred/counter_exact6.py, span2d_pt3.py), A = {3,4}, S = {0,1,2}:
+      Point x1: rows (-2,-2,4,0,0), (-2,0,2,2,2), (-2,2,0,-4,-4).  aA on A = 0, S-row-sums 0, G = (32,32,32,32,32) constant, D_S = -16 != 0.
+      Plane span(x1, x2), x2 rows (1,1,-2,0,0), (-1,0,1,1,1), (1,-1,0,2,2), rank 2, both in ker aK(A):
+        G_j(s x1 + t x2) = 4 (2s - t)^2 (2s + t) for every j;  D_S(s x1 + t x2) = -2 (2s - t)^2 (2s + t).
+      So on a 2-dim subspace of ker aK(A) the cubic G-vector is constant (hence in span(1, eta) for EVERY eta, including 3-valued) while D_S is not identically 0.
+      Conclusion: no corrected cubic identity of the form "D_S + term in common column" forces eta two-valued or D = 0 on X_S. The overlap route needs either a lower-degree (quadratic) condition or the row-0 section.
+      Corrected identity itself (exact, sympy): a in A: G_a = D_S + sum_{k in S} T_k; j in S: G_j = -R_j + 2 T_j (S-row-sums 0). Lean: statement only recorded in scratch_g3/CubicEqualColumns.lean (comment), not formalised.
+  (2) d=6 (3,1,1): piece be0 = be1 = be2 = 0 (29 unknowns, 80 gens, maxdeg 4), msolve -g 1 mod 32003 and mod 65521: both killed by 4 GiB watchdog at 16:39 (anon RSS ~4.21 GB), no output. No M_p.
+      piece be = 0 with lambda fixed to 2 (28 unknowns): msolve mod 32003 started ~16:43.
+
+- Checkpoint (2026-12-04 18:50 Europe/Amsterdam), t462s2145: repair overlap route with quadratic parts + row-0 section on X_S. Scripts: port/r0/repair/.
+  Jobs: at 18:16 no msolve/python compute job alive (lambda=2 msolve already gone, nothing to kill). d=6 msolve and item 3 paused.
+  Setup/notation: A = {p,q}, S = A^c. Bottoms in ker aK(A): raw A-columns equal (= u), S-row-sums 0. Shifted S-columns z_k = y_k - u (k in S), u = -(sum_{k in S} z_k)/3.
+  Closed forms (exact sympy, polynomial identities) [qtest.py, eqA_plane.py]:
+    G_k^(1) - G_A^(1) = -6 sigma(z_k),   G_k^(2) - G_A^(2) = 4 e2(z_k),   k in S;  G_p = G_q (all degrees).
+    Fourier coords z = m*1 + al*l1 + be*l2 (l1 = (1,om,om^2), l2 = (1,om^2,om)): sigma = 3m, e2 = 3(m^2 - al*be) [fourier.py].
+    Cone C = {sigma = e2 = 0} = L1 u L2 (two lines).
+  Step 1 (counterexample plane span(x1,x2), A = {3,4}): DIES for every non-constant eta [plane4.py]:
+    Groebner basis in fully symbolic eta of the linear (d=1) G-vector conditions = [e0-e4, e1-e4, e2-e4, e3-e4] (eta constant); same for d=2.
+    Killer: column-sum vectors sigma(x1) = (-6,0,6,-2,-2), sigma(x2) = (1,0,-1,3,3); rank[1, sigma(x1), sigma(x2)] = 3 [colsum.py].
+    Linear G-vector = 6(T*1 - sigma), so linear G-vector in span(1,eta) for all x in plane <=> sigma(plane) subset span(1,eta). Rank 3 > 2.
+    Candidate lemma (L1): if dim(span(1) + sigma(X)) >= 3 for a subspace X of bottoms, no eta satisfies the linear G-vector condition on X.
+  Step 2, case eta_p != eta_q on A (A in S-family: (3,1,1): {3,4}; (2,2,1): {0,4},{1,4},{2,4},{3,4}; (2,1,1,1): 9 pairs; (1,1,1,1,1): all 10):
+    Linear+quadratic vector conditions => sigma(z_k) = e2(z_k) = 0 for all x in X, k in S => each z_k(X) lies in ONE cone line => X is a "diagonal cone-line plane"
+      z_k(s,t) = lam_k(s,t) l_{eps_k}.
+    On diagonal planes [diag_scal.py, diag_types.py] (Rabinowitsch w * D_S-coeffs * eta-genericity - 1, exact GB over Q(om)):
+      lin+quad vector only: D_S not==0 NONEMPTY (does not force D_S = 0);
+      lin+quad + row-0 scalars (c^2,c^3,c^4, sum v = -T): EMPTY => D_S = 0  [eps (1,1,1) and (1,1,2)];
+      all vector incl. cubic (no scalars): EMPTY => D_S = 0.
+    => On the eta-differs-on-A part of the S-family, linear + quadratic G-conditions + row-0 section scalars force D_S = 0 on a 2-dim X_S (E, exact sympy GB, diagonal reduction by the cone argument).
+  Step 2, case eta_p = eta_q on A (S-family: (3,1,1): {0,1},{0,2},{1,2}; (2,2,1): {0,1},{2,3}; (2,1,1,1): {0,1}; (1,1,1,1,1): none):
+    Only the S-column k0 with eta_{k0} = eta_A is forced onto the cone (sigma(z_{k0}) = e2(z_{k0}) = 0). Other S-columns free.
+    Diagonal sub-case (all z_k on cone lines), type (3,1,1) A={0,1}: vector(all deg) + scalars + eta 3-valued AND D_S not==0: EMPTY [eqA_scal.py].
+    General (Fourier) case, chart lam = s, beta_L = t: numerical finder with Rabinowitsch penalties [eqA_num2.py]:
+      lin+quad only: residual 3e-11 with |D_S| ~ 13, |l4(l4-1)| ~ 0.8  => lin+quad alone likely do NOT force D_S = 0 (numerical evidence only).
+      lin+quad+cubic: best residual 2.5e-5, inconclusive.
+    Exact GB (Rabinowitsch) for the general equal-A case: timed out at 240-400 s (eqA_general3/4, eqA_row4, eqA_four, eqA_four5). OPEN.
+  Lean target (equal-columns version, case eta differs on A), not formalised:
+    Let A = {p,q}, S = A^c, X a 2-dim space of 3x5 bottoms with x_{r,p} = x_{r,q} = u_r and sum_{k in S} x_{r,k} = 0.
+    Assume eta_p != eta_q, and (G_j^(d)(x))_j in span(1, eta) for d = 1, 2 and all x in X, and the row-0 scalar conditions
+    (c^2, c^3, c^4) hold for a top-row section v with sum v = -T.  Then D_S = per(x|_S) vanishes identically on X.
+    Proof skeleton: differences G_k^(1) - G_A^(1) = -6 sigma(z_k), G_k^(2) - G_A^(2) = 4 e2(z_k); eta_p != eta_q + G_p = G_q => G constant across columns
+      => sigma(z_k) = e2(z_k) = 0 => z_k(X) in one cone line => diagonal cone-line normal form; then exact GB (Rabinowitsch) on the diagonal normal form.
+  Ledger (t462s2145):
+    | row | status |
+    | 3-column cubic-support lemma (Lean, scratch_g3/CubicSupport.lean) | V (standalone caveat) [off the critical path, 04:52 CET] |
+    | d* per type: 3-valued eta exists at d = 4, 5 (all 4 types) | E |
+    | d* per type: d = 6 | O (all types; (1,1,1,1,1) 5->6 also O) |
+    | overlap count sum dim X_S > 5 | E |
+    | corrected equal-columns cubic identity | E (Lean statement recorded, not formalised) |
+    | counterexample plane: cubic G constant, D_S not==0 | E [off the critical path, 04:52 CET] |
+    | step 1: plane dies under linear G-vector condition for every non-constant eta | E |
+    | eta differs on A: lin+quad+row-0 scalars => D_S = 0 on 2-dim X_S (diagonal cone-line reduction) | E [off the critical path, 04:52 CET] |
+    | eta equal on A: diagonal cone-line sub-case => D_S = 0 | E [off the critical path, 04:52 CET] |
+    | eta equal on A: general 2-plane | O |
+    | item 3 perm-pencil normal forms | paused [off the critical path, 04:52 CET] |
+
+- Checkpoint (2026-12-04 19:42 Europe/Amsterdam), continuation of 18:50 brief (interrupted ~19:40). Scripts: port/r0/repair2/.
+  (2) Cone-line reduction, Lean: port/scratch_g3/ConeLine.lean (127 lines, sha256 55eefdbc...; file mtime 19:05:34).
+      Rebuilt 19:41 with `lake env lean` (pequalnp-proofs/lean): exit 0, no errors, no sorry (only deprecation warnings).
+      #print axioms: submodule_le_of_le_sup_of_not_le, linear_image_subset_union_lines, mem_cone_lines, cone_line_reduction
+        all depend on [propext, Classical.choice, Quot.sound].
+      Caveat: standalone scratch file; the link "G-vector differences => sigma = e2 = 0" (G_k^(1)-G_A^(1) = -6 sigma(z_k),
+        G_k^(2)-G_A^(2) = 4 e2(z_k)) is an exact sympy identity, not formalised.
+  (1) eta equal on A, general 2-plane, (3,1,1) A={0,1}, S={2,3,4}, eta=(0,0,0,1,l4). Fourier coords, gauge:
+      z_2 on cone line L1 (conj. symmetry), alpha_2 = lam in {s, 0} by GL2; m_3 in {t, kappa*s} (lam=s) or {s, 0} (lam=0).
+      4 gauge cases: st = (lam=s, m3=t), scs = (lam=s, m3=kappa*s), 0s = (lam=0, m3=s), 00 = (lam=0, m3=0).
+      Rabinowitsch bug found and fixed: earlier ms_qc_*/ms0_qc_* used one w for every D_S coefficient (too strong) -> unreliable.
+      Method now: msolve -S saturation  I_qcs : (d_i * l4 (l4-1))^oo  per D_S coefficient d_i (no aux u_i), mod p = 1073741827.
+      = [1] means d_i vanishes on the solution set of quad+cubic vector + row-0 scalars (c^2,c^3,c^4, free rho) away from l4 in {0,1}.
+      Results mod p (qcs = quad+cubic vector + scalars + rho):
+        st : d_0,d_1,d_2,d_3 -> [1] [1] [1] [1]
+        scs: d_1,d_2,d_3 -> [1]; d_0: msolve -S segfault twice (no result)
+        0s : d_1 -> [1]; d_0 -> NOT unit (587 GB elements); d_2, d_3 not run
+        00 : d_0 -> NOT unit (113 GB elements); d_1,d_2,d_3 not run
+      Degeneracy check (is the non-unit locus inside "bottom image dim <= 1", i.e. all 2x2 minors of (s-part,t-part) vanish?):
+        00, d_0: all 6 minors have square in J (mod p)  => locus degenerate.
+        0s, d_0: all products of pairs among {al3_t, be3_t, al4_t, be4_t, rho_t} are in GB => t-part of bottom = 0 => degenerate
+                 (red_min2.py minor reduction running).
+      QQ (char 0) corrected Rabinowitsch with u_i: msq_qc_s_t = [1] (qc only, no scalars); msq_qc_s_cs killed by 4 GiB watchdog (4.5 GB).
+  Update 20:09 Europe/Amsterdam (same continuation):
+  Per-coefficient Rabinowitsch  w*d_i*l4(l4-1) - 1  over QQ (char 0), conditions = quad+cubic G-vector + row-0 scalars c^2,c^3,c^4 + free rho:
+    chart (lam=s, m3=t)    : d_0,d_1,d_2,d_3 = [1],[1],[1],[1]   (QQ)   -> D_S = 0 on this chart
+    chart (lam=s, m3=kap*s): d_1,d_2,d_3 = [1],[1],[1] (QQ); d_0 NOT unit (1631 leading monomials; leading ideal contains al3_t, be3_t, al4_t, be4_t, rho_t)
+    chart (lam=0, m3=s)    : d_1,d_2,d_3 = [1],[1],[1] (QQ); d_0 NOT unit (905 leading monomials; contains squares of t-coefficients)
+    chart (lam=0, m3=0)    : d_0 NOT unit (135), d_3 NOT unit (137) (QQ)
+    d_0 = s^3-coefficient of D_S; d_3 = t^3-coefficient.
+  Degeneracy (bottom image dim <= 1  <=>  all 2x2 minors of (s-part, t-part) of Fourier parameters vanish):
+    (lam=0,m3=0), QQ, d_0 and d_3: every minor has a power (1 or 2) in the Rabinowitsch GB  [red_min3.py, sympy reduction vs msolve QQ GB]
+    (lam=0,m3=0), mod p, all d_i: saturated GBs identical, minor squares in J (mod p)
+    (lam=s,m3=kap*s), mod p, d_0: reduced GB contains al3_t, be3_t, al4_t, be4_t, rho_t themselves => t-part = 0 => degenerate (mod p only)
+    (lam=0,m3=s), mod p, d_0: all products of pairs of t-coefficients are in the saturated GB => degenerate (mod p)
+    QQ versions for scs d_0 and 0s d_0: reduced GB / elimination over QQ failed (timeout 280 s or 4 GiB watchdog); bounded-degree
+      Macaulay membership (mac_member.py, flint) found no relation in degree <= 5. OPEN over QQ.
+  Saturation caveat: "satS_scs_all" (saturate by product of all d_i) is NOT a valid test for "some d_i != 0"; only per-coefficient branches count.
+  Not started: (3,1,1) A={0,2},{1,2}; (2,2,1) {01,23}; (2,1,1,1) {01}.
+
+- Checkpoint (2026-12-04 20:32 Europe/Amsterdam), continuation of 20:10 brief. Scripts: port/r0/repair2/.
+  (a) Q degeneracy checks, chart (lam=s, m3=kap*s) d_0 and chart (lam=0, m3=s) d_0  [minor_rab.py]:
+      Rabinowitsch w2*M - 1 for ONE 2x2 minor M of the (s-part, t-part) matrix of the Fourier parameters, added to the
+      branch system (I_qcs + w*d_0*l4(l4-1) - 1), over QQ, msolve -g 1.
+      The 4 minors involving the gauged column (al2 = s for scs; m3 = s for 0s) are exactly al3_t, be3_t, al4_t, be4_t.
+      Results QQ: scs d_0: minors 0..3 = [1],[1],[1],[1];  0s d_0: minors 0..3 = [1],[1],[1],[1].
+      All other minors (18 for scs, 14 for 0s) lie in the ideal (al3_t, be3_t, al4_t, be4_t) (exact substitution check).
+      => both non-unit d_0 loci are contained in the degenerate locus (bottom image dim <= 1).  E (msolve QQ, no certificate).
+      Combined with the earlier per-coefficient QQ results: for (3,1,1) A={0,1} every genuine 2-plane satisfying
+      quad+cubic vector + row-0 scalars (free rho) has D_S = 0.  E.
+  (b) Gauge z_2 -> L1 by conjugation [conj_check.py]: ungauged Fourier system, eta=(0,0,0,1,l4), A={0,1}.
+      The involution alpha_k <-> beta_k (l1 <-> l2) maps the generator set of each of: linear vector; lin+quad vector;
+      all vector incl. cubic; all vector + scalars; and D_S coefficients, to itself up to scalar (0 exceptions).
+      Coefficients of all conditions are rational (no sqrt(3)i).  Exact sympy check (generator-set equality), E.
+      Hence WLOG z_2 lies on L1: if z_2 is on L2, apply the involution.
+  (c) Symmetry between (3,1,1) equal-A pairs [equivA.py]: column permutation of {0,1,2} (all eta = 0):
+      A={0,1} -> A={0,2} (swap cols 1,2) and A={0,1} -> A={1,2} (swap cols 0,2): ungauged condition sets (33 each)
+      and D_S coefficient sets (4 each) identical after relabelling S-columns.  Exact sympy, E.
+      => results for A={0,1} transfer to {0,2} and {1,2}.
+      (2,2,1) A={0,1} vs A={2,3} [equiv221.py]: generator sets NOT equal under (0 2)(1 3) with rho -> -rho and/or l4 -> 1-l4.
+      Ideal-level comparison timed out (280 s). Not equivalent by these symmetries; treat separately.  O.
+      (2,2,1) and (2,1,1,1): quadratic vector conditions [gaugeA.py] show no S-column forced onto the cone
+      (no k in S with eta_k = eta_A), so the cone-line gauge of (3,1,1) does not apply.  O.
+  Update 20:34: chart (lam=0, m3=0), QQ per-coefficient branches d_1 (134 LM) and d_2 (136 LM): not unit; reduced GBs computed;
+    all 6 minors have a power (1 or 2) in the GB [red_min3.py] => degenerate over QQ, as for d_0, d_3.  E (sympy vs msolve QQ GB).
+    => (3,1,1) equal-A general 2-plane: all 4 gauge charts and all 4 D_S coefficients closed over QQ (either [1] or degenerate).
+
+- Ledger update (2026-12-04 20:35 Europe/Amsterdam): table below replaces the 18:50 ledger.
+  Ledger (updated 2026-12-04 20:35 Europe/Amsterdam; supersedes the 18:50 table):
+    | row | status |
+    | 3-column cubic-support lemma (Lean, scratch_g3/CubicSupport.lean) | V (standalone caveat) [off the critical path, 04:52 CET] |
+    | cone-line reduction: linear image into L1 ∪ L2 lies in one line; sigma = e2 = 0 => cone line (Lean, scratch_g3/ConeLine.lean) | V (standalone; link G-differences => sigma = e2 = 0 is sympy only) [off the critical path, 04:52 CET] |
+    | d* per type: 3-valued eta exists at d = 4, 5 (all 4 types) | E |
+    | d* per type: d = 6 | O (all types; (1,1,1,1,1) 5->6 also O) |
+    | overlap count sum dim X_S > 5 | E |
+    | corrected equal-columns cubic identity | E (Lean statement recorded, not formalised) |
+    | counterexample plane: cubic G constant, D_S not==0 | E [off the critical path, 04:52 CET] |
+    | step 1: plane dies under linear G-vector condition for every non-constant eta | E |
+    | eta differs on A: lin+quad+row-0 scalars => D_S = 0 on 2-dim X_S (diagonal cone-line reduction) | E [off the critical path, 04:52 CET] |
+    | eta equal on A: diagonal cone-line sub-case => D_S = 0 | E [off the critical path, 04:52 CET] |
+    | gauge z_2 -> L1 via alpha <-> beta (conjugation) swap, (3,1,1) A={0,1} | E (exact sympy, generator sets) |
+    | eta equal on A: general 2-plane, (3,1,1) A={0,1}: quad+cubic vector + row-0 scalars + free rho => D_S = 0 | E (msolve QQ per D_S coefficient; leftover loci degenerate over QQ) [off the critical path, 04:52 CET] |
+    | eta equal on A: general 2-plane, (3,1,1) {0,2}, {1,2} | E (exact equivalence to A={0,1} by permutation of columns 0,1,2) |
+    | eta equal on A: general 2-plane, (2,2,1) {01}, {23} | O |
+    | eta equal on A: general 2-plane, (2,1,1,1) {01} | O |
+    | item 3 perm-pencil normal forms | paused [off the critical path, 04:52 CET] |
+
+- Checkpoint (2026-12-04 20:47 Europe/Amsterdam), continuation of 20:33 brief: equal-A general plane for (2,2,1) {01}, {23}, (2,1,1,1) {01}.
+  Ledger updated 20:35 in notes.md and port-audit.md (new table supersedes 18:50).
+  Linear vector (exact, linA.py): delta_k^(1) = -18 m_k for all k in S.  Vector condition (delta_k) ∝ (eta_k - eta_A):
+    => m_k = (eta_k - eta_A) * mu,  mu a single linear form on the plane (k0 = first S-column).
+    (2,2,1) A={0,1}: m2 = m3 = mu, m4 = l4 mu.   (2,1,1,1) A={0,1}: m2 = mu, m3 = l3 mu, m4 = l4 mu.
+  Quadratic vector (exact, qstruct.py): delta_k^(2) = 12 (m_k^2 - al_k be_k) =: 12 Q_k.  Condition (Q_k) ∝ (eta_k - eta_A):
+    (2,2,1): Q2 = Q3,  Q4 = l4 Q2.  With m: al2 be2 = al3 be3 (as quadratic forms),  al4 be4 = l4 al2 be2 + l4 (l4 - 1) mu^2.
+    (2,1,1,1): Q3 = l3 Q2, Q4 = l4 Q2.
+    No S-column is forced onto the cone (no k with eta_k = eta_A).
+  Gauge: GL2 on plane: mu in {s, 0}.  (2,2,1): S-columns 2,3 both have eta = 1 (swap allowed); alpha <-> beta swap allowed.
+  Systems [branchesA.py]: (2,2,1) A={0,1}, mu = s: 34 generators, 16 vars (quad+cubic vector + scalars + rho + Rabinowitsch per d_i).
+    msolve QQ on d_0: running, anon RSS ~3.2 GB (of 4 GiB). A second job (d_1) was stopped because both together exceeded ~6 GB.
+    Initial input parse error (float "12.0") fixed by rationalising coefficients.
+
+- Checkpoint (2026-12-04 21:17 Europe/Amsterdam): equal-A pair work STOPPED at redirect t464u; no compute jobs were running (nothing to kill).
+  BUG FOUND in equal-A (2,2,1)/(2,1,1,1) inputs: systemA.py line 46 `r = sp.cancel((eta[k]-etaA)/(eta[k0]-etaA))` divided Python ints
+    (ETAS entries are Python ints), giving Float('1.0') and 1e-17 phantom terms; the mstr nsimplify(rational=True) then produced
+    16-digit bogus rationals. Affected: every (2,2,1) and (2,1,1,1) system built via systemA.raw_conditions (caches cache_221_01_*.pkl,
+    c221_*, bA_*, branchesA inputs), and the P1a d_0 "candidate point" puzzle (Rabinowitsch generator inconsistent with D_S).
+    => all earlier (2,2,1) {01}/{23} and (2,1,1,1) {01} branch results (incl. Z1/Z2 d_i = [1], Z per-minor [1], P1a not-unit) are INVALID.
+    Fixed 21:09 by wrapping in sp.sympify; fresh rebuild gives 0 Float polynomials for all six equal-A pairs. Old caches moved to
+    repair2/float_contaminated_cache/. Regenerated exact inputs ex_s_{Z1,Z2}_{0..3}.ms, ex_s_P1a_0.ms (no big integers), not run.
+    (3,1,1) inputs (brQ_*, mrQ_*, branches_rab.py, system.py) do not import systemA and have no big integers: unaffected.
+  Affine symmetry check (exact sympy): eta -> 1-eta composed with (0 2)(1 3) sends (2,2,1) eta=(0,0,1,1,l4) to (0,0,1,1,1-l4) and A={0,1} to {2,3}.
+    (2,1,1,1) eta=(0,0,1,l3,l4): the only affine map of the value line sending the eta tuple to itself (generic l3,l4) is the identity.
+  Positive control (t464u step 2), port/r0/posctl/posctl5.py, posctl5b.py, exact sympy:
+    d=5 column-type L5 = U_eta + K_{j*}, all 4 types, all 5 columns j*: perm(1+t) - 120 == 0 (level), bottom W = K_{j*} dim 2.
+    Every forced X_S = W cap ker aK(A) (A = S^c in the forced family) has dim 0.
+    D_S == 0 on W for every 3-set S; cubic G-vector on W == 0.
+    Centred shape (aA = x - rowsum/2): all 5 centred columns nonzero (centred = (x_{j*}/2)(2 e_{j*} - 1)).
+    So these d=5 controls are consistent with "3-valued eta => D_S == 0 on forced X_S" (they have D_S == 0), but give no test of
+    systems that would exclude 3-valued eta outright; perm-pencil normal forms not classified yet (paused).
+    Caveat: the user's "(dim W=3 at d=5)" does not match dim(bottom of L5) = 2; reported as bottom dim 2.
+
+- Ledger rewrite (2026-12-04 21:17 Europe/Amsterdam, t464u):
+  Ledger (residual (0) overlap route; rewritten 2026-12-04 21:17 Europe/Amsterdam per t464u; supersedes the 20:35 and 18:50 tables):
+  Reading: the Rabinowitsch branches assumed D_S not==0 AND eta 3-valued. A unit ideal there proves only the implication
+    "3-valued eta => D_S == 0 on the forced X_S" (equal-columns analogue of CubicSupport's contrapositive). These rows are NOT closures of (0).
+  Status key: V = Lean-checked; E = exact sympy over Q; T = msolve QQ / multimodular, uncertified; M_p = unit mod p; O = open.
+    | row | status |
+    | 3-column cubic-support lemma (Lean, scratch_g3/CubicSupport.lean): X supported on a 3-column set S, cubic G-vector in span(1,eta), D_S not==0 => eta constant on S and on S^c | V. Used in (0) for 3-column-supported X (contrapositive: 3-valued eta => D_S == 0 there). Standalone, not linked to L_gct_215 [off the critical path, 04:52 CET] |
+    | cone-line reduction (Lean, scratch_g3/ConeLine.lean): linear image into L1 u L2 lies in one line; sigma = e2 = 0 => cone line | V. Used in overlap-route step 2 (eta differs on A; diagonal equal-A sub-case) to reduce to diagonal cone-line planes. Link "G_k^(d) - G_A^(d) => sigma = e2 = 0" is exact sympy only [off the critical path, 04:52 CET] |
+    | d* per type: 3-valued eta exists at d = 4, 5 (all 4 types; column-type U_eta + K_j) | E |
+    | d* per type: d = 6 | O (all types; (1,1,1,1,1) 5->6 also O) |
+    | positive control (d=5 column-type U_eta + K_j, all types, all j*): every forced X_S = 0; D_S == 0 on W for every 3-set S; W = K_j* (column-supported, column sum 0 over rows 1..3) | E (exact sympy, posctl/) [off the critical path, 04:52 CET] |
+    | overlaps: a vector in X_S cap X_S' = W cap ker aK(S^c u S'^c) is centred-zero (aA = x - rowsum/2) on the |S^c u S'^c| columns S^c u S'^c. If that is 4: gJ (r(4-set) = 5 = dim W) kills it (intersection 0); fJ (r(4-set) >= 4) allows dim <= 1, does not kill it. If 3: dim intersection 1..2 over step-3 survivors | E (dimension count over step-3 survivors; killing uses gJ) |
+    | corrected equal-columns cubic identity | E (Lean statement recorded, not formalised) |
+    | counterexample plane: cubic G constant, D_S not==0 | E [off the critical path, 04:52 CET] |
+    | step 1: counterexample plane dies under linear G-vector condition for every non-constant eta | E |
+    | eta differs on A: lin+quad+row-0 scalars => [3-valued eta => D_S == 0 on 2-dim X_S] (diagonal cone-line reduction). Implication, not a closure | E (exact sympy GB over Q(om)) [off the critical path, 04:52 CET] |
+    | eta equal on A: diagonal cone-line sub-case => [3-valued eta => D_S == 0]. Implication, not a closure | E [off the critical path, 04:52 CET] |
+    | gauge z_2 -> L1 via alpha <-> beta (conjugation) swap, (3,1,1) A={0,1} | E (exact sympy, generator sets) |
+    | eta equal on A: general 2-plane, (3,1,1) A={0,1}: quad+cubic vector + row-0 scalars + free rho => [3-valued eta => D_S == 0]. Implication, not a closure | T (msolve QQ per D_S coefficient; leftover loci degenerate, per-minor Rabinowitsch msolve QQ) [off the critical path, 04:52 CET] |
+    | eta equal on A: general 2-plane, (3,1,1) {0,2}, {1,2}: same implication, by exact permutation equivalence to A={0,1} | T (equivalence E; transferred unit results msolve QQ) |
+    | eta equal on A: general 2-plane, (2,2,1) {01} @ lambda  ==  {23} @ (1 - lambda) via eta -> 1-eta and (0,1)<->(2,3) | O (stopped at redirect; float-coefficient bug in systemA linear substitution found 21:09 and fixed; earlier (2,2,1) branch results invalid until rerun) |
+    | eta equal on A: general 2-plane, (2,1,1,1) {01} | O |
+    | 3-valued eta AND D_S == 0 on every forced X_S  =>  False | O [superseded by the DECISIVE row below, 04:52 CET] |
+    | step 3(a) d=5 classification, (3,1,1): NOT every L5 is column-type; two exact non-column-type families with bottoms on a 2-column set (family 1: one line of K_p + one line of K_q; family 2: bottom space contains no single-column matrix); family 3 (exact, 22:35): extra1 in K_1, extra0 bottom spread over all 5 columns, a0 = 2, a1 = 0 forced; bottom space contains exactly one column line (K_1) | E for the three families (exact sympy, each checked on all 41 original conditions); classification of the mixed case (extra1 in K_1) incomplete; full classification O |
+    | heredity: L6 = U_eta + span(v0,v1,v2) level => every U_eta + (any 2-dim subspace of span(v0,v1,v2)) level, with row-0 slice inside that of L6 | E (trivial: the conditions are coefficients of one polynomial identity in (s,c); restricting c to a linear subspace keeps it identically 0) |
+    | step 3(b) 5->6, (3,1,1), families 1, 2, 3 and column-type U_eta + K_j with free row-0 parts a0, a1 (all j): first-order extension space mod L5 has dim 2 (fam 1, 2, column-type) / 1 (fam 3); one direction is the row-0 vector e_0 - e_3 (fam 1, 2, column-type: passes every order, but then the row-0 slice of L6 is the whole sum-zero hyperplane, so eta is not 3-valued); on the other direction x1 the coefficient of e^2 at s = c = 0 is const * x1^2 * (nonzero factor) => x1 = 0 (fam 3: -720 x0^2 (l4+1)^2, l4 != -1). So no 3-valued L6 contains a generic member of these families | E for generic parameters (exact sympy, ext6fam/); rank-drop loci: fam 3 none for l4 != -1 (E), fam 1, 2 no codim-1 locus (gcd of two compressed minors is constant), codim >= 2 points O; column-type a0 = a1 = 0 covered by ext6i (E), other rank-drop loci O |
+    | P^2 principle, (3,1,1): a 3-valued L6 has bottom B6 (dim 3) with dim(B6 cap K_j) <= 1 for all j (else it contains a column-type L5, excluded above), so a generic 2-plane of B6 contains no column line; one-column-line (mixed) sub-L5s occur only on the pencils of planes through the <= 5 lines B6 cap K_j, two-column-line (fam 1 type) planes only finitely often. Hence the mixed branches are irrelevant for the generic plane; the generic sub-L5 must be a no-column-line L5 that is not generic family 2, i.e. it must lie in the unclassified part of the no-column-line stratum, in a family of dim >= 2 with bottoms inside one 3-space | E (linear algebra + the extension rows above); the no-column-line classification is O |
+    | R0 := aZ L6 0 = U_eta (u = 3), i.e. the INTERSECTION L6 cap {t vanishing outside row 0} is exactly U_eta (not the projection pi_0(L6), which may be 3- or 4-dim via row-0 sections r_0(x)); equivalently L6 = U_eta (+) graph(X), dim X = 3, every nonzero graph element has nonzero x-part. Monotone reduction keeps it (aZ L7 0 <= L6 <= L7 => u = 3, same eta). "row-0 slice" in every row of this ledger means this intersection. Every d=6 row below is conditional on R0 | accepted by the user 01:37. Audit 01:38: every R0-conditional row already used the intersection meaning (ext6fam: e_0 - e_3 puts a row-0-only vector in L6, u = 4, excluded; heredity: intersections shrink under subspaces; Z: bottoms independent <=> intersection = U_eta; a0, a1 are graph sections r_0, allowed). No row changed in substance |
+    | (c) column-type U_eta + K_j, a0, a1 free, (3,1,1), all j: rank-drop locus of the first-order matrix | under R0: no codim-1 locus (gcd of two random compressed 13-minors is a nonzero constant for every j) E; codim >= 2 points O; families 1, 2 codim >= 2 points O (not listed) |
+    | sharpened P^2 principle, (3,1,1): Z := bottom 2-planes (Gr(2,12)) of level L5 with row-0 slice U_eta, all l4 not in {0,1}. A 3-valued L6 puts Gr(2,B6) = P^2 inside Z, so dim Z <= 1 => no 3-valued L6, and none at d = 7. Known pieces of Z (fam 1, 2, 3 curves, column-type points) have dim <= 1 | under R0: implication E (heredity + linear algebra); dim Z <= 1 O: msolve chart + 2-slice tests (random dense chart; standard charts (0,5), (0,1); U-conditions only, l4 = 7) all killed by the 4 GiB watchdog or timed out, no result (last run, chart (0,5) with coordinate slices x0_3, x1_7: timeout 600 s at 23:39); bounded pass 23:40-23:53 (two rows below) did not settle it |
+    | (a) classification of no-column-line L5 families of bottom-dim >= 2 (other than generic family 2) | under R0: O (not reached; replaced by the dim Z test above, which is unfinished) |
+    | (b) extension test on new families | under R0: not applicable yet (no new family found) |
+    | dim Z <= 1, (3,1,1), bounded pass (1): exact elimination of the jointly-linear variables of the U-conditions. Every variable has degree <= 1 in every U-condition; the maximum jointly-linear sets have size 4 (six of them: {v0_1j, v0_2j, v1_1j, v1_2j}, j = 0..4, and {al0, al1, be0, be1}). Chart al0 = 1, be0 = 0, al1 = 0, be1 = 1, Cramer elimination of the column-2 set over Q(l4): det = 48 * (quadric in v0) * (quadric in v1, l4); reduced system 17 generators in 16 vars + l4, degrees 6-8, up to 82626 terms (larger than the unreduced chart system: 21 generators, 20 vars, degree <= 3, <= 189 terms) | under R0: elimination E (zlin/elim.py); msolve 2-slice test at l4 = 7 (+ y*det - 1) killed by the 4 GiB watchdog at 23:44:21; l4 free not run; dim Z <= 1 stays O. Stopped per brief |
+    | dim Z, (3,1,1), bounded pass (2): Zariski tangent spaces at known points, l4 in {7, -3/2, 2}. Z_U (21 U-conditions only, planes): fam 1 (k=3) 8, fam 2 (h=5) 6, fam 3 6, column-type K_j (all j) 11. All 33 conditions, frame + (a0, a1), minus GL2: fam 1 5, fam 2 5, fam 3 3 (4 at l4 = 2), column-type 8. Projection of that tangent space to the frame coordinates, minus 4 (l4 = 7): fam 1, 2, 3: 3; column-type: 6 | under R0: E (exact sympy ranks, zlin/tang.py, tang2.py). NO local bound <= 1 at any known point: the tangent dimensions are >= 3, so this test cannot rule out a component of dim >= 2 through these points. It is not evidence that such a component exists either (the points may be singular) |
+    | step 4 perm-pencil normal forms, setup (definition confirmed by the user 01:41): for a forced X_S (A = S^c, raw A-columns equal, S-row-sums 0), D_S depends only on y = x|_S in Y = {3x3, row sums 0} (dim 6). A perm-pencil is a 2-dim subspace of Y with per == 0, i.e. all 4 cubic coefficients in w vanish (4 equations on the 12 entries of (L0, L1, L2), L_r: C^2 -> {sum = 0} in C^3), modulo row permutations, row scalings, GL2 on w, column permutations of S. Caveats (user 01:41): (1) injectivity: the pencil is the image of X_S under v -> y_S; if a nonzero v in X_S has y_S = 0 then v = h (x) 1_A and the image has dim <= 1: separate branch, only image dim 2 is a genuine pencil; (2) the quadratic G/q conditions, the h-part and the row-0 scalars are NOT invariant under row scalings or eta-breaking column permutations: impose them on normal forms only with the group element carried as unknowns, or classify under the subgroup (row permutations, GL2 on w, eta-class-preserving column permutations of S); (3) close D1 with c0 Fourier and the case-G kernel jumps exactly | definition [off the critical path, 04:52 CET] |
+    | per on Y is the full polarisation of the binary cubic phi(a,b) = -6ab(a+b): per(y) = -2(a0a1b2 + a0a2b1 + a1a2b0 + a0b1b2 + a1b0b2 + a2b0b1) | E (sympy identity, pencil/per3.py) |
+    | perm-pencils, case G (all L_r invertible), normalise L0 = I: the conditions are bilinear in (L1, L2), M(L1) vec(L2) = 0, det M(L1) = -16 det(L1) Q(L1), Q = Lam_om(L1) * Lam_omb(L1) (conjugate linear forms over Q(sqrt(-3)); Q = p0^2 + p1^2 + p2^2 + p3^2 - p0p1 + p0p2 + p0p3 - 2p1p2 + p1p3 - p2p3). So case G <=> Lam_eps(L1) = 0 for eps = om or omb, with L2 spanning ker M(L1) (dim 1 at a generic point of that hyperplane; checked per == 0 on the resulting pencil; jump points: see degenerate row). Moduli: 2 parameters over C; over Q only Lam_om = Lam_omb = 0 (1 parameter) | E (exact sympy over Q(sqrt(-3)), pencil/pencilG.py, pencilG2.py); kernel jumps closed (see next row) [off the critical path, 04:52 CET] |
+    | perm-pencils, degenerate cases (some L_r of rank <= 1), L_r = c_r l_r^T for rank 1. Z: some L_r = 0 (zero-row pattern, any other rows). D1: L0 = c0 l0^T, L1, L2 invertible, normalise L1 = I: per = l0(w) B_c0(w, L2 w) with B_c0 = Phi(c0, ., .), det B_c0 = -4(c00^2 + c00 c01 + c01^2); B_c0 nondegenerate (c0 not on a Fourier line (1, om), (1, omb)) => L2 unique up to scale, L2 = det(B) B^-1 J = [[-2(c00+c01), -2c00], [2c01, 2(c00+c01)]] (per == 0 checked). D2: L0, L1 rank 1, L2 invertible => Phi(c0, c1, .) = 0, which forces c1 = 0 unless c0 is on a Fourier line; then c1 is on a unique line (over Q(sqrt(-3))). D3: all rank 1 => l0 l1 l2 Phi(c0, c1, c2) == 0 => Phi(c0, c1, c2) = 0 (contains the zero-column pattern c_r = common root of phi). Over Q (no sqrt(-3)): case G needs Lam_om = Lam_omb = 0; D1 with c0 Fourier and D2 do not occur | E (exact sympy, pencil/pencilD.py, pencilD2.py) for the case split and the generic normal forms; sub-cases closed 01:43: D1 with c0 on a Fourier line has B_c0 of rank 1 and every solution L2 singular (no D1; such pencils are D2/D3); case-G kernel jumps occur on {p2 = p1 + p3} (= Lam_om = Lam_omb = 0) and on a line with det L1 = 0; there ker M has dim 2 but every L2 in it is singular, so no new case-G pencil. Classification Z / G / D1 / D2 / D3 complete (E, pencil/close3.py, close3b.py) [off the critical path, 04:52 CET] |
+    | step (ii) reduction by heredity, (3,1,1): Lean W L i = span{1} + L.map(bH i) (L_gct_215.lean:1796). For A = S^c, x -> x - c(x) 1 maps X_S = W cap ker aK(A) injectively into bottom(L) cap (E_A + <1>), E_A = {raw A-columns equal, S-row-sums 0} (1 is not in E_A). So dim X_S >= 2 gives a 2-plane P in bottom(L) cap (E_A + <1>), and U_eta + (lift of P) is a level L5 with aZ . 0 = U_eta. This covers the injectivity branch (h (x) 1_A, h Fourier, is in E_A) and needs no perm-pencil normal form | E (linear algebra + heredity) |
+    | caveat 1 (injectivity) at d = 4: L4 = U_eta + span(v), bottom h (x) 1_A, is level iff h is on a Fourier line and sum of the row-0 part = 0, for A = 01, 02, 12, 34 | E (pencil/inj.py, inj2.py) |
+    | (3,1,1), A = {3,4} (S = {0,1,2}): no level 3-valued L5 (l4 not in {0,1}) has its bottom plane inside E_34 + <1> (dim 7; Gr(2,7), all 21 standard charts, Rabinowitsch y l4 (l4-1) - 1) | T: msolve over QQ, all 21 charts unit ([-1]) at 02:01; E: exact sympy GB = [1] on all 21 charts (02:44 CET; (0,1)-(0,5) earlier, (0,6) 02:21, last chart (3,5) 02:40; per-chart logs port/r0/xsl5/chart_34_*.log, chartB_34_*.log; no timeouts, so no cofactor certificate needed). (Without the 1, E_34 alone: all 15 charts of Gr(2,6) unit, E.) |
+    | (3,1,1), A = {0,1} (equivalently {0,2}, {1,2}): same test, E_01 + <1> dim 8 | not needed for the closure below; msolve charts (0,1)..(0,6) timed out at 120 s each, stopped |
+    | (3,1,1) at dim 7 (MidCase7u3 setting, dim W = 5): r({3,4}) <= 3 is forced by [dL] (eta_3 != eta_4, columns 0,1,2 carry a third eta value; uses m: r(4-set) = 5 and q: r(3-set, distinct eta) <= 4 as in the step-3/S-family framework), so dim X_{012} >= 2; with the heredity-reduction row and the A = {3,4} row this is impossible. Hence NO 3-valued eta of type (3,1,1) at dim 7 | E given dependency rows (a)-(g) (21-chart emptiness now exact sympy, 02:44 CET; previously T). Does not use D_S, perm-pencils or R0 beyond u = 3 |
+    | dependency row for the dim-7 closures (MidCase7u3: aX L = 7, u L i = 3): (a) dim W = 5: jP, finrank W + u = aX + 1 (L_gct_215.lean:1869) | V (Lean, general L) |
+    |   (b) m: r(4-set) = dim W = 5: gJ (L_gct_215.lean:1975, aK of a 4-set is injective on W when some w in U has w_j != 0 at the missing column j) + jP; column hit: U_eta has a vector with w_j != 0 for every j in every >= 3-valued type. Checked 04:50 CET: this is `R : ∀ k, ∃ w ∈ U L i, w k ≠ 0` in pN's `P` block (L_gct_215.lean, pN at 7137, R about 7157-7171), proved under the three-valued hypothesis H (η c ∉ {0,1}, η a = 0, η b = 1) from hL, Z (u = 3, via dn/qX) and E only; h8 is not used. Our use matches: the m-block of P7pN (Port7.lean from line 78) applies R j at the missing column j of the 4-set, then gJ, then jP with h7, giving r = 5. The R block in Port7.lean is text-identical to 215 (diff, 04:50). P7pN elaborates with no sorry of its own (port7c.log: sorry warnings only at lines 52, 232, 341, 459; P7pN's sorryAx comes only through P7aCr). No difference found | V (gJ, jP; column hit R: 215 pN `P` block, and the same text elaborated at dim 7 in the Port7 scratch compile) |
+    |   (c) q: r({x,y,z}) <= 4 for pairwise distinct eta values: dO (L_gct_215.lean:1992) applied to w = (eta_y - eta_z) e_x + (eta_z - eta_x) e_y + (eta_x - eta_y) e_z in U_eta, 2 r <= 3*3 | V (dO; the same w as in pN, L_gct_215.lean ~7178) |
+    |   (d) sub: r(A u B) + r(A n B) <= r(A) + r(B) (sU) | V (Lean sU, used in aCr) |
+    |   (e) [dL]: eta_x != eta_y, z != k outside {x,y} with eta_z, eta_k not in {eta_x, eta_y}: sub on {x,y,z}, {x,y,k} gives r{x,y,z,k} + r{x,y} <= r{x,y,z} + r{x,y,k}, i.e. 5 + r{x,y} <= 4 + 4, so r{x,y} <= 3 | dL3 V (port/scratch_g3/DL3.lean, compiled 04:43 CET, axioms [propext, Classical.choice, Quot.sound]); nothing depends on the sorried dL at Port7.lean:65 |
+    |   (f) X_S = W cap ker aK(A) <=> raw A-columns equal and S-row-sums 0, dim X_S = dim W - r(A) >= 2 | E (centred_cond*.py) + rank-nullity |
+    |   (g) heredity reduction (row above) and the 21-chart emptiness of E_A + <1> | E / T (per type, rows below) |
+    | generic E_A + <1> pipeline (xsl5/gen.py): uses the full 41 d5 conditions, the linear (c-degree 1) conditions solved exactly (no d5par parametrisation assumed), extras = lift(bottom) + a * (row-0-only solutions mod U_eta), Rabinowitsch y * prod(eta differences) - 1. Positive control: bottom plane = K_2 (column-type, known level) gives a positive-dimensional answer ([1, 4, -1, []]) | E (pipeline) / control T |
+    | (3,1,1), A = {3,4}, generic pipeline: all 21 charts unit (independent re-derivation, agrees with xsl5.py) | T (msolve QQ, 02:18) |
+    | (2,2,1), eta = (0,0,1,1,l4), [dL]-forced A = {0,4}: eta_0 = 0 != eta_4 = l4, outside columns 2, 3 have eta = 1 not in {0, l4} (l4 not in {0,1}), so r({0,4}) <= 3 and dim X_{123} >= 2. {1,4} is the same by swapping columns 0, 1 (equal eta); {2,4}, {3,4} by eta -> 1 - eta with (0 2)(1 3), l4 -> 1 - l4. One A suffices. E_04 + <1>: dim 7, all 21 charts of Gr(2,7) unit. Hence NO 3-valued (2,2,1) at dim 7 | T (msolve QQ, 02:19) [now E, 05:28 CET: all 21 charts, see the E-lift row] |
+    | (2,1,1,1), eta = (0,0,1,l3,l4), [dL]-forced A = {0,2} (outside columns 3, 4 have eta = l3, l4 not in {0,1}): all 21 charts unit. Hence NO 3-valued (2,1,1,1) at dim 7 | T (msolve QQ, 02:20) [now E, 05:28 CET: all 21 charts, see the E-lift row] |
+    | (1,1,1,1,1), eta = (0,1,l2,l3,l4), [dL]-forced A = {0,1} (outside columns 2, 3, 4 carry three other values): all 21 charts unit. Hence NO (1,1,1,1,1) at dim 7 | T (msolve QQ, 02:21) [now E, 05:28 CET: all 21 charts, see the E-lift row] |
+    | (e) precisely: what the closure needs from [dL] | Closure uses only dL' : r{x,y} <= 3 (r = finrank (W.map (aK .)), x,y,z,k as in P7aCr.dL: z != k, eta_x != eta_y, eta_z, eta_k not in {eta_x, eta_y}). Derivation: sub {x,y,z} {x,y,k} gives r{x,y,z,k} + r{x,y} <= r{x,y,z} + r{x,y,k}; m (dim 7: r(4-set) = 5) and q twice (r(3-set) <= 4) give 5 + r{x,y} <= 8. Port7.lean:65 states the dim-8 form r{x,y} <= 2 (copied from L_gct_215 aCr:7121, where m = 6 makes it 6 + r <= 8 and omega closes it: V there). dL' is strictly WEAKER than r{x,y} <= 2, and is provable on its own: same rw line, conclusion <= 3, `omega` in place of `sorry`: V at 03:33 CET, port/scratch_g3/DLPrime.lean `dLprime` compiled with lake env lean (toolchain v4.36.0, pequalnp-proofs Mathlib), axioms [propext, Classical.choice, Quot.sound], peak RssAnon 404 MB. The dim-8 form is NOT provable from aCr's hypotheses at dim 7: r(A) = f(|A|), f = 0,2,3,4,5,5 satisfies sub, m(=5), C, q but has r{x,y} = 3 (checked exhaustively, port/r0/dl/model.py, 02:47 CET, E; also V at 03:33 CET as `dL_dim8_fails` in DLPrime.lean, by `decide`, same three axioms). The same model satisfies every hypothesis of P7aCr, so P7aCr's conclusion False is unprovable from its stated hypotheses: the `j` step (sub {x,y} {z,k}: 5 <= r{x,y} + r{z,k}) gives only 5 <= 6 under dL'. The closure therefore uses dL' plus the geometric step (f)+(g) (dim X_S >= 2, heredity, chart emptiness) in place of `j`; a Lean port would need P7aCr re-stated with dL' and an extra hypothesis encoding (f)+(g) | dL' V (scratch Lean 03:33 CET); renamed dL3 in scratch_g3/DL3.lean, recompiled V at 04:43 CET (same three axioms); dim-8 dL not derivable at dim 7 (V counter-model) |
+    | E lift of (2,2,1) A={0,4}, (2,1,1,1) A={0,2}, (1,1,1,1,1) A={0,1}, state 05:38 CET (logs: port/r0/xsl5/gbE_progress.log, sing_batch.log, gbF_sing_*.log) | ALL 21 charts E for all three types. (2,2,1): 19 by exact sympy GB = [1] (17 listed at 04:53, plus (0,5) 04:56 and (0,6) 04:56); (0,2) and (1,2) by E (Singular slimgb QQ): reduced GB = {1}, (0,2) 130.2 s at 05:28, (1,2) 18.0 s at 05:26. (2,1,1,1): 17 by sympy (all i >= 1, plus (0,1) 05:26 and (0,2) 05:27); (0,3)-(0,6) by E (Singular slimgb QQ), 05:27, 0.0-0.2 s each ((0,2) also slimgb UNIT). (1,1,1,1,1): 15 by sympy (all i >= 1); (0,1)-(0,6) by E (Singular slimgb QQ), 05:26-05:27, 0.0-0.2 s each. Cross-check: Singular slimgb independently gives {1} on all 21 charts of each of the three types (05:26-05:56; max 130.2 s for (2,2,1) (0,2), all others under 30 s). Singular `std` (Buchberger) did NOT finish: g_311_34_56 900 s timeout, ms1_34_56 120 s, g_221_04_26 120 s. slimgb is the variant that works. The systems are gen.py MS-mode files (same equations as the sympy GB runs) | E (sympy GB or Singular slimgb over QQ, each chart) |
+    | d* used by the closure (04:53 CET) | For every type the chart emptiness is a statement at d = 5: L5 = U_eta + lift(P) with P a 2-plane in bottom(L) cap (E_A + <1>), in Gr(2,7) (dim B_A = 7 for all four types, gen*.log). It is reached by heredity (row (g)) from dim X_S >= 2 at dim 7, which [dL]/dL3 forces for A = {3,4} (3,1,1), {0,4} (2,2,1), {0,2} (2,1,1,1), {0,1} (1,1,1,1,1). It does not bound d*: 3-valued L4 and L5 exist for every type (E; positive controls below). The row 'd* per type: d = 6 | O' STANDS: at dim 6, dim W = 6 + 1 - 3 = 4, so m gives r(4-set) = 4, and [dL] gives only 4 + r{x,y} <= 8, i.e. r{x,y} <= 4 and dim X_S >= 0. No X_S is forced, so the closure says nothing about d = 6 | d = 5 chart emptiness: E (3,1,1), T/E (others); d = 6 O unchanged |
+    | positive controls, SAME encoding as gen.py (xsl5/genk.py: d5 conditions, d = 4 uses the c1-degree-0 subset; row-0 sections `keep`; gauge = standard chart pivots on lifts; Rabinowitsch y*prod(eta diffs) - 1), bottom span replacing E_A + <1>; exact sympy GB, 04:44-04:45 CET, all < 1 s | NON-unit in every run: d = 5 K_2 (column type, span = K_2) for (3,1,1), (2,2,1), (2,1,1,1), (1,1,1,1,1) (chart (0,1)); d = 4 K_2 for all four types (charts (0), (1)); d = 4 Fourier h (x) 1_A, sum h = 0, (3,1,1), A = {0,1} and A = {3,4} (charts (0), (1); GB has 2 elements, 4-5 equations, i.e. a genuine nonzero condition set); d = 5 (3,1,1) families: fam1 (k = 1), fam2 (h = 1), fam3 (symbolic l4; 5 equations, GB 3 elements); d = 4 sub-L4s of fam1/fam2/fam3 (charts (0), (1)). Caveat (noted 04:58 CET): the column-type and family 1/2 controls only exercise the gauge/Rabinowitsch layers (every level condition vanishes identically on the chart; only the Rabinowitsch equation is left). Fourier (A = {0,1}, {3,4}) and family 3 are the ones that bite (4-5 nontrivial level equations). No control came out unit. Logs: xsl5/gbF_*ctl*.log | E (controls) |
+    | Singular for std over QQ on the T types (04:49 CET) | pip install passagemath-singular failed (source build of the dependency memory_allocator: no Python.h). `pip install --no-deps --only-binary=:all: passagemath-singular` into port/venv-sing (109 MB) works: bundled binary venv-sing/lib/python3.13/site-packages/sage_wheels/bin/Singular. Smoke test only (ring QQ[x,y], I = (xy - 1, x)): std = [1], lift gives cofactors (-1, y). Macaulay2: no pip package; not tried via conda. No std run on the T charts yet | installed, smoke OK |
+    | Certificates (Singular finds cofactors c_i with sum c_i f_i = 1; the identity is expanded EXACTLY in sympy over QQ; a verified chart is V-ready), state 05:43 CET | (3,1,1) chart (5,6), xsl5 encoding ms1_34_56 (14 vars, 34 eqs): Singular liftstd(…,"slimgb") 485.8 s; sympy check True (05:37); 13 of 34 cofactors nonzero, 29 terms in total, max 4 terms per cofactor, max degree 5. Small: one `linear_combination` is realistic. (2,1,1,1) chart (3,5), g_2111_02_35 (15 vars): Singular lift 288.5 s; sympy check True (certcheck 05:29, 39.9 s); 33 of 34 nonzero, 10053 terms, max 1194 per cofactor, max degree 6, coefficients up to 4698 digits. (1,1,1,1,1) chart (4,5), g_11111_01_45 (16 vars): same as (2,1,1,1) (the cofactor files are byte-identical); sympy check True (05:29, 41.8 s). In both the cofactors involve only 10 x-variables (no a, no l, no y): 1 already lies in the ideal of the 33 equations that do not involve η, so these charts are empty for every η, not only for 3-valued η. (2,2,1): no certificate. Chart (2,6): liftstd-slimgb timed out at 600 s (05:39), plain lift timed out at 600 s (05:57), x-only lift timed out at 300 s (05:47). Chart (1,5): liftstd-slimgb stopped by the 3 GB Singular guard after 303 s (05:54). x-only (η-free) lifts: (2,1,1,1) (3,5) and (1,1,1,1,1) (4,5) verified True (05:42, 05:49), but with the same size (33 cofactors, 10053 terms, degree 6), so no gain; (3,1,1) (5,6) x-only timed out at 300 s (the full-system certificate above is already small). Size verdict: (3,1,1) is fine for Lean. For the other types the full Singular lift is too big for one `linear_combination` per chart (10^4 terms, ~4.7k-digit rationals). Suggested remedies: (i) pre-reduce to the x-only (η-free) subsystem and lift there (running); (ii) eliminate the variables that occur linearly with constant coefficient before lifting (a sequence of `subst` steps in Lean, then a smaller certificate); (iii) a finer chart cover (for example the Ech normal form with extra zeros, or splitting on one coordinate) to cut the degree. Cofactor sizes for the remaining charts have not been measured | (3,1,1) (5,6), (2,1,1,1) (3,5), (1,1,1,1,1) (4,5): certificate verified (V-ready); others not yet |
+    | Sanity (06:08-06:26 CET): byte-identical cofactor files for (2,1,1,1) (3,5) and (1,1,1,1,1) (4,5) | NOT a mislabel or copy: the two chart inputs differ (g_2111_02_35.ms: 15 vars incl. l3, l4; g_11111_01_45.ms: 16 vars incl. l2, l3, l4; Rabinowitsch equations differ). In both, 33 of 34 equations are η-free (only chart x-variables; no a, l, y), and these 33 are IDENTICAL after renaming variables in order: in these two charts, after the lifts are substituted, every level condition that involves U_η (s-degree >= 1) or the row-0 section coefficient a vanishes identically on E_A + <1>, so the chart system is (η-free bottom conditions on the plane in B_A) + (Rabinowitsch). Those depend only on the column pattern of A (here {0,2} vs {0,1}, the same pattern after relabelling columns) and on the chart, so the identical lift is expected. Why the x-part is unit: a level plane needs every line in it to be level. Candidate explanation, not proved for all lines of B_A: the level lines in B_A are the Fourier lines h (x) 1_A (caveat-1 row), and the plane they span is not level (see control). Consequence (for these two charts; not checked chart by chart for the rest): the d = 5 chart emptiness holds for every η, 3-valued or not, and the Rabinowitsch factor is not needed. CONTROL, same chart encoding with E_A + <1> (xsl5/ctlpt.py, 06:24, exact substitution of the known object, no GB): d = 4 Fourier line h (x) 1_A, h = (1, ω, ω²), lies in B_A and ALL level equations vanish identically (0 nonzero, any a, any η) for all four types and A = {0,1}, {3,4}. So the E_A + <1> encoding admits the known level object for every η (non-unit; the result is η-free, so it holds for 2-valued η too). d = 5 with the Fourier plane span(h, h̄) (x) 1_A: 9-13 nonzero equations with no solution for the row-0 coefficients, i.e. that plane is not level, consistent with the unit d = 5 charts. Earlier GB-based control attempts (sympy, Singular slimgb on the positive-dimensional d = 4 chart) ran out of memory (4 GiB watchdog 06:19; stopped 06:23); replaced by the substitution check | step 0 PASSED: no encoding error found |
+    | Certificate size, step 2 (06:11-06:46 CET; xsl5/prered.py, sing_run.py, logs red.log, cert2-5.log) | Pre-reduction: NO variable occurs linearly with a constant coefficient in g_2111_02_35, g_221_04_26 or g_221_04_15, so there are 0 substitutions (no `subst` steps; the .subs files are empty) and the reduced systems equal the originals (13/14/14 vars, 34 eqs, 1455/2250/2122 terms, degree 6/4/4). (2,1,1,1) (3,5), all verified exactly in sympy: plain `lift`: 10053 terms, max 1194 per cofactor, degree 6, integers up to 2353 digits (30 MB); `liftstd`+`slimgb`: 5350 terms, max 782 per cofactor, degree 6, integers up to 361 digits (1.6 MB), 51.8 s, the best so far; finer cover, split on x0_0: piece x0_0 = 0: lift 2716 terms / 208 digits, liftstd-slimgb 2163 terms, max 685, degree 5, 375 digits; piece x0_0 != 0 (via z*x0_0 - 1): lift timed out at 600 s, liftstd-slimgb 8698 terms, max 1151, degree 6, 449 digits. Together the split pieces (2163 + 8698 = 10861 terms) are larger than the unsplit liftstd-slimgb certificate (5350), so the split does not help on this chart. (3,1,1) (5,6) for comparison: 29 terms, 4-digit integers. (2,2,1): still no certificate. (2,6) liftstd-slimgb timed out at 600 s on the whole chart and on both x0_0 pieces (06:35, 06:45); (3,6) liftstd-slimgb hit the 4 GiB watchdog at 06:44; (1,5) was stopped by the 3 GB guard earlier (05:54). The reduced (1,5) system equals the original, so it was not re-run. Verdict: one `linear_combination` per chart with ~5k terms and ~360-digit rationals is probably too heavy for Lean (and there are 21 charts per type); (2,2,1) has no certificate at all. Next options: a modular/rational-reconstruction lift outside Singular's liftstd; a different variable order or elimination order for liftstd; or a structural proof of the η-free x-part (see the sanity row: plane of level lines), which would avoid per-chart certificates | sizes measured; (2,1,1,1) V-ready but large; (2,2,1) none |
+    | DECISIVE: 3-valued eta AND D_S == 0 on every forced X_S  =>  False | holds vacuously for all four types at dim 7: no 3-valued eta exists at all, without using D_S. Chain: (a) V, (b) V, (c) V, (d) V, (e) dL3 V, (f) E, (g) heredity E + chart emptiness E for ALL four types, all 21 charts each (05:28 CET): (3,1,1) sympy GB; (2,2,1) 19 sympy + (0,2), (1,2) Singular slimgb QQ; (2,1,1,1) 17 sympy + 4 slimgb; (1,1,1,1,1) 15 sympy + 6 slimgb. Positive controls in the same encoding are non-unit (E). Certificates verified in sympy for one chart each of (3,1,1) (29 terms), (2,1,1,1) and (1,1,1,1,1) (best 5350 terms, 361-digit integers); none for (2,2,1). Step-0 sanity and the E_A + <1> point control passed (06:26). Overall: residual (0) for MidCase7u3 is closed at status E (no msolve-only step left), given (a)-(g); not V: Port7.lean is unchanged (k = 6 sorries), P7aCr needs restating as P7aCr', and geo/P7two is O in Lean |
+    | perm-pencil normal forms (only if d=6 does not close) | resumed 01:34 (step 4); see rows above [off the critical path, 04:52 CET] |
+
+- Checkpoint (2026-12-04 22:00 Europe/Amsterdam), t464u step 3(a): classify d=5 three-valued level spaces L5 ⊇ U_eta, type (3,1,1). Scripts: port/r0/d5cls/.
+  System: L5 = U_eta + span(v0, v1); 41 conditions from perm(1 + sum s_l u_l + c0 v0 + c1 v1) - 120 [d5sys.py -> d5_(3,1,1).pkl; original-coordinate copy d5orig_(3,1,1).pkl].
+  Linear (c-degree 1) conditions (rank 8) <=> each extra parametrised by bottom rows 1,2 (10), sigma_j = al + be eta_j, row-0 part a on (ja, jb)  [d5par.py].
+  Conditions with s-degree >= 1 do not involve the row-0 parameters a_m [d5struct.py].
+  RESULT (a), partial: NOT every d=5 is column-type. Two exact non-column-type families for (3,1,1), both with bottoms supported on a 2-column set {p,q}
+  (checked against the 41 original conditions, 0 nonzero; l4 free so eta can be 3-valued; row-0 parameters a0, a1 free):
+   Family 1 ("two column lines"), {p,q} = {0,1}, parameter k:
+     extra0 = row0 (a0,0,0,-a0,0); bottom rows 1,2,3 in column 0: 1, -(2k+1)/(k+2), (k-1)/(k+2)   (in K_0)
+     extra1 = row0 (a1,0,0,-a1,0); bottom rows 1,2,3 in column 1: k, 1, -k-1                     (in K_1)
+     Bottom space = span(one line of K_0, one line of K_1): not contained in a single K_j.
+     Same pattern for {0,2}, {0,4}, {1,2} (solve output d5pairs_all, partial).
+   Family 2 ("no column line"), {0,1}, parameter h != 0:
+     extra0 = row0 (a0,0,0,-a0,0); bottom: row1 (1, 3/h), row2 (-2, 0), row3 (1, -3/h) on columns 0,1
+     extra1 = row0 (a1,0,0,-a1,0); bottom: row1 (0, -2), row2 (h, 1), row3 (-h, 1) on columns 0,1
+     Bottom space contains NO nonzero matrix supported on a single column [d5fam_lin.py] => distinct from family 1 and from column-type.
+   Numerical probe [d5pair_num.py, evidence only]: 3 solutions; one matches family 1 (residual 2e-12); one has l4 = 1 (eta 2-valued, excluded);
+     one (trial 4, l4 = 1.11, residual 2e-9): extra1 in K_1, extra0 bottom spread over all 5 columns with sigma != 0. Suggests a further family; exact check
+     (extra1 in K_1, extra0 general) sympy Groebner timed out at 280 s. OPEN.
+  Full classification of d=5 (all types) NOT finished. (b) extension to d=6 not started.
+
+- Checkpoint (2026-12-04 22:35 Europe/Amsterdam), 22:01 brief item (1): possible third family for (3,1,1): extra1 in K_1, extra0 general. Scripts port/r0/d5cls/d5mixed_*.py.
+  Shrinking: extra1 bottom = (0,1,-1) in column 1 (al1 = be1 = 0); gauge v0_21 = 0 (extra0's K_1 component removed). 12 U-conditions (s-deg >= 1, no a's), 8 s=0 conditions.
+  Three U-conditions are linear in the entries: pivot (v0_10, v0_14, al0), det 24 (no l4 denominator) [d5mixed_red2.py]. Remaining 9 U-conditions homogeneous (deg 2, 3) in extra0's bottom.
+  Coordinates [d5mixed_cc.py]: A = be0 + v0_12 - v0_13 + 2v0_22 - 2v0_23, A1 = be0 + v0_11 - v0_13 + 2v0_20 - 2v0_23, B = v0_20 - v0_22. U-condition (0,1,0,2,1) = -A*B*(l4+1).
+  Branches (msolve mod 32003, Rabinowitsch l4(l4-1) and the branch factor): B1 (A=0,B!=0), B2 (B=0,A!=0), B3 (l4=-1,A,B!=0), B4 (A=B=0): ALL positive-dimensional mod p ([1,n,-1,[]]). So no branch dies outright.
+  NEW EXACT FAMILY (family 3), checked on all 41 original conditions, 0 nonzero, l4 free (l4 != -1) [d5mixed_f3chk2.py]:
+     extra0 = row0 (2,0,0,0,0); bottom row1 (-1, -1, 1, -(l4-2)/(l4+1), (2l4-1)/(l4+1)), row2 = row3 = (0,0,-1,0,0)
+     extra1 = row0 0; bottom (0,1,-1) in column 1 (in K_1)
+     Bottom space contains exactly one column line (K_1); extra0's bottom is spread over all 5 columns (column sums -1,-1,-1, -(l4-2)/(l4+1), (2l4-1)/(l4+1), i.e. sigma = -1 + 3 eta/(l4+1)).
+     Row-0 parameters NOT free here: a0 = 2, a1 = 0 forced (unlike families 1, 2).
+     Numerical trial 4 is near (relative distance 3e-2) but not on family 3 modulo extra1; trial 4 is in branch B1 (A~1e-5, A1~3e-9), with (q,r) ~ (1,1), p ~ 0.004 in the coordinates below.
+  Branch B1 (A=0, B=1 by scaling), sub-branch A1=0 [d5mixed_B1*.py], coordinates p = v0_22+1, q = v0_23-v0_22, r = v0_24-v0_22; U-conditions linear in (v0_12, v0_13):
+     consistency (3x3 minors) => r^2 (r-1)^4 cubic(r,l4) = 0 (lex GB, E). Components found so far:
+       (q,r) = (0,0): U gives v0_12 = p+2, v0_13 = (l4 p + 2 l4 + p - 4)/(l4+1); s=0 forces a1 = 0, a0 = ..., then 15p^3-20p^2+10p-2 and 10p^3-10p^2+5p-1 with p*(..): resultant 125 => EMPTY (E).
+       (q,r) = (1,1): U gives one linear relation; s=0: if p != 0 and v0_13 != p: unit ideal (E, sympy GB with Rabinowitsch incl. l4-2); v0_13 = p forces p = 0 (gives extra0 bottom in K_2: family-1 type);
+                      p = 0: v0_12 = 1 forced (if v0_12 != 2) => FAMILY 3; v0_12 = 2 => K_2 line (family-1 type).
+       cubic(r,l4) component, rank-M < 2 loci, A1 != 0 sub-branch: NOT DONE.
+     Slice v0_22 = -1 (p = 0) separately: Q = 0 cubic case unit (E, sympy GB incl. s=0); v23 = v24 = -1 gives v0_12 = 2 (K_2 line).
+  Branches B2, B3, B4 (A=B=0): B4 split: A1 = 0 component reduces to 2 U-conditions linear in (v0_12, v0_13) (det (l4-1)^2 (v22-v23)(v22-v24)(l4 v22 - l4 v23 + v22 - v24));
+     chart v0_22 = 1 generic: a0-consistency nonempty mod p ([1,4,-1]) -> open; not finished. B2, B3: not analysed beyond mod-p dimension.
+  STATUS of item (1): third family EXISTS (exact). Classification of the mixed case (extra1 in K_1) NOT complete. (2), (3) not started.
+  Caveat on family 3: extra1's direction in K_1 was fixed to (0,1,-1) (rows 1,2,3); rows 1,2,3 are permutable, so the three directions are equivalent, but this symmetry was not formally checked here.
+  Next: finish the B1/A1!=0 sub-branch, B2, B4 (A=B=0, A1!=0), and the cubic(r,l4) component; then items (2) and (3) (extension for families 1, 2, 3).
+
+- Checkpoint (2026-12-04 23:03 Europe/Amsterdam), 22:36 brief (1)+(2). Scripts: port/r0/ext6fam/ (ext1.py flint coefficient listing; fo_matrix.py, fo_null.py exact first-order kernel over Q(params) via DomainMatrix; so.py higher-order conditions on the genuine directions; dropl.py rank-drop locus via gcd of two random compressed minors; fams.py; runw.sh = timeout -k 5 + memwatch 4 GiB).
+  Heredity: exact (restriction of a polynomial identity). 3-extra listing: 171 coefficient groups, by c2-degree {0:91, 1:50, 2:22, 3:7, 4:1}.
+  First-order kernel (mod L5): fam1 2, fam2 2, fam3 1, column-type U_eta + K_j with row-0 parts a0,a1 (all j) 2. Denominators cleared by rescaling extras (fam1 by k+2, fam2 by h, fam3 by l4+1).
+  Directions: n0 = row-0 (e_0 - e_3) for fam1, fam2, column-type: all higher conditions vanish identically -> L6' = H0 + bottoms, row-0 slice = whole sum-zero hyperplane (eta not 3-valued). n1: only nonzero higher conditions are the s=c=0 coefficients of e^2, e^3, e^4: const*x1^k*(scale)^k. fam3: -720 x0^2 (l4+1)^2, -960 x0^3 (l4+1)^3, -360 x0^4 (l4+1)^4.
+  Rank-drop: fam3 gcd 21233664 (l4+1)^6 -> none for l4 != -1. fam1 gcd constant 1289945088 (no codim-1 locus). fam2 gcd constant 214990848 (no codim-1 locus). Column-type: not run (a0=a1=0 is ext6i).
+  P^2: dim(B6 cap K_j) <= 1, generic plane of B6 has no column line; mixed only on pencils through B6 cap K_j lines. Remaining: classification of the no-column-line L5 stratum (beyond family 2).
+
+- Checkpoint (2026-12-04 23:30 Europe/Amsterdam), 23:04 brief. All rows conditional on reading R0: "eta three-valued for L6" = row-0 slice of L6 is exactly U_eta (awaiting user confirmation).
+  Reformulation of (a) (sharper P^2 principle): Z := set of bottom 2-planes (Gr(2,12), coords row1, row2, al, be per extra, d5par parametrisation) of level L5 with row-0 slice U_eta, over all l4 not in {0,1}.
+    A 3-valued L6 gives Gr(2,B6) = P^2 inside Z (heredity; sub-L5 slices are exactly U_eta). Known bottoms: fam1 (curve in k), fam2 (curve in h), fam3 (curve in l4), column-type (5 points): all dim <= 1.
+    So dim Z <= 1  =>  no 3-valued L6 for (3,1,1), hence none at d = 7 (an L7 witness contains an L6 witness).  This bypasses family-by-family classification.
+  Test: chart + 2 slices + Rabinowitsch, msolve.  Attempts: random dense chart (24 vars, 36 eqs, up to 15972 terms): memwatch kill 8.1 GB 23:13.  Standard chart (0,5), all conditions, l4 free: timeout 300 s.
+    U-conditions only (necessary), l4 = 7, charts (0,5), (0,1), 2 affine slices: memwatch kills 23:23, 23:25.  Now: chart (0,5), coordinate slices x0_0, x1_0 (resp. x0_3, x1_7) = random, 18 effective vars, running (zdim/cs*_0_5.log).
+  (c) column-type U_eta + K_j, a0, a1 free, all j: gcd of two compressed 13-minors constant (9674588160, 5804752896, 7739670528, 1934917632, 1934917632) => no codim-1 rank-drop locus (the l4 - 4 factor for K_3 is normalisation only). Codim >= 2 points O.
+
+- Checkpoint (2026-12-04 23:48 Europe/Amsterdam), 23:40 brief (bounded pass on dim Z <= 1, (3,1,1)); all conditional on reading R0.
+  (1) Every variable has degree <= 1 in every U-condition (21 U-conditions, degrees 2, 3). Co-occurrence graph (240 edges): maximum jointly-linear sets have size 4, exactly 6 of them: {v0_1j, v0_2j, v1_1j, v1_2j} for j = 0..4 and {al0, al1, be0, be1}. [zlin/cooc.py]
+      Chart al0 = 1, be0 = 0, al1 = 0, be1 = 1; eliminate S = column-2 set by Cramer over Q(l4) (rows 2, 6, 9, 13): det = 48 * (quadric in v0) * (quadric in v1 and l4), deg 4, 252 terms; N_s deg 5, ~1840 terms.
+      Reduced system: 17 generators in 16 vars + l4, degrees 6-8, 4552 .. 82626 terms (input file 11.5 MB). Larger than the unreduced chart system (21 gens, 20 vars, deg <= 3, <= 189 terms). [zlin/elim.py]
+      msolve 2-slice test at l4 = 7 with Rabinowitsch y*det - 1: memwatch kill at 23:44:21 (4.32 GB). l4 free not attempted. Stopped per brief: (1) does not fit in 4 GiB.
+  (2) tangent dimensions (exact): see ledger row "bounded pass (2)"; no local bound <= 1 (dims >= 3). 23:53.
+
+- Checkpoint (2026-12-05 01:37 Europe/Amsterdam), step 4 perm-pencil normal forms, started 01:34. R0 accepted 01:33 (user 'Go'). Scripts: port/r0/pencil/.
+  No written definition of "perm-pencil normal forms" was found in notes.md / port-audit.md / hindsight.md; reconstructed as: normal forms of 2-dim subspaces of Y = {3x3 row-sum-0} (the S-part of a forced X_S) on which per (= D_S) vanishes identically.
+  per|_Y = polarisation of phi = -6ab(a+b) (E). Case G (all row maps invertible): det M(L1) = -16 det(L1) Q(L1), Q splits over Q(sqrt(-3)) into Lam_om * Lam_omb; generic kernel dim 1; 2-parameter family over C (E). Degenerate cases O. Decisive row O.
+- Checkpoint (2026-12-05 01:38 Europe/Amsterdam). Parent steer 01:37: R0 pinned as aZ L6 0 = U_eta (intersection, u = 3), accepted by the user 01:37. Audit: all R0-conditional rows already used the intersection meaning; R0 row rewritten; no other row changed in substance.
+  Step 4: degenerate perm-pencil cases classified (Z, D1, D2, D3), exact [pencil/pencilD.py, pencilD2.py]; Fourier lines (1, om), (1, omb) = degeneracy locus of B_c0 (same cone lines as the 18:50 cone-line reduction).
+  Field check: L_gct_215.lean works over C (aC := Fin 4 x Fin 5 -> C), so the Q(sqrt(-3)) / Fourier branches are genuine and cannot be dropped.
+  Decisive row still O: next is (ii) per forced S of the (3,1,1) S-family, put y(X_S) into a perm-pencil normal form and impose the dim-7 level conditions and the overlaps.
+- Checkpoint (2026-12-05 01:52 Europe/Amsterdam), 01:41 brief (caveats recorded; reduction + step (ii) for (3,1,1)). Scripts: port/r0/pencil/close3*.py, inj*.py; port/r0/xsl5/.
+  Caveat 3 closed: D1 with Fourier c0 empty (all L2 singular); case-G kernel jumps give only singular L2. Perm-pencil classification Z/G/D1/D2/D3 complete (E).
+  Caveat 1: injectivity branch is real at d=4: L4 = U_eta + span(v), bottom h (x) 1_A, is level (3,1,1) iff h is on a Fourier line (h2^2 + h2 h3 + h3^2 = 0 etc.) and sum r = 0, for A = 01, 02, 12, 34 (E, inj.py, inj2.py).
+  Lean check: W L i = span{1} + L.map(bH i) (L_gct_215.lean:1796) -- W contains the all-ones 3x5 matrix 1. So X_S = W cap ker aK(A) is not inside bottom(L); x -> x - c(x) 1 maps X_S injectively (1 not in E_A: S-row-sum 3) into bottom(L) cap (E_A + <1>).
+  New reduction (heredity): a 2-dim X_S gives a level L5 = U_eta + graph(P) with P a 2-plane in bottom(L) cap (E_A + <1>), and R0 holds for it. So: does a level 3-valued L5 exist with bottom plane in E_A + <1>?
+    Without the 1 (wrong space, for the record): A = 34, E_A dim 6, all 15 charts of Gr(2,6) unit (exact sympy GB, ~1-2 s each).
+    With the 1: A = 34 (dim 7, 21 charts) and A = 01 (dim 8, 28 charts) running.
+- Checkpoint (2026-12-05 02:16 Europe/Amsterdam): (3,1,1) closed at dim 7, status T (msolve QQ all 21 charts of Gr(2,7) unit for A = {3,4}, E_34 + <1>); sympy E for 5/21 charts. xsl5 sympy job for A=34 ended by its 1500 s timeout after 5 charts; no jobs running. A=01 msolve stopped.
+- Checkpoint (2026-12-05 02:23 Europe/Amsterdam), 02:16 brief: generic pipeline xsl5/gen.py; all four types T-closed at dim 7 via one [dL]-forced A each; positive control K_2 nonempty. Exact sympy lift of (3,1,1) A=34 running (xsl5/loop34.log, one chart at a time, timeout -k 5 900).
+
+- 02:44 CET checkpoint: (3,1,1) A={3,4} lifted to E on all 21 charts of Gr(2,7) (sympy GB = [1], no timeouts). Decisive row updated. Main checkout clean on d9268d7f.
+
+- 03:26 CET checkpoint: (e) row added (dL' r{x,y}<=3 suffices, Lean-provable by omega; dim-8 dL <=2 false at dim 7, counter-model f=0,2,3,4,5,5). E lift of the other three types: (2,2,1) charts (0,1),(0,3),(0,4),(1,3) E, (0,2) timeout, rest running. Workers restarted 03:25 under runwT.sh. Main checkout clean on d9268d7f.
+
+- 03:37 CET checkpoint: dLprime V (scratch_g3/DLPrime.lean, axioms propext/Classical.choice/Quot.sound); dL_dim8_fails V. P7aCr' signature drafted in port-audit.md. (2,2,1) (1,4) E. Queue: worker2 x2 on queue2.txt (f5b (0,2) running).
+
+- 04:19 CET checkpoint: (2,2,1) 13/21 E; (0,2),(1,2) T-only after GB+f5b timeouts, case-split pieces queued. Workers untouched. Main checkout clean on d9268d7f.
+
+- 04:54 CET checkpoint: dL3 V (04:43); (b) V (R block of pN, no h8); d* row added (d=6 O stands); positive controls all non-unit (04:45); off-critical-path tags 04:52; Singular installed (venv-sing, smoke OK 04:49). Queue: 221 (0,5),(0,6) running, 2111 and 11111 (0,x) queued. Main checkout clean on d9268d7f.
+
+- 05:42 CET checkpoint: Singular `std` too slow (timeouts); `slimgb` over QQ gives {1} on (2,2,1) (0,2) 130 s and (1,2) 18 s, and on all remaining 0-first charts of (2,1,1,1) and (1,1,1,1,1) (0.0-0.2 s) -> all 21 charts E for all four types (sympy GB or Singular slimgb). Certificates: ms1_34_56 (3,1,1) liftstd-slimgb cofactors verified exact in sympy (13 nonzero, 29 terms, max deg 5); g_2111_02_35 and g_11111_01_45 Singular lift cofactors verified exact in sympy (certcheck: 33/34 nonzero, 10053 terms, max 1194 per cofactor, max deg 6, 4698-digit coefficients; only x-variables used). g_221_04_26 liftstd-slimgb timed out (600 s). x-only lift runs in progress. P7two sketch + controls note in port-audit.md (04:58). Main checkout clean on d9268d7f.
+
+- 06:07 CET checkpoint: queue empty, both workers finished (05:56, 05:57), Singular guard stopped. Certificate rows final for this pass; (2,2,1) has no certificate yet. Main checkout clean on d9268d7f.
+
+- 06:27 CET checkpoint: step 0 sanity passed (inputs differ; x-parts identical after renaming; d=4 Fourier point control in E_A+<1> encoding: all equations vanish for all types). P7two signature replaced (06:10). prered: no constant-coefficient linear variables in 2111 (3,5), 221 (2,6), 221 (1,5). Split-piece lifts running. Main checkout clean on d9268d7f.
+
+- 06:48 CET checkpoint: step 2 done: no pre-reduction possible; best (2,1,1,1) cert liftstd-slimgb 5350 terms; x0_0 split worse in total; (2,2,1) no certificate (timeouts / 4 GiB). Nothing running. Main checkout clean on d9268d7f.
+
+## 13:41 CET checkpoint: structural route (S1/S1'/S2, controls, Lean lemma)
+- S1 'exactly Fourier' FALSIFIED: per forced A, exactly 8 level lines h(x)v, h Fourier, v in {1_A} u {e_j-e_k : j<k in S}. Same for all 4 types (s1/s1_*.log, s1/pts_*.log). All genuine (conditions vanish identically).
+- S1' (finite level-line set) holds, E; it settles all 84 Gr(2,7) charts at once. S2 redundant.
+- Positive controls (s1c.py, s1/c_*.log): 23 d=5 control planes (K0-K4 x 4 types, fam1-3 for (3,1,1)): radical = 0 ideal (every line level), and in E_A+<1> for none of the 10 A.
+- Lean: port/scratch_g3/NoLevelPlane.lean `no_plane_in_finite_lines` compiled, axioms [propext, Classical.choice, Quot.sound].
+- Ledger: heredity row (critical path, E), d=5 = target of heredity, certificate rows tagged dropped, P7two E, DECISIVE updated. Backup: port/r0/xsl5/s1/port-audit.bak_1345.
+- Next: state S1' as a Lean lemma (d=4 line conditions on B_A => v in 8 lines) per forced A, then heredity in Lean.
+
+## 13:56 CET checkpoint: S1' in Lean
+- Natural coordinates b = M + (sig/3)J, M in R0 (x) V (w0..w6 = m11 m12 m13 m21 m22 m23 sig): one homogeneous system, no charts.
+- a, eta, y drop out exactly (eta factor divides D; a-coefficient is a multiple of another equation). The four reduced ideals are EQUAL (Singular).
+- Chart-variable certificates were huge (40.7 MB for 2111 p0, stopped); natural-coordinate greedy chain: 16 steps, max 225 terms.
+- port/scratch_g3/S1prime.lean compiled (67 s, 1.7 GB anon peak): S1prime, lines8, noLevelPlane_311/_221/_2111/_11111, exists_omega; axioms [propext, Classical.choice, Quot.sound]; no sorry. Field: CharZero + ω; ℂ instance via exists_omega.
+- Generator: port/r0/xsl5/s1hom.py, s1homsing.py, s1lean_prep.py, s1chain.py, s1lean_gen.py, s1L/S1prime_tail.lean. Ledger backup s1L/port-audit.bak_1356.
+- Heredity in Lean NOT started: needs the encoding bridge (E<t> <-> Lean aD level conditions). Next step.
+
+## 14:23 CET checkpoint: encoding bridge (item 4)
+- L_gct_215 olean cannot be built under 4 GiB (lake build and lean -j1 both watchdog-killed at 4.0 GiB anon, 14:03/14:14). Workaround: Core215.lean = verbatim copy of L_gct_215 lines 3-38, 118-134, 383-390 (substring-checked; sha256 prefix of the source 78fa40cb21235473).
+- BrGen: rowZ, Q1/R1/Y1, pQ/pR/yW_split, polar (from cT). V.
+- br_prep.py: every E<t> equation = c * Lean form (Y1 c=1, R1 c=2 per basis vector; yW 1, pR 2, pQ 6). Exact.
+- Bridge_<t>.lean (t = 311, 221, 2111, 11111): bridge_t (Lean level => E<t>) and levelPlane_t (level plane => False), all exit 0, axioms standard, no sorry, peak anon <= 2.61 GiB. Converse not attempted.
+- Remaining for P7two: eta/row normal form, dL3 => dim X_S >= 2, heredity (X_S -> bottom, cut E_A+<1> to B_A by the linear level conditions, row-0 gauge to V<t> form), assembly; replace the verbatim copy by the import when an olean is available.
+
+## 14:32 CET checkpoint: heredity 3(b)+3(c)
+- Core215h.lean = Core215 + verbatim L_gct_215 lines 1792-1794 (bI, iX, bH), 1796-1797 (W, aA), 1936 (cI), 1984-1987 (aK).
+- Her_<t>.lean: cutGauge_t (bottom = V_t(w,0) + T_t(tau) rows 1-3, V in L, U_eta in row 0 => tau = 0 and ∃ a, V_t w a ∈ L). det of the cut: 81(l4-1) (311), 81 l4 (221), 81 (2111, 11111). All four compile, exit 0, standard axioms, peak anon <= 2.66 GiB.
+- Next: 3(a) (X_S at i = 0 -> plane in natural coordinates) and her_t => False.
+
+## Checkpoint 14:40 CET (heredity 3(a) done)
+- her3a_gen.py extends Her_<t>.lean with decomp, kerA, cw/ct_t, coord_t, lin_t, V0/T0, her_t. All 4 types: exit 0 at 14:37-14:38, 3 std axioms, no sorry, peak anon <= 2.73 GiB.
+- her_t: aD L, U_eta (normal eta_t) in row 0, finrank (W L 0 ⊓ ker aK A_t) >= 2 => False.
+- Ledger rows at 14:40: heredity 3(b)+(c), 3(a), splitting assessment, P7two, DECISIVE. Backup: s1L/port-audit.bak_1440.
+- Next: (i) eta/row normal form (P7aCq + affine change, U_eta ⊆ row 0 from qX's E, i -> 0), (ii) dL3 => hX.
+
+## Checkpoint 14:50 CET ((i) normal form + (ii) dL3 => hX done, in scratch)
+- her_11111 holds for all l2 l3 l4, so one transport covers every type and row: NF_11111.lean (nf_gen.py + nf/nf_block.lean): transport, norm_her, dL3, P7geo. Exit 0 at 14:48, 3 std axioms, no sorry, peak anon 2.70 GiB.
+- P7geo = P7aCr' with exactly P7pN's in-scope hypotheses; wiring draft nf/P7pN_wiring.txt (not compiled: needs the L_gct_215 import).
+- Ledger 14:48/14:50 rows; backup s1L/port-audit.bak_1450.
+- Remaining: (iv') import instead of the copy, (v) the wiring in P7pN. Other Port7 sorries (246, 382, 385, 482) are outside residual (0).
+
+## Checkpoint 14:56 CET (iv' + v: real import, P7pN sorry-free)
+- free -g: 15 total / 12 available. ONE build of L_gct_215 with rsswd8.sh (8 GiB cap, this build only), LEAN_NUM_THREADS=1: 14:50:30-14:53:00, exit 0, peak anon 5.54 GiB. Repo clean at d9268d7f. 4 GiB cap again from here.
+- port/wire/Port7w.lean (wire_gen.py): real import, copies removed, P7aCr deleted, P7geo wired. 4 GiB watchdog: exit 0 at 14:54:39, 89 s, peak anon 2.67 GiB. P7geo, her_11111, P7pN: 3 std axioms. 4 sorries left (P7aCs, P7aAk x2, P7sV).
+- Ledger rows at 14:56; backup s1L/port-audit.bak_1456.
+
+## Checkpoint 15:22 CET (draft PR NOT opened; P7aCs/P7aAk diagnosis)
+- PR stopped before any commit, push or branch: no library location exists for a sorried Port7 (main has only checked modules; CONTRIBUTING: one sorry-free Outside file per PR; Port7 lives only on the scratch branch gct219-port-audit). Needs a user decision on location.
+- Statement diff: wired vs unwired Port7: all P7* SAME, P7aCr removed, P7geo new.
+- CI: advisory builds only single Outside-file PRs (6.5 GiB cap, 2 cores, plus swap); otherwise nothing is built.
+- P7aCs/P7aAk: dim-7 counting drop; not covered by norm_her (only a same-class pair bound is available). Next: a cross-pair bound or a same-class level-plane analogue.
+
+## Checkpoint 15:31 CET (fork commit, upstream check, P7aCs QEX, P7aAk ker-0 diagnosis)
+- gct219-p7geo-wire @ 5afafef9 pushed to grootstebozewolf/pequalnp-proofs (no PR). Committed Port7.lean byte-identical to wire/Port7w.lean; recompiled from the worktree (exit 0, 2.66 GiB).
+- Standalone P7geo (upstream/P7geoStandalone.lean): V, imports only L_gct_215. No posted gap matches (only L-gct-219, imports Defs only). Maintainer question drafted, not sent.
+- P7aCs: QEX (rank model p7acs_model.py: cross pair r = 4 is consistent with all bounds in scope).
+- P7aAk ker-0: no dimension count; CAS route via surjectivity + general P7gW. Kernel-1 not started.
+
+## Checkpoint 15:39 CET (P7aAk kernel-0: E)
+- ak0/: W0 ≅ ℂ^4 via y; s, a, b linear in y (12 unknowns + w). T reduces to the G3 equalities on columns 0..3. Singular slimgb over ℚ gives GB = 1 for patterns P1/P2/P3; lift certificates checked in sympy (4/4/8 generators, cofactor degree ≤ 1, w-free). Proper subsets of pairs are consistent (control).
+- Lean for the kernel-0 branch: moderate (needs the by_cases restructure, a general G-difference lemma, coefficient extraction); not attempted. Kernel-1 not started; P7aCs not revisited.
+
+## Checkpoint 16:02 CET (P7aAk kernel-1: E; P7aAk overall E)
+- ak1/: W ∩ ker f = <r>, y of rank 3 with hyperplane image (charts m), r normalised (charts n), 3 patterns: 36 systems, 14 unknowns + w. slimgb gives GB = 1 for all; lift certificates checked in sympy (≤ 19 cofactors, degree ≤ 8). Controls on 4 charts: proper subsets consistent; P1 needs r.
+- Extra-vector input not needed (it would only add generators). P7aAk holds at E from its own hypotheses. Lean: kernel-0 small, kernel-1 larger (look for a chart-free form first).
+
+## Checkpoint 16:53 CET (5 Dec 2026): P7aCs, level-extension test (port/r0/xsl5/cs/)
+- Goal restated: P7aCs's only sorry is `2 ≤ finrank E`, E = K ⊓ ker(aV·0), K = W ⊓ ker aK{3,4}. Counting gives dim E ≥ dim K − 1, so the only failing configuration is the GAP: dim K = 2 and dim E = 1 (r{3,4} = 3, K ⊄ W0 := W ⊓ ker aV·0).
+- At the call site in P7sV (branch B = {0,1,2}), U L' i = U_η with η = (0,0,0,1,1) exactly (u = 3, 1 ∈ eQ U, constancy on B, e3 − e4 ∈ U).
+- Layer A (cs.py, cs_run.py): the gap parametrised (W0 = <e, vs, g1, g2>, charts: x(e)_k = 1, pivots (c; a, b) on the cols-3,4 coordinates, 6 orbit reps under S3(rows) × S2(cols 3,4)), plus every U-condition on W (aV, q, G constant on P and on Q) and F. Singular slimgb over Q, 18 systems, 14 unknowns + w, 65 eqs: 9 UNIT and 9 dim 0. So the U-conditions alone do NOT exclude the gap. Rational point (www chart, facstd): e = Fourier (1,1,1); vs: aA = 1 on cols 3,4; g: aA(1,3) = aA(1,4) = 1; f: aA(2,3) = aA(0,4) = 1.
+- Layer B (csB.py): the 9 consistent charts plus a level L over them (i = 0): L = rowZ U_η + 4 lifts, bottom v0_k + λ_k·1, row 0 = p_k e0 + q_k e3; cW = pQ = pR = yW = 0 identically on L. 26 unknowns + w, 65 + 134 eqs. Running; the first 4 are UNIT (272–369 s each).
+- Bugs found on the way: Singular reads `w^2/3` as the exponent 2/3, so denominators are now cleared before serialising; variables are renamed to v1..vn.
+
+## Checkpoint 17:38 CET (5 Dec 2026): P7aCs pass finished (port/r0/xsl5/cs/)
+- Layer B: all 9 layer-A-consistent charts are UNIT (runB0/1.log, 16:34–17:06 CET, peak 0.44 GiB). No level extension exists, so the gap (dim K = 2, dim E = 1) is excluded at E.
+- Certificate (csE.py): level forms only, 8 generators, degree ≤ 5, verified = 1 in sympy. Controls: dropping pQ → consistent (dim 0 with layer A, dim 2 without it); layer A alone is consistent.
+- SubLevel lemma (csF/csF2/csG): rowZ U_η + lift(e ∈ E \ 0) + lift(k ∈ K, aV k 0 ≠ 0) is never level-null. 3 charts UNIT, 3 certificates verified (8 / 22 / 16 generators).
+- P7aCs′ = P7aCs + U_η ⊆ U L i (the call site has it). Lean via the her_t template; moderate, not started.
+- Unresolved / not results: pQ-only on the full chart timed out (300 s, killed).
+- Ledger: 8 rows inserted before 'perm-pencil' (backup: cs/port-audit.before-cs.md).
+
+## Checkpoint 18:30 CET (5 Dec 2026): SubLevel Lean prep (port/cs7/)
+- Scratch dir port/cs7/. Worktree wt-p7geo at 5afafef9: gct219/port/Port7.lean is byte-identical to port/wire/Port7w.lean (real import; L_gct_215 olean present). P7aCs = Port7w line 1029, sorry at 1043; P7sV sorry at 1279 (old 482).
+- sub_cas.py: chart-free SubLevel generators. Lift T1 of e (row 0 = (p1,0,0,q1,0), bottom e − d1), lift T2 of k (κ = aV k 0 = 1, bottom k − d2). M = αT1 + βT2 at (α,β) ∈ {(1,0),(0,1),(1,1),(1,−1),(1,2)}; cW, pQ, pR, yW of M; Q1/R1/Y1(u_m, M) for the U_η basis. Level forms are affine in row 0, so polar gives everything. 40 generators, max 2724 terms.
+- c0,c1,c2 symbolic: slimgb TIMED OUT at 700 s (not a result). Fixed patterns, ω symbolic (sub_pat.py): www gives x_j^3 ∈ I (1 s); wwW gives x_j ∈ I (6 s). Lean then needs 4 pattern cores: www, wwW, wWw, Www; the other 4 patterns follow with ω' = −1 − ω.
+- sub_min.py (greedy generator minimisation): killed after 23 min (trials time out). Not a result.
+- sub_lift.py (lift certificates per pattern and j): started 18:19, stdout lost; restarted with a log at 18:30.
+- P7sV line 1279 diagnosis (from signatures): the goal is r{0,1,2} + r{3,4} ≤ dim W = 5, with r{0,1,2} ≤ 3 (by_contra) and r{3,4} ≤ 3 (w). At dim 8 this was 3 + 3 ≤ 6; at dim 7 it is the same counting drop. New math, not bookkeeping.
+- 18:43 CET: port/cs7/Port7c.lean (mk_port.py + cores_stub.lean) compiles, exit 0, peak anon 2.85 GiB. P7sub (geometric SubLevel: scale k, coordinates, decompI, move to row 0, row-0 gauge, polar/cT → Br.LN on MS), the P7aCs′ fill (dim E < 2 ⇒ P7sub) and the call-site hU (eQ eQ U = U, as in P7pN) are all done. Only the 4 algebraic cores subCore_{www,wwW,wWw,Www} are sorry stubs. P7pN: 3 std axioms.
+- sub_lift.py with all 41 un-normalised generators: lifts time out (300 s each). Killed; not a result. New route (sub_chart.py): α/β-coefficient generators (homogeneous in the e-lift variables), lift 1 in the chart x_k = 1, homogenise to x_k^N, and express the coefficients via the 5 evaluation points.
+- 18:54 CET checkpoint. Port7c.checkpoint.lean / c3.checkpoint.out saved (exit 0, peak anon 2.85 GiB). The plumbing is complete; the 4 cores are stubs.
+- Certificate routes for the cores: chart-free timed out (not a result); k-coordinates too big (804–8855 terms). csF coordinates are small: ≤ 1.3k term-products on www k=0/1/2, wwW k=1/2, Www k=0, and the rest are column-permuted copies.
+- Next: re-express Br.MS in csF coordinates (e' with x_k = 1; vs = −3k − (2/3)·1 + s·e'). P7sub gets a chart split on k (x_k ≠ 0). Generate the 12 cores: evaluation-expansion lemmas plus linear_combination with the (permuted) certificates. Not started.
+- P7sV line 1279 (old 482): new math, not bookkeeping (see ledger).
+- Ledger: 4 rows inserted before 'perm-pencil'.
+
+## Checkpoint 18:57 CET (5 Dec 2026): P7sV line-482 CAS check (port/r0/xsl5/cs/csL*.py)
+- Gap restated: branch B = {0,1,2}, U = U_η (η = (0,0,0,1,1)), dim W = 5, 1 ∈ W, r{3,4} ≤ 3, r{0,1,2} ≤ 3 (by_contra). The sorry needs r{0,1,2} + r{3,4} ≤ 5, so the gap is r{0,1,2} = r{3,4} = 3. In scope: G, q (oM) and aV (level + polar) constant on P and on Q. F is NOT in scope (P7qR needs n). iY: indicator of cols 3,4 ∉ W.
+- aA coordinates: Ŵ = A ⊕ B ⊕ <J>, A = Ŵ ∩ ker π_Q (dim 2, cols 0..2), B = Ŵ ∩ ker π_P (dim 2, cols 3,4), J_P ∉ A ⟺ iY. All U-conditions reduce to conditions on v0 ∈ A ⊕ B: aV, e2 (q) and S1/Q2/G3 of cQ(v0) constant per class.
+- Layer A: charts = echelon pivots of (A1, A2) on the 9 P positions and of (B1, B2) on the 6 Q positions, orbit reps under S3(rows) × S3(P cols) × S2(Q cols).
+
+## 19:01 CET checkpoint — line-482 layer A (running)
+- csL.py shards 0/1 running (timeout 3000, rsswd). Results so far (W-only, no non-degeneracy imposed): all consistent, dim 2–4; none UNIT.
+- Layer A without iY is not decisive: components may be degenerate (J_P∈A or J_Q∈B, i.e. r{0,1,2}<3 or r{3,4}<3).
+- Next: csL2.py = same system saturated by N_A=(J_P−A1−A2 off pivots), N_B=(J_Q−B1−B2 off pivots) (elim.lib sat) → dim / UNIT; then layer B (csB template).
+
+## 19:09 CET checkpoint — line-482
+- csL.py (unsaturated) stopped: all consistent dim 2–4, one TIMEOUT (not decisive; degenerate W allowed).
+- csL2.py (saturated by iY/rank conditions, shard 0 running): (00,01|03,04) dim 0; (00,01|03,14) dim 0; (00,01|13,23) UNIT; (00,10|03,04) dim 4; (00,10|03,14) dim 4. So layer A + non-degeneracy is CONSISTENT on some charts (as in P7aCs).
+- csLB.py written (layer B: L = rowZ U_η + 4 lifts, level cW/pQ/pR/yW coefficients in (m,n,mu), + layer A eqs, saturated by N_A,N_B). 144 level eqs on chart 0. Shard 0/2 running (to 600/chart). Shard 1 starts when csL2 shard 0 ends.
+
+## 19:35 CET checkpoint — line-482 layer B running
+- csLB.py restructured: J = sat(layerA, N_A, N_B) first, then + level eqs, slimgb, then sat again. 2 shards (to 600/chart, rsswd).
+- Layer B so far: (00,01|03,04) UNIT; (00,01|03,14) UNIT; (00,01|13,23) UNIT (already at layer A sat); (00,10|03,04) UNIT. Hard chart (00,01|03,13) (layer A TIMEOUT earlier) in progress on shard 1.
+- csL2 (layer A + non-degeneracy) partial: dim 0, dim 0, UNIT, dim 4, dim 4, dim 4, dim 4 → layer A alone consistent; level supplies the exclusion (same pattern as P7aCs).
+
+## 19:46 CET checkpoint — layer B progress
+- UNIT so far: (00,01|03,04) (00,01|03,14) (00,01|13,23) (00,10|03,04) (00,10|03,14) (00,10|03,24) (00,11|03,04) (00,01|13,14) (00,01|13,24) (00,10|03,13). TIMEOUT (T, not a result): (00,01|03,13) — split script csLBs.py ready (Rabinowitsch sub-charts), to run after shards end.
+- 19:59 CET: + (00,10|03,23) UNIT, (00,10|23,24) UNIT. 2nd TIMEOUT (T): rep14 (00,11|03,14). Remaining: 13,15,16,17. csLBc.py (certs/controls per Rabinowitsch sub-chart, B-only default) ready.
+- 20:17 CET: csLB.py both shards DONE: 15/18 UNIT, 3 TIMEOUT (T): rep1 (00,01|03,13), rep13 (00,11|03,13), rep14 (00,11|03,14).
+  rep1 Rabinowitsch split (z1*NA_i=1, z2*NB_j=1, A+B eqs): every NB0/NB1/NB3 sub-chart UNIT (≤1s); NB2 (c_23+d_23≠1) TIMEOUT 180s for NA0..2.
+  Now: csLBs.py with disjoint refinement (in NA_i≠0, add NB_l=0 for UNIT l) on rep1 and rep13.
+- 20:35 CET: rep1 (00,01|03,13) DECIDED: 21 direct sub-charts UNIT + 7 NB2 sub-charts UNIT under disjoint refinement (28/28). rep13 in progress (all UNIT so far), rep14 started.
+- 20:48 CET: rep13 (00,11|03,13) DECIDED: 28 direct sub-charts UNIT + 4 NB2 via disjoint refinement (all UNIT). rep14: NA0..4 done all UNIT (NA4NB2 via disjoint), NA5,6 running.
+  Controls rep0 sub-chart (NA0,NB0), level eqs only (layer A dropped): UNIT 0s; −yW T; −pR T; −pQ T (timeouts = T, not results); −cW UNIT; −ND (no non-degeneracy) UNIT 4s (!) → need positive control for encoding: ctl2.py (sub-L with subsets of lifts) queued. Cert (lift, B-only, rep0 (0,0)) running.
+- 20:57 CET: rep14 (00,11|03,14) DECIDED (all sub-charts UNIT; NA4/5 NB2 and NA6 NB3 via disjoint). ⇒ LAYER B: 18/18 charts UNIT (15 direct csLB, 3 via csLBs split). Exact over ℚ (slimgb).
+  Cert rep0 (0,0) full 146-gen lift: TIMEOUT 300s (T). Positive-control point search (1 lift, ints {0,±1,2}): none found. Running: ctl2 sub-L subsets (size 3,2; noND; 150s) and size-1 (600s).
+## 21:20 CET checkpoint — line-482 verdict E (layer B 18/18 UNIT)
+- Ledger rows added (6) before perm-pencil; backup port/r0/xsl5/cs/port-audit.before-L482.md.
+- Controls: only trivial {cW}+ND non-unit; non-trivial proper subsets all T. Cert liftstd-slimgb rep0 (0,0) running (to 600).
+- 21:22 CET: cert liftstd-slimgb T 600s. Watchdog gap found: inner timeout setpgid → Singular children unwatched (peaks seen ≤1.67 GB). Fixed: timeout --foreground in all csL*/ctl2 scripts. Nothing running. Ledger final for this pass.
+- 21:25 CET: csM.py (rep0, {pQ,pR,yW}, linear-elimination coordinates, cert+controls) running, rsswd + timeout --foreground.
+- 21:48 CET: csM reduced (6 aV-type vars eliminated, denominators cleared): {pQ,pR,yW} noND T 300s; +ND UNIT 1s; liftstd cert running (900s). csMmin.py greedy subset + cert running.
+- 22:13 CET: status: csMmin greedy subset = 19 gens (pR 8, yW 11, no pQ), UNIT w/ ND; its liftstd cert WATCHDOG-KILLED (4.26 GB, 21:54) = T. Full 124-gen liftstd cert T 984s (~3.6 GB). Control w/o yW T 240s.
+- 22:22 CET: csMmin2 low-degree-first minimal subset: 30 gens (pQ 10, pR 8, yW 12), max deg 3, max 56 terms; UNIT w/ ND. Controls (minus one gen, 120s) + liftstd cert (900s) running.
+## 22:49 CET checkpoint — line-482 certificate pass closed: cert T (124 gens 984s/3.6GB; 19-gen watchdog kill 4.26GB; 30-gen deg≤3 T 1009s/1.5GB). Controls non-trivial T. 4 ledger rows added. Nothing running.
+## 22:50 CET — line 482 vs P7sub (time-box 45 min)
+- Paper: P7sub needs hyp l (Fourier on cols 0..2), produced only by P7qR from n: 4 ≤ r{0,1,2}; line 1279 is inside by_contra G: r{0,1,2} ≤ 3 → l NOT in scope. K = W ⊓ ker aK{3,4} = A (dim 2, since J_Q ∉ B); pair exists iff aV(·,0) ≢ 0 on A.
+- csP.py running: P1 = 'no pair' + layer A + rank3 per chart; P2 = rational non-degenerate layer-A point (rational ⇒ l fails).
+- 22:56 CET: DONE. No reduction to P7sub (l out of scope at 1279; pair not forced on 11/18 charts; rational witness rep6 verified exactly in csP3.py). 4 ledger rows added. Nothing running.
+
+## 23:01 CET — P7aAk kernel-0 in Lean (scratch port/ak7/)
+- Plan: by_cases W⊓ker f = ⊥; ⊥ branch: a4 by counting; preimages z_k of (0,e_k); general G-difference lemma P7gV (P7gW without Y=0/S0=S1); point-form certificate (ak0pt.py) → linear_combination. Kernel-1 branch keeps old code with the a4 sorry (line-1182 sorry replaced by the case hyp).
+- 23:07 CET: ak0pt2.py point-form certs verified in sympy (P1 13 pts const cof; P2 12 pts const; P3 27 pts deg≤1, 33 terms). mk_ak.py → port/ak7/Port7a.lean (P7dP/P7dk/P7gV + by_cases K0 restructure). Compile c1 running.
+- 23:12 CET: c1 failed (heartbeats in P7aAk; P7gV/P7dk OK). Restructured: pure cores P7akC1-3 (per-instance expansion j_k, set_option maxHeartbeats), P7aAk maxHeartbeats 1e6. c2 compiling.
+
+## 23:21 CET checkpoint (P7aAk kernel-0, Lean)
+- c2 (restructured Port7a): WATCHDOG KILL, RssAnon 4.22 GB, no messages.
+- Diagnosis: T2 (full file, core bodies sorried) compiles clean, peak anon 2.96 GB, NO errors -> the whole P7aAk glue
+  (K0 split, rank-nullity a4, preimages, HP via P7gV x3 per pattern) elaborates. P7gV axioms = 3 standard.
+- T1 (cores only): peak anon 4.16 GB, plus Type-mismatch errors: instances with zero expansion were emitted as `(0)=0` (Nat).
+- Fix (mk_ak2.py): one small lemma P7akC{n}i{m} per point instance (hyp = HP conjunct at the point, `unfold P7dP at h;linear_combination h`),
+  zero instances dropped, cores just `have j:=lemma (HP pt).sel` + final linear_combination. Identity Σcof*ex+cofB*Q=1 re-asserted in sympy at generation.
+- Launched 23:21: T1b.lean (cores only) and Port7a.lean (c3), both under rsswd 4 GiB, timeout 770.
+- 23:24 T1b clean (3.50 GB). c3 (single file) WATCHDOG KILL 4.25 GB -> cores moved to scratch module ak7/olean/AkCores.{lean,olean} (lake env lean -R ak7/olean -o ...), Port7a4.lean imports it (LEAN_PATH=$LEAN_PATH:ak7/olean).
+- 23:28 c4 Port7a4: clean, 3.01 GB. Axioms P7aAk: +sorryAx (kernel-1 a4 only), P7gV: 3 std. Sorries: 3 real (P7aCs, kernel-1 a4, P7sV vZ).
+- 23:29 c5 control Port7a5 (P7aAk0 with hyp K ⇒ kernel-1 absurd): P7aAk0 axioms = 3 std -> kernel-0 V. Ledger rows added (4 rows, DECISIVE 23:29).
+- Step 2 (cs7 SubLevel cores) NOT started.
+
+## 23:50 CET checkpoint: SubLevel cores in csF coordinates (port/cs7/f/)
+- model.py: Lean-faithful model of Br.LN(Br.MSF …): MSF = a0•liftM (p0,0,0,q0,0) (cQm aE) l0 + a1•liftM (p1,0,0,q1,0) (cQm aS) l1,
+  aE = Fourier(e) with e_k = 1, aS = Fourier(s) on cols 0..2 with s_k = 0 and aA = 1 on cols 3,4 (vs = −3k₁ − (2/3)·1 + s·e′, s = 3y_k − 1).
+  Generators = (a0,a1)-coefficients of the 13 LN components (cW,pQ,pR,yW, Q1/R1/Y1 × uB), reduced mod w²+w+1.
+- lift.py (Singular lift, sympy-checked): all 12 (pattern, chart) certificates exact. Products Σ|mult|·|gen|:
+  www 542/610/610; wwW 751/2474/1304; Www 1223/781/(5281 direct); wWw (5222)/(23325)/676.
+- assemble.py: swap(1,2) renaming (fixes gauge col 0): wWw0←wwW0, wWw1←wwW2, Www2←Www1; all 12 re-verified exactly against the target generators -> certs12.pkl, max 2474 products (wwW1; can use wWw2 676 by swap).

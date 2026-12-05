@@ -1,0 +1,272 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:241:49: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:275:50: warning: Variable name `a` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _a
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:337:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:339:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:347:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:349:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:365:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:367:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:337:65: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:339:65: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:347:65: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:349:65: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:365:61: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:367:61: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:379:2: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:413:66: warning: This simp argument is unused:
+  Polynomial.degree_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:413:95: warning: Unused tactic linter: `norm_num` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:445:45: warning: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:445:54: warning: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:445:45: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [pQ, Q1, rowZ, Pi.add_apply, s5, Fin.sum_univ_four, ite_true,
+    ite_false, add_zero, zero_add, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:445:54: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [pQ, Q1, rowZ, Pi.add_apply, s5, Fin.sum_univ_four, ite_true,
+    ite_false, add_zero, zero_add, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:493:18: warning: This simp argument is unused:
+  ub11111
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [V11111]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:498:18: warning: This simp argument is unused:
+  ub11111
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [V11111]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:502:52: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [yW, s5, ite_true, ite_false, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:503:18: warning: This simp argument is unused:
+  ub11111
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [V11111]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:507:52: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [R1, s5, ite_true, ite_false, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:512:52: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [R1, s5, ite_true, ite_false, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:517:52: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [R1, s5, ite_true, ite_false, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:522:52: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [Y1, s5, ite_true, ite_false, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:527:52: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [Y1, s5, ite_true, ite_false, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:532:52: warning: This simp argument is unused:
+  Fin.sum_univ_four
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [Y1, s5, ite_true, ite_false, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:609:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:609:60: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:631:42: warning: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:640:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:644:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:646:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:648:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:650:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:654:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:656:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:660:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:664:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:666:23: warning: this constant has no effect on the linear combination; it can be dropped from the term
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1028:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1138:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1138:28: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1156:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1213:54: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1217:57: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1238:237: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1239:361: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1240:361: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1250:237: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1251:361: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1252:361: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1263:236: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1264:360: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1265:360: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1213:51: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1213:54: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1217:54: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1217:57: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1238:237: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1239:361: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1240:361: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1250:237: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1251:361: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1252:361: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1263:236: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1264:360: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1265:360: warning: Unused tactic linter: `linear_combination c` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/pequalnp/gct219/port/ak7/Port7a4.lean:1323:6: warning: declaration uses `sorry`
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7sV' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7pN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.P7geo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.her_11111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7pN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7aAk' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7gV' depends on axioms: [propext, Classical.choice, Quot.sound]
