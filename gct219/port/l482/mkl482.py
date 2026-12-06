@@ -1,10 +1,12 @@
 """Deterministic generator, line-482 RED: L482Defs.lean (pure-algebra model), L482Stubs.lean (18 orbit charts;
 hard orbits 1, 13, 14 split into 7x4 Rabinowitsch sub-charts), and m7/Port7m_r.lean (P7gap pinned + P7l482 wired into P7sV)."""
 import itertools, sys
-sys.path.insert(0, '/workspace/pequalnp/gct219/port/r0/xsl5/cs')
+import os as _os
+PORT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))  # .../gct219/port (repo-relative)
+sys.path.insert(0, PORT + '/r0/xsl5/cs')
 from csL import reps, Ppos, Qpos
 HARD = (1, 13, 14)
-OUT = '/workspace/pequalnp/gct219/port/l482/olean/'
+OUT = PORT + '/l482/olean/'
 HDR = 'open PEqualNP.Outside.L_gct_215\nnoncomputable section\nnamespace PEqualNP.Outside.L_gct_215\nnamespace Br\nopen Aa\n'
 FTR = 'end Br\nend PEqualNP.Outside.L_gct_215\n'
 defs = r'''import SubDefs
@@ -69,11 +71,11 @@ for ci, ch in enumerate(reps):
 st.append(FTR)
 names = [l.split()[1] for x in st for l in x.split('\n') if l.startswith('lemma ')]
 st.append('\n'.join(f'#print axioms PEqualNP.Outside.L_gct_215.Br.{n}' for n in names) + '\n')
-import json; json.dump({'map': [(ci, cn(ch), ('S482_' + cn(ch) + '__*' if ci in HARD else 'C482_' + cn(ch))) for ci, ch in enumerate(reps)]}, open('/workspace/pequalnp/gct219/port/l482/stubmap.json', 'w'), indent=0)
+import json; json.dump({'map': [(ci, cn(ch), ('S482_' + cn(ch) + '__*' if ci in HARD else 'C482_' + cn(ch))) for ci, ch in enumerate(reps)]}, open(PORT + '/l482/stubmap.json', 'w'), indent=0)
 open(OUT + 'L482Defs.lean', 'w').write(defs)
 open(OUT + 'L482Stubs.lean', 'w').write('\n'.join(st))
 # RED main from the Step-0 thin main
-M = open('/workspace/pequalnp/gct219/port/m7/Port7m_s.lean').read()
+M = open(PORT + '/m7/Port7m_s.lean').read()
 gap = r'''/-- line-482 gap core (RED): branch B = {0,1,2} of P7pN, both ranks 3. All hypotheses in scope at the call site. -/
 lemma P7gap {L:Submodule ℂ aC} (hL:aD L) (h7:aX L=7) {i:Fin 4} (Z:u L i=3)
   (J:Pi.single 3 (1:ℂ)-Pi.single 4 1∈U L i)
@@ -96,5 +98,5 @@ a, b = 'abbrev MidCase7u3', '    vZ (W L\' i) A (by rw[q];sorry)'
 assert M.count(a) == 1 and M.count(b) == 1
 M = M.replace(a, gap + a).replace(b, '    vZ (W L\' i) A (by rw[q];exact P7l482 a N M J t e w G)')
 M = M.replace('#print axioms Ac.Af.P7sV\n', '#print axioms Ac.Af.P7sV\n#print axioms Ac.Af.P7l482\n#print axioms Ac.Af.P7gap\n', 1)
-open('/workspace/pequalnp/gct219/port/m7/Port7m_r.lean', 'w').write(M)
+open(PORT + '/m7/Port7m_r.lean', 'w').write(M)
 print('stubs', sum(x.count('sorry') for x in st), 'main sorries', M.count('sorry'))

@@ -53,7 +53,9 @@ for pa, pb in itertools.combinations(Ppos, 2):
         if key in seen: continue
         reps.append((pa, pb, qa, qb))
         for g in G: seen.add((frozenset([g(pa), g(pb)]), frozenset([g(qa), g(qb)])))
-SING = '/workspace/pequalnp/gct219/port/venv-sing/lib/python3.13/site-packages/sage_wheels/bin/Singular'
+import os as _os
+PORT = _os.path.abspath(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..', '..'))  # .../gct219/port
+SING = _os.environ.get('SING', PORT + '/venv-sing/lib/python3.13/site-packages/sage_wheels/bin/Singular')
 def gb(eqs, label, to=300, extra=''):
     vs0 = sorted({str(s) for e in eqs for s in e.free_symbols})
     ren = {sp.Symbol(nm): sp.Symbol(f'v{i+1}') for i, nm in enumerate(vs0)}

@@ -1,5 +1,6 @@
 """Deterministic split of m7/Port7m_k1.lean into olean modules P7mS1..S3 + a thin main file m7/Port7m_s.lean."""
-import sys
+import sys, os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))  # repo-relative: run from anywhere
 SRC = 'Port7m_k1.lean'
 L = open(SRC).read().split('\n')
 find = lambda pred, start=0: next(i for i in range(start, len(L)) if pred(L[i]))
