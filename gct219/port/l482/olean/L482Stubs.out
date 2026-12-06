@@ -1,0 +1,710 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:9:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:18:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:18:6: warning: The declaration 'S482_00_01_03_13__02_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:26:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:26:6: warning: The declaration 'S482_00_01_03_13__02_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:34:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:34:6: warning: The declaration 'S482_00_01_03_13__02_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:42:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:42:6: warning: The declaration 'S482_00_01_03_13__02_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:50:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:50:6: warning: The declaration 'S482_00_01_03_13__10_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:58:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:58:6: warning: The declaration 'S482_00_01_03_13__10_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:66:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:66:6: warning: The declaration 'S482_00_01_03_13__10_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:74:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:74:6: warning: The declaration 'S482_00_01_03_13__10_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:82:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:82:6: warning: The declaration 'S482_00_01_03_13__11_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:90:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:90:6: warning: The declaration 'S482_00_01_03_13__11_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:98:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:98:6: warning: The declaration 'S482_00_01_03_13__11_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:106:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:106:6: warning: The declaration 'S482_00_01_03_13__11_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:114:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:114:6: warning: The declaration 'S482_00_01_03_13__12_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:122:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:122:6: warning: The declaration 'S482_00_01_03_13__12_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:130:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:130:6: warning: The declaration 'S482_00_01_03_13__12_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:138:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:138:6: warning: The declaration 'S482_00_01_03_13__12_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:146:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:146:6: warning: The declaration 'S482_00_01_03_13__20_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:154:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:154:6: warning: The declaration 'S482_00_01_03_13__20_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:162:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:162:6: warning: The declaration 'S482_00_01_03_13__20_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:170:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:170:6: warning: The declaration 'S482_00_01_03_13__20_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:178:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:178:6: warning: The declaration 'S482_00_01_03_13__21_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:186:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:186:6: warning: The declaration 'S482_00_01_03_13__21_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:194:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:194:6: warning: The declaration 'S482_00_01_03_13__21_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:202:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:202:6: warning: The declaration 'S482_00_01_03_13__21_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:210:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:210:6: warning: The declaration 'S482_00_01_03_13__22_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:218:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:218:6: warning: The declaration 'S482_00_01_03_13__22_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:226:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:226:6: warning: The declaration 'S482_00_01_03_13__22_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:234:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:234:6: warning: The declaration 'S482_00_01_03_13__22_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:316:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:325:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:334:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:343:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:352:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:361:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:370:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:379:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:388:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:397:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:406:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:415:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:415:6: warning: The declaration 'S482_00_11_03_13__01_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:423:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:423:6: warning: The declaration 'S482_00_11_03_13__01_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:431:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:431:6: warning: The declaration 'S482_00_11_03_13__01_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:439:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:439:6: warning: The declaration 'S482_00_11_03_13__01_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:447:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:447:6: warning: The declaration 'S482_00_11_03_13__02_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:455:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:455:6: warning: The declaration 'S482_00_11_03_13__02_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:463:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:463:6: warning: The declaration 'S482_00_11_03_13__02_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:471:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:471:6: warning: The declaration 'S482_00_11_03_13__02_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:479:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:479:6: warning: The declaration 'S482_00_11_03_13__10_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:487:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:487:6: warning: The declaration 'S482_00_11_03_13__10_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:495:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:495:6: warning: The declaration 'S482_00_11_03_13__10_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:503:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:503:6: warning: The declaration 'S482_00_11_03_13__10_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:511:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:511:6: warning: The declaration 'S482_00_11_03_13__12_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:519:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:519:6: warning: The declaration 'S482_00_11_03_13__12_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:527:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:527:6: warning: The declaration 'S482_00_11_03_13__12_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:535:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:535:6: warning: The declaration 'S482_00_11_03_13__12_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:543:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:543:6: warning: The declaration 'S482_00_11_03_13__20_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:551:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:551:6: warning: The declaration 'S482_00_11_03_13__20_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:559:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:559:6: warning: The declaration 'S482_00_11_03_13__20_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:567:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:567:6: warning: The declaration 'S482_00_11_03_13__20_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:575:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:575:6: warning: The declaration 'S482_00_11_03_13__21_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:583:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:583:6: warning: The declaration 'S482_00_11_03_13__21_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:591:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:591:6: warning: The declaration 'S482_00_11_03_13__21_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:599:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:599:6: warning: The declaration 'S482_00_11_03_13__21_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:607:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:607:6: warning: The declaration 'S482_00_11_03_13__22_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:615:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:615:6: warning: The declaration 'S482_00_11_03_13__22_14' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:623:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:623:6: warning: The declaration 'S482_00_11_03_13__22_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:631:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:631:6: warning: The declaration 'S482_00_11_03_13__22_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:713:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:713:6: warning: The declaration 'S482_00_11_03_14__01_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:721:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:721:6: warning: The declaration 'S482_00_11_03_14__01_13' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:729:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:729:6: warning: The declaration 'S482_00_11_03_14__01_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:737:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:737:6: warning: The declaration 'S482_00_11_03_14__01_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:745:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:745:6: warning: The declaration 'S482_00_11_03_14__02_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:753:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:753:6: warning: The declaration 'S482_00_11_03_14__02_13' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:761:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:761:6: warning: The declaration 'S482_00_11_03_14__02_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:769:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:769:6: warning: The declaration 'S482_00_11_03_14__02_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:777:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:777:6: warning: The declaration 'S482_00_11_03_14__10_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:785:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:785:6: warning: The declaration 'S482_00_11_03_14__10_13' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:793:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:793:6: warning: The declaration 'S482_00_11_03_14__10_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:801:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:801:6: warning: The declaration 'S482_00_11_03_14__10_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:809:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:809:6: warning: The declaration 'S482_00_11_03_14__12_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:817:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:817:6: warning: The declaration 'S482_00_11_03_14__12_13' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:825:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:825:6: warning: The declaration 'S482_00_11_03_14__12_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:833:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:833:6: warning: The declaration 'S482_00_11_03_14__12_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:841:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:841:6: warning: The declaration 'S482_00_11_03_14__20_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:849:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:849:6: warning: The declaration 'S482_00_11_03_14__20_13' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:857:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:857:6: warning: The declaration 'S482_00_11_03_14__20_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:865:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:865:6: warning: The declaration 'S482_00_11_03_14__20_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:873:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:873:6: warning: The declaration 'S482_00_11_03_14__21_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:881:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:881:6: warning: The declaration 'S482_00_11_03_14__21_13' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:889:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:889:6: warning: The declaration 'S482_00_11_03_14__21_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:897:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:897:6: warning: The declaration 'S482_00_11_03_14__21_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:905:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:905:6: warning: The declaration 'S482_00_11_03_14__22_04' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:913:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:913:6: warning: The declaration 'S482_00_11_03_14__22_13' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:921:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:921:6: warning: The declaration 'S482_00_11_03_14__22_23' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:929:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:929:6: warning: The declaration 'S482_00_11_03_14__22_24' contains '__', which does not follow the mathlib naming conventions. Consider using single underscores instead.
+
+Note: This linter can be disabled with `set_option linter.style.nameCheck false`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:1011:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:1020:6: warning: declaration uses `sorry`
+/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean:1029:6: warning: declaration uses `sorry`
+'PEqualNP.Outside.L_gct_215.Br.C482_00_01_03_04' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__02_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__02_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__02_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__02_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__10_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__10_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__10_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__10_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__11_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__11_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__11_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__11_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__12_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__12_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__12_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__12_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__20_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__20_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__20_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__20_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__21_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__21_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__21_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__21_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__22_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__22_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__22_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_01_03_13__22_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.G482_00_01_03_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_01_03_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_01_03_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_01_13_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_01_13_23' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_01_13_24' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_10_03_04' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_10_03_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_10_03_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_10_03_23' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_10_03_24' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_10_23_24' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_11_03_04' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__01_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__01_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__01_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__01_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__02_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__02_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__02_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__02_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__10_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__10_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__10_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__10_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__12_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__12_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__12_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__12_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__20_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__20_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__20_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__20_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__21_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__21_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__21_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__21_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__22_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__22_14' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__22_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_13__22_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.G482_00_11_03_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_11_03_13' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__01_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__01_13' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__01_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__01_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__02_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__02_13' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__02_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__02_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__10_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__10_13' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__10_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__10_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__12_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__12_13' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__12_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__12_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__20_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__20_13' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__20_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__20_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__21_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__21_13' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__21_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__21_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__22_04' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__22_13' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__22_23' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.S482_00_11_03_14__22_24' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.G482_00_11_03_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_11_03_14' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_11_03_23' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_11_03_24' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.C482_00_11_23_24' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

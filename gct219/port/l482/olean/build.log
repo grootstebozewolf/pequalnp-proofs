@@ -1,0 +1,8 @@
+L482Defs rc=0 4s peak single-proc VmRSS 6605596 kB; peak RssAnon 260036 kB; peak RssFile 6345560 kB; exit 0 errors=0
+L482Stubs rc=0 8s peak single-proc VmRSS 6861200 kB; peak RssAnon 488424 kB; peak RssFile 6372776 kB; exit 0 errors=0
+Port7m_r rc=1 1s peak single-proc VmRSS 824544 kB; peak RssAnon 62728 kB; peak RssFile 761816 kB; exit 1 errors=1
+DONE
+Port7m_r rc=0 6s peak single-proc VmRSS 6783676 kB; peak RssAnon 356068 kB; peak RssFile 6427608 kB; exit 0 errors=0
+DONE
+L482Stubs rc=0 68s peak single-proc VmRSS 6790328 kB; peak RssAnon 461284 kB; peak RssFile 6329044 kB; exit 0 errors=0
+DONE

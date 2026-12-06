@@ -1,0 +1,10 @@
+| rep0 (00,01│03,04) noND | 1 | a_10 | -1 | yes | 5-term gen |
+| rep0 (00,01│03,04) noND | 2 | a_02 | 1 | yes | 5-term gen |
+| rep0 (00,01│03,04) noND | 3 | lam0 | 15 | yes | 5-term gen |
+| rep0 (00,01│03,04) noND | 4 | b_02 | 1 | yes | 5-term gen |
+| rep0 (00,01│03,04) noND | 5 | b_10 | -1 | yes | 5-term gen |
+| rep0 (00,01│03,04) noND | 6 | c_13 | -1 | yes | 5-term gen |
+| rep0 (00,01│03,04) noND | 7 | lam2 | 15 | yes | 5-term gen |
+| rep0 (00,01│03,04) noND | 8 | d_13 | -1 | yes | 5-term gen |
+| rep0 (00,01│03,04) noND | 9 | lam1 | 15 | yes | 6-term gen |
+| rep0 (00,01│03,04) noND | 10 | lam3 | 15 | yes | 6-term gen |

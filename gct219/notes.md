@@ -1318,3 +1318,110 @@ C 111/180 E, 36 M_p-only, 33 unresolved (25 ms60 timeouts, 2 msolve segfaults, 6
 - lift.py (Singular lift, sympy-checked): all 12 (pattern, chart) certificates exact. Products Σ|mult|·|gen|:
   www 542/610/610; wwW 751/2474/1304; Www 1223/781/(5281 direct); wWw (5222)/(23325)/676.
 - assemble.py: swap(1,2) renaming (fixes gauge col 0): wWw0←wwW0, wWw1←wwW2, Www2←Www1; all 12 re-verified exactly against the target generators -> certs12.pkl, max 2474 products (wwW1; can use wWw2 676 by swap).
+
+## 00:22 CET checkpoint (RGR, P7aCs via SubLevel cores)
+- RED done: merged scratch port/m7/Port7m_red.lean (mk_merge.py red; base ak7/Port7a4 + cs7 plumbing, imports AkCores + SubDefs).
+  Restated 4 stubs subCore_{www,wwW,wWw,Www} in csF coordinates: (hk : (e0=1∧s0=0)∨(e1=1∧s1=0)∨(e2=1∧s2=0)) (H : ∀ a0 a1, LN (MSF c e s l0 l1 p0 q0 p1 q1 a0 a1)) : False.
+  New P7sub: chart on X_k ≠ 0, e' = X_k⁻¹•e, vs = −3k₁ − (2/3)•1 + (3Y_k−1)•e', lifts, MSF = a0•M0F + a1•M1F. Elaborates, exit 0, 3.06 GB.
+  Sorry decls: 4 stubs + P7aAk (kernel-1) + P7sV. P7aCs/P7sub/subCoreAll: sorryAx only via stubs.
+- Statements vs CAS: each (pattern, chart) system is UNIT (certs12.pkl exact) -> no QEX.
+- Naive Lean point evaluation: T1 (2 lemmas) OOM 4.2 GB at 477 s; generic cW/pQ/pR polarisation file 3.6 GB -> split into module chain
+  cs7/f/olean: SubDefs (defs, M0F/M1F_zero/succ) -> SubG1 (cW,pQ,Q1) -> SubG2 (pR) -> SubG3 (yW) -> SubG4 (R1) -> SubG5 (Y1) -> SubC_<tag> (ev lemmas + core) x12 -> SubCores (stubs).
+- 00:22 build.sh chain started.
+- 00:31–00:44 GREEN Lean: SubDefs + SubG1..5 built (peaks 0.35/0.68/3.47/2.98/1.08/1.39 GB). SubC_www0/wwW1 (all ev lemmas in one module) killed at 4.25–4.31 GB (T):
+  memory accumulates across ev lemmas (single ev lemma: Y10_1 1.79 GB, pR_0 0.67 GB peak). grind instead of ring: also 4.26 GB (T).
+  Fix: one SubE_<tag>_<n> module per ≤20k-product group of ev lemmas (est3.py), core module imports them. wwW1 cert now from wWw2 by swap(1,2).
+- 01:08 CET: SubE modules building in sorted order (Www*, wWw* done, all errors=0, max anon 2.31 GB); www*/wwW* SubE next, then SubC x12, SubCores. Merged green file m7/Port7m_green.lean generated (3 sorry tokens: kernel-1 a4 comment+sorry, P7sV vZ).
+## 01:22 CET checkpoint (GREEN modules done)
+- All SubE modules built errors=0 (max RssAnon 2.31 GB). SubC×12: 11 ok first pass (RssAnon 0.60–1.46 GB, 10–79 s);
+  SubC_wWw2 failed only on duplicated `end Br/end ns` trailer (generator bug: last section carried global FTR).
+  Fixed mksub2.py (strip FTR from last coretxt) + file; rebuilt SubC_wWw2 rc=0 16s 0.96 GB.
+- SubCores rc=0 7s 0.30 GB: subCore_www/wwW/wWw/Www depend on [propext, Classical.choice, Quot.sound] → V.
+- Running: m7/Port7m_green.lean (rsswd 4GiB, 770s) + determinism regen in cs7/fdet.
+- 01:26 CET: Port7m_green.lean (1529 lines, 173 kB; imports AkCores + SubCores) exit 0, peak RssAnon 3.07 GB, 0 errors.
+  #print axioms: P7aCs, P7sub, Br.subCoreAll, P7gV, P7pN, P7geo = [propext, Classical.choice, Quot.sound] (V).
+  P7aAk, P7sV keep sorryAx. Sorry decls = 2 (l.1302 P7aAk kernel-1 a4; l.1469 P7sV `vZ … sorry`, = old 1279).
+- REFACTOR: regen in cs7/fdet (venv python mksub2.py '' + mktop.py, fixed generator) → 77 files byte-identical to cs7/f/olean
+  (SubDefs, SubG1..5, 57 SubE, 12 SubC, SubCores, mods.json). Main file 3.07 GB < 4 GiB. Ledger rows written 01:3x.
+
+## 02:00 CET checkpoint (RGR rung 2: P7aAk kernel-1 a4 sorry)
+- Finding: the old kernel-1 `a4 : (W L i).map f = ⊤` is FALSE in kernel 1 (rank–nullity: dim map = 4 < 5). Branch replaced wholesale
+  (m7/Port7m_k1.lean from Port7m_green; Port7m_green untouched): φ ≠ 0 with W.map f = ker φ (exists_le_ker_of_lt_top + finrank),
+  φ(1,0)=0 via 1∈W (f 1 = (−3/2,0)), chart m with φ(0,e_m)≠0, preimages z_i of (0, e_{fr m i} − p_{fr m i}/p_m e_m); r-charts nested
+  (ar≠0 → ar=1 | ar=0,sr=1 | ar=sr=0,br=1); T applied to la•1 + Σ t_i z_i + mu•r' (la gives the S1/Q2 parts) → HP (K1HP_P1/2/3).
+- k1/model.py Lean-faithful (P7dP from AkCores, P7gV centring); coeffs: 25 nonzero (la,t,mu)-cubic coefficients per pair.
+- CAS cross-check: all 36 ak1 charts: ℚ(ω)-span of Lean coefficients == span of ak1_eqs generators (rank test) → EQUAL 36/36; GB={1}, no QEX.
+- Lifts (Singular, ℚ): plain 36/36 exact; nested r-charts much smaller for P2/P3 (14026 → 298 products). Per core min chosen; max 9809.
+- Reduction: m-orbits under column perms (36→15) possible via τ relabelling, not used: cores are cheap after nesting.
+- Lean: first design (expanded point lemmas, generic Y) hit maxRecDepth/elaboration cost (1 lemma 293 s, 3.0 GB) → dropped;
+  now one module per core: subst chart, unfold HP, ≤24 point instances, k_α by linear_combination, final cert. Probing.
+- 02:38 CET: one-module-per-core with point instances inline: K1C_P1_00 OOM 4.21 GB (T, 235 s). Fix: k1dP (P7dP as P7dd∘P7kJ
+  factored, 6 products instead of ~60 monomials) + point lemmas K1q_* in separate K1X_<core>_<g> modules (≤1200 literal terms/module),
+  core module only does k_α + cert. K1X_P1_00_0..2 ok (2.02/1.98/0.78 GB), K1C_P1_00 ok 94 s 3.38 GB (max cert, 9809 products).
+- RED: m7/Port7m_k1red.lean (K1Defs + 36 sorry stubs K1C_<pat>_<m><n>) exit 0, 0 errors, 3.84 GB; P7aAk sorryAx only via stubs;
+  37 sorry decls (36 stubs + P7sV). Fixes on the way: name clash h1/h2, φy fst, hy via div_mul_cancel₀, K1kJ (no ring in column proofs).
+- 02:40 green.sh running (all K1X, K1C, K1Cores), then Port7m_k1.lean.
+- 03:23 CET GREEN done: 87/87 k1 modules errors=0 (max 3.76 GB). Port7m_k1.lean exit 0, 0 errors, 3.87 GB;
+  #print axioms P7aAk = [propext, Classical.choice, Quot.sound]. Sorry count 1 (P7sV l.1610). REFACTOR: k1det regen 89/89 + 2 main
+  files byte-identical. Ledger rows written (RED, certs, T attempts, build, REFACTOR, DECISIVE). Port7m_green untouched (00:58 mtime).
+
+## Rung 4 — line 482 (P7sV), RGR (from 06:12 CET)
+- 06:20 CET Step 0 V: m7/mksplit.py splits Port7m_k1.lean -> m7/olean/P7mS1 (898 l), P7mS2 (402), P7mS3 (259, P7aAk) + thin
+  m7/Port7m_s.lean (86 l). build_m7.sh under rsswd/timeout: S1 2.71 GB 159 s, S2 0.68 GB, S3 1.56 GB, main 0.35 GB (was 3.87 GB).
+  Axioms clean for P7pN/P7geo/her_11111/P7aCs/P7sub/subCoreAll/P7aAk/P7gV; P7sV sorryAx (l.482 only). mksplit regen byte-identical.
+- 06:22 CET RED: l482/mkl482.py -> l482/olean/L482Defs (V482, M482, LA482; LN from SubDefs), L482Stubs (15 chart stubs + 3 hard
+  orbits (reps 1,13,14) as 28 Rabinowitsch sub-chart stubs each, chart lemma proved from them by fin_cases), m7/Port7m_r.lean
+  (P7gap pinned with all call-site hyps, P7l482 wired into P7sV). All compile (0.26/0.49/0.36 GB). Cross-check crossl482.py running
+  (chart 0: layer A span 56=56=56, level 144=144=144 MATCH).
+- 06:23 CET GREEN probe pa: rep0, no ND, {cW,pQ,pR,yW}, 10 linear vars eliminated (incl. lam0..3 via cW), liftstd slimgb, 1100 s.
+- 06:24–07:13 CET GREEN batch (rep0 only, rsswd 4 GiB, timeout --foreground), all certificates T / none:
+  pa: noND {cW,pQ,pR,yW}, 10 linear elims (lam0..3 via cW, a_10,a_02,b_02,b_10,c_13,d_13), 122 gens, liftstd slimgb: T 1223 s, 4.02 GB.
+  pb: same + degBound 4 (slimgb reaches {1} at degBound 4 in 12 s): liftstd killed by me at 431 s, 2.6 GB and rising (T).
+  staged: degBound-3 slimgb gives linear a_20-a_21+b_20-b_21; its liftstd cert = 11 gens, 134 terms, deg 2 (Singular CHK, 150 s, 1.65 GB);
+   after eliminating a_20, no further linear element; {1} only at degBound 4 (no fine-grained chain).
+  pc: ND(0,0) + elims, slimgb {1} at degBound 3 in 1 s, but liftstd at degBound 3 returns non-unit (196 s, 1.86 GB).
+  [CORRECTION 07:56 CET] pc's non-unit G[1] is an incomplete degBound-3 lift, not evidence of solutions. The noND set {cW,pQ,pR,yW}
+  (csLBc_eqs0.pkl, 10 elims + a_20) IS unit, slimgb {1} at degBound 4 in 12–13 s (p5.out, pb): E, and chart 0 needs no rank condition.
+  Macaulay (flint, exact): degree 3, original coords + ND, 9135x8319: no certificate (91 s, 1.29 GB); degree 3 in elim coords
+   (3521x587): none. Degree 4 Macaulay ~27k rows x ~10k cols dense: not attempted (over budget).
+  Stopped GREEN per brief.
+- 07:27 CET crossl482 18/18 MATCH (layer A ranks 56 on charts 0,3,6,11,12,17 = Q pivots in one row, 57 on the other 12; same in Lean and CAS;
+  layer B 144 everywhere). subcross.py: 84/84 S482 leaves match the CAS sub-charts (NA/NB exact, index map), 0 QEX.
+  L482Stubs rebuilt with 3 sorry-free glue lemmas G482_* (axioms clean); 99 sorry leaves (15 C482 + 84 S482), map in l482/stubmap.json.
+  Pivot table rep0: a_10 −1, a_02 1, lam0 15, b_02 1, b_10 −1, c_13 −1, lam2 15, d_13 −1, lam1 15, lam3 15, (staged) a_20 1 — all const.
+- 07:30 CET STOP GREEN (brief: certificates keep blowing up on the easiest chart). Ledger rows + DECISIVE written. Plain charts not started,
+  hard orbits held. Nothing running.
+- 07:59–08:15 CET trace replay chart 0 (l482/tr.py; same 144 gens = csLBc_eqs0 cW 4 + pQ 16 + pR 41 + yW 83 [the "146" in the brief = these
+  + the 2 ND gens of the ND runs; the noND set is 144], same 10 sympy constant-pivot elims, a_20 via the degBound-3 slimgb element, NO simplify
+  so indices are kept, degBound 4):
+  lin stage: liftstd(slimgb) degBound 3 → 4050·(a_20−a_21+b_20−b_21) with cofactors written to tr_lin.txt, 185 s, 1.65 GB.
+  main stage: liftstd(slimgb) degBound 4 on J11: WATCHDOG KILL at 4.25 GB, ~14 min (T). bs.py (back-substitution to the original
+  gens + sympy check) is written but has nothing to run on.
+  Trace evidence (option(prot)): plain slimgb on the same J11 does the whole run — counter 10428, NF 1569, product criterion 317629 —
+  in 9 s at 155 MB maxmem → {1}. The identical liftstd run (tracking module) reached counter ~8.5k (same degree-4 blocks) in 300 s at
+  2.64 GB, then was killed at 4.25 GB in the full run. Ideal membership is cheap; COFACTOR EXTRACTION is the bottleneck (tracking-module
+  growth, roughly ×30 time and ×17–27 memory over the same reductions).
+- 08:20–08:28 CET representativeness (probe5, noND {cW,pQ,pR,yW}, constant-pivot elims, degBound slimgb):
+  chart 13: 10 constant pivots (a_01 1, b_01 1, b_02 1, lam1 15, c_04 1, lam2 15, d_04 1, lam3 15, a_02 1, lam0 15); no {1} at degBound 3
+  or 4, degBound 5 T at 300 s (1.44 GB). chart 14: 10 constant pivots (a_01, b_01, b_02, c_04, d_04, a_02 coeff 1; lam0..3 coeff 15);
+  no {1} at 3, degBound 4 T at 300 s (1.95 GB). Sub-chart (0,0) with Rabinowitsch z·N−1: {1} at degBound 4 in 1 s for both (0.09 GB).
+  So chart 0 is NOT representative: the hard orbits need the rank (ND) hypothesis.
+- 08:30 CET leaf audit (E, pending a certificate). Leaf hyps: hp (pivots), hA (layer A), hB (LN level: cW,pQ,pR,yW + Q1/R1/Y1 vs uB = μ-coeffs),
+  hNA/hNB (rank 3). Chart 0: {1} from hp + hB alone → hA, hNA, hNB unused for False (chart 0's leaf can be stated without them, E).
+  Charts 13/14: hp + hB alone not shown unit (T); with one N_A, N_B Rabinowitsch pair unit → hNA/hNB used there.
+  The nonvanishing hyps are not only for the chart decomposition on the hard orbits.
+- 08:30 CET rank bridge, written only (which theorem gets certified):
+  call site (P7sV, branch B={0,1,2}): hL: aD L', aX L'=7, u L' i=3, J: e3−e4∈U, t: eQ(U) const on {0,1,2}, dim W=5, rA=r{0,1,2}=3, rB=r{3,4}=3.
+  (i) U = U_η: eQ(U) ⊆ {z0=z1=z2, z3=z4} (t, J) and dim eQ(U) = 5−u = 2 → equal. Consumes u, J, t. [unwritten; same argument as hU in P7sV]
+  (ii) L' = rowZ U_η + 4 lifts (row 0 = p e0 + q e3, bottom cQ(v0)+λ·1): consumes aX=7, (i), hL's definition of the rows. hL also gives LN on
+       every element of L' → hB (after interpolation in (m,n,μ)). [unwritten]
+  (iii) W = ⟨1⟩ + bH-image: aA coordinates Ŵ = A ⊕ B ⊕ ⟨J⟩, dim A = dim B = 2 (ledger row 384). Consumes dim W=5, rA=3, rB=3.
+       rank ≤ 3 (all 4×4 minors vanish) is consumed HERE: it makes the P-projection spanned by A1, A2, J_P, so the parametrization has
+       no separate minor hypothesis. rank ≥ 3 (a 3×3 minor ≠ 0) ⟺ J_P ∉ span(A1,A2) ⟺ (chart-normalised, J_P has 1 at both pivots, so the
+       only candidate is A1+A2) ∃ non-pivot p: 1 − A1 p − A2 p ≠ 0 = hNA; same for hNB. The bridge lemma "finrank = 3 → hNA" is the
+       chart-specific form of the minor; it is not a different minor, but it has to be written. [unwritten]
+  (iv) chart choice: a nonzero 2×2 minor of (A1,A2) at pivots (pa,pb) → normalise → hp; S3×S3×S2 to one of 18 orbit reps; needs
+       invariance of LN/LA482 under the symmetry. [unwritten]
+  (v) hA (layer A: aV, e2, S1/Q2/G3 of cQ(v0) constant on P and Q) from oM/t-type facts; not needed for chart 0, so it is extraneous there.
+  → leaf (hp, hA, hB, hNA, hNB ⊢ False) → certificate (chart 0: hp + hB only; hard orbits: hp + hB + one N_A, N_B pair).
+  Missing for V: everything in (i)–(iv) plus interpolation, and any cofactor certificate at all.

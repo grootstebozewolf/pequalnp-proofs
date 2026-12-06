@@ -1,0 +1,1 @@
+../rsswd.sh: line 21: 1737713 Killed                  setsid "$@"

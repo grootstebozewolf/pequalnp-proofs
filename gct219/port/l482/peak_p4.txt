@@ -1,0 +1,4 @@
+peak single-proc VmRSS 164236 kB; peak RssAnon 153280 kB; peak RssFile 15904 kB; exit 0
+peak single-proc VmRSS 165240 kB; peak RssAnon 154280 kB; peak RssFile 16096 kB; exit 0
+peak single-proc VmRSS 155624 kB; peak RssAnon 144664 kB; peak RssFile 15868 kB; exit 0
+peak single-proc VmRSS 1660868 kB; peak RssAnon 1649912 kB; peak RssFile 15972 kB; exit 0

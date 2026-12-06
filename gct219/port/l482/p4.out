@@ -1,0 +1,5 @@
+H a_20-a_21+b_20-b_21
+FOUND 1/205
+CHK 1
+LIFT nz 11 terms 134 maxdeg 2 t 148
+  rc=0 150s

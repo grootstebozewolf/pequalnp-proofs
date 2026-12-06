@@ -1,0 +1,4 @@
+stage 1 D 3: eliminated a_20
+stage 2: no linear element, D -> 4
+UNIT at stage 3 D 4 after 1 linear elims
+  rc=0 13s

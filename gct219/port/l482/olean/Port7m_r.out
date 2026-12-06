@@ -1,0 +1,17 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+/workspace/pequalnp/gct219/port/m7/Port7m_r.lean:30:6: warning: declaration uses `sorry`
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7sV' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7l482' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7gap' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7pN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.P7geo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.her_11111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7pN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7aCs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.subCoreAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7aAk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7gV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7pN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Ac.Af.P7sV' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
