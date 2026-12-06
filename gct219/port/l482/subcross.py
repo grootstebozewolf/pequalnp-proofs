@@ -1,10 +1,12 @@
 """Sub-chart cross-check: Lean S482 leaves (generated names / hNA, hNB text in L482Stubs.lean) vs CAS sub-charts
 (csLBc: gens + z1*NA[i]-1, z2*NB[j]-1, NA/NB from csL2.nondeg). Span of the chart part is crossl482's; here: Rabinowitsch gens exact."""
 import sys, re, sympy as sp
-sys.path.insert(0, '/workspace/pequalnp/gct219/port/r0/xsl5/cs')
+import os as _os
+PORT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))  # .../gct219/port (repo-relative)
+sys.path.insert(0, PORT + '/r0/xsl5/cs')
 from csL import reps, Ppos, Qpos
 from csL2 import nondeg
-src = open('/workspace/pequalnp/gct219/port/l482/olean/L482Stubs.lean').read()
+src = open(PORT + '/l482/olean/L482Stubs.lean').read()
 z1, z2 = sp.symbols('z1 z2'); bad = 0; tot = 0
 for ci in (1, 13, 14):
     ch = reps[ci]; NA, NB = nondeg(ch); cn = '_'.join(f'{p[0]}{p[1]}' for p in ch)

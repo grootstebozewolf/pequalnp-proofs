@@ -5,7 +5,9 @@ namespace PEqualNP.Outside.L_gct_215
 namespace Br
 open Aa
 
-/-- chart orbit 0: pivots ((0, 0), (0, 1), (0, 3), (0, 4)) (CAS csLB.py/csLBc.py rep 0). -/
+/-! chart orbit 0: pivots ((0, 0), (0, 1), (0, 3), (0, 4)) (CAS csLB.py/csLBc.py rep 0). -/
+/-- leaf (plain chart 0). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_01_03_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 0 1 = 0 ∧ B2 0 0 = 0 ∧ B2 0 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -14,7 +16,9 @@ lemma C482_00_01_03_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (0, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 1: pivots ((0, 0), (0, 1), (0, 3), (1, 3)) (CAS csLB.py/csLBc.py rep 1). -/
+/-! chart orbit 1: pivots ((0, 0), (0, 1), (0, 3), (1, 3)) (CAS csLB.py/csLBc.py rep 1). -/
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 02, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__02_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -23,6 +27,8 @@ lemma S482_00_01_03_13__02_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 02, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__02_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -31,6 +37,8 @@ lemma S482_00_01_03_13__02_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 02, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__02_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -39,6 +47,8 @@ lemma S482_00_01_03_13__02_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 02, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__02_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -47,6 +57,8 @@ lemma S482_00_01_03_13__02_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 10, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__10_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -55,6 +67,8 @@ lemma S482_00_01_03_13__10_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 10, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__10_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -63,6 +77,8 @@ lemma S482_00_01_03_13__10_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 10, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__10_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -71,6 +87,8 @@ lemma S482_00_01_03_13__10_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 10, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__10_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -79,6 +97,8 @@ lemma S482_00_01_03_13__10_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 11, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 11) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__11_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -87,6 +107,8 @@ lemma S482_00_01_03_13__11_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 11, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 11) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__11_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -95,6 +117,8 @@ lemma S482_00_01_03_13__11_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 11, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 11) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__11_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -103,6 +127,8 @@ lemma S482_00_01_03_13__11_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 11, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 11) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__11_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -111,6 +137,8 @@ lemma S482_00_01_03_13__11_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 12, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__12_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -119,6 +147,8 @@ lemma S482_00_01_03_13__12_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 12, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__12_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -127,6 +157,8 @@ lemma S482_00_01_03_13__12_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 12, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__12_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -135,6 +167,8 @@ lemma S482_00_01_03_13__12_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 12, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__12_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -143,6 +177,8 @@ lemma S482_00_01_03_13__12_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 20, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__20_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -151,6 +187,8 @@ lemma S482_00_01_03_13__20_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 20, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__20_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -159,6 +197,8 @@ lemma S482_00_01_03_13__20_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 20, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__20_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -167,6 +207,8 @@ lemma S482_00_01_03_13__20_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 20, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__20_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -175,6 +217,8 @@ lemma S482_00_01_03_13__20_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 21, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__21_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -183,6 +227,8 @@ lemma S482_00_01_03_13__21_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 21, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__21_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -191,6 +237,8 @@ lemma S482_00_01_03_13__21_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 21, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__21_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -199,6 +247,8 @@ lemma S482_00_01_03_13__21_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 21, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__21_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -207,6 +257,8 @@ lemma S482_00_01_03_13__21_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 22, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__22_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -215,6 +267,8 @@ lemma S482_00_01_03_13__22_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 22, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__22_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -223,6 +277,8 @@ lemma S482_00_01_03_13__22_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 22, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__22_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -231,6 +287,8 @@ lemma S482_00_01_03_13__22_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 1, Rabinowitsch sub-chart N_A at 22, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_01_03_13__22_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -312,7 +370,9 @@ lemma C482_00_01_03_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (1, 0)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False :=
   G482_00_01_03_13 A1 A2 B1 B2 hNA hNB (S482_00_01_03_13__02_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__02_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__02_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__02_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__10_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__10_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__10_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__10_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__11_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__11_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__11_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__11_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__12_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__12_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__12_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__12_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__20_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__20_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__20_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__20_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__21_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__21_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__21_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__21_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__22_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__22_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__22_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_01_03_13__22_24 A1 A2 B1 B2 l p q hp hA hB)
 
-/-- chart orbit 2: pivots ((0, 0), (0, 1), (0, 3), (1, 4)) (CAS csLB.py/csLBc.py rep 2). -/
+/-! chart orbit 2: pivots ((0, 0), (0, 1), (0, 3), (1, 4)) (CAS csLB.py/csLBc.py rep 2). -/
+/-- leaf (plain chart 2). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_01_03_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -321,7 +381,9 @@ lemma C482_00_01_03_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (1, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 3: pivots ((0, 0), (0, 1), (1, 3), (1, 4)) (CAS csLB.py/csLBc.py rep 3). -/
+/-! chart orbit 3: pivots ((0, 0), (0, 1), (1, 3), (1, 4)) (CAS csLB.py/csLBc.py rep 3). -/
+/-- leaf (plain chart 3). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_01_13_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 1 0 = 1 ∧ B1 1 1 = 0 ∧ B2 1 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -330,7 +392,9 @@ lemma C482_00_01_13_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (1, 0) ∨ (r, c) = (1, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 4: pivots ((0, 0), (0, 1), (1, 3), (2, 3)) (CAS csLB.py/csLBc.py rep 4). -/
+/-! chart orbit 4: pivots ((0, 0), (0, 1), (1, 3), (2, 3)) (CAS csLB.py/csLBc.py rep 4). -/
+/-- leaf (plain chart 4). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_01_13_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 1 0 = 1 ∧ B1 2 0 = 0 ∧ B2 1 0 = 0 ∧ B2 2 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -339,7 +403,9 @@ lemma C482_00_01_13_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (1, 0) ∨ (r, c) = (2, 0)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 5: pivots ((0, 0), (0, 1), (1, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 5). -/
+/-! chart orbit 5: pivots ((0, 0), (0, 1), (1, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 5). -/
+/-- leaf (plain chart 5). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_01_13_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 0 1 = 0 ∧ A2 0 0 = 0 ∧ A2 0 1 = 1 ∧ B1 1 0 = 1 ∧ B1 2 1 = 0 ∧ B2 1 0 = 0 ∧ B2 2 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -348,7 +414,9 @@ lemma C482_00_01_13_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (1, 0) ∨ (r, c) = (2, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 6: pivots ((0, 0), (1, 0), (0, 3), (0, 4)) (CAS csLB.py/csLBc.py rep 6). -/
+/-! chart orbit 6: pivots ((0, 0), (1, 0), (0, 3), (0, 4)) (CAS csLB.py/csLBc.py rep 6). -/
+/-- leaf (plain chart 6). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_10_03_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 0 = 0 ∧ A2 0 0 = 0 ∧ A2 1 0 = 1 ∧ B1 0 0 = 1 ∧ B1 0 1 = 0 ∧ B2 0 0 = 0 ∧ B2 0 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -357,7 +425,9 @@ lemma C482_00_10_03_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (0, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 7: pivots ((0, 0), (1, 0), (0, 3), (1, 3)) (CAS csLB.py/csLBc.py rep 7). -/
+/-! chart orbit 7: pivots ((0, 0), (1, 0), (0, 3), (1, 3)) (CAS csLB.py/csLBc.py rep 7). -/
+/-- leaf (plain chart 7). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_10_03_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 0 = 0 ∧ A2 0 0 = 0 ∧ A2 1 0 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -366,7 +436,9 @@ lemma C482_00_10_03_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (1, 0)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 8: pivots ((0, 0), (1, 0), (0, 3), (1, 4)) (CAS csLB.py/csLBc.py rep 8). -/
+/-! chart orbit 8: pivots ((0, 0), (1, 0), (0, 3), (1, 4)) (CAS csLB.py/csLBc.py rep 8). -/
+/-- leaf (plain chart 8). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_10_03_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 0 = 0 ∧ A2 0 0 = 0 ∧ A2 1 0 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -375,7 +447,9 @@ lemma C482_00_10_03_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (1, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 9: pivots ((0, 0), (1, 0), (0, 3), (2, 3)) (CAS csLB.py/csLBc.py rep 9). -/
+/-! chart orbit 9: pivots ((0, 0), (1, 0), (0, 3), (2, 3)) (CAS csLB.py/csLBc.py rep 9). -/
+/-- leaf (plain chart 9). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_10_03_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 0 = 0 ∧ A2 0 0 = 0 ∧ A2 1 0 = 1 ∧ B1 0 0 = 1 ∧ B1 2 0 = 0 ∧ B2 0 0 = 0 ∧ B2 2 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -384,7 +458,9 @@ lemma C482_00_10_03_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (2, 0)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 10: pivots ((0, 0), (1, 0), (0, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 10). -/
+/-! chart orbit 10: pivots ((0, 0), (1, 0), (0, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 10). -/
+/-- leaf (plain chart 10). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_10_03_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 0 = 0 ∧ A2 0 0 = 0 ∧ A2 1 0 = 1 ∧ B1 0 0 = 1 ∧ B1 2 1 = 0 ∧ B2 0 0 = 0 ∧ B2 2 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -393,7 +469,9 @@ lemma C482_00_10_03_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (2, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 11: pivots ((0, 0), (1, 0), (2, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 11). -/
+/-! chart orbit 11: pivots ((0, 0), (1, 0), (2, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 11). -/
+/-- leaf (plain chart 11). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_10_23_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 0 = 0 ∧ A2 0 0 = 0 ∧ A2 1 0 = 1 ∧ B1 2 0 = 1 ∧ B1 2 1 = 0 ∧ B2 2 0 = 0 ∧ B2 2 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -402,7 +480,9 @@ lemma C482_00_10_23_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (2, 0) ∨ (r, c) = (2, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 12: pivots ((0, 0), (1, 1), (0, 3), (0, 4)) (CAS csLB.py/csLBc.py rep 12). -/
+/-! chart orbit 12: pivots ((0, 0), (1, 1), (0, 3), (0, 4)) (CAS csLB.py/csLBc.py rep 12). -/
+/-- leaf (plain chart 12). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_11_03_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 0 1 = 0 ∧ B2 0 0 = 0 ∧ B2 0 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -411,7 +491,9 @@ lemma C482_00_11_03_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (0, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 13: pivots ((0, 0), (1, 1), (0, 3), (1, 3)) (CAS csLB.py/csLBc.py rep 13). -/
+/-! chart orbit 13: pivots ((0, 0), (1, 1), (0, 3), (1, 3)) (CAS csLB.py/csLBc.py rep 13). -/
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 01, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 01) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__01_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -420,6 +502,8 @@ lemma S482_00_11_03_13__01_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 01, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 01) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__01_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -428,6 +512,8 @@ lemma S482_00_11_03_13__01_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 01, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 01) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__01_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -436,6 +522,8 @@ lemma S482_00_11_03_13__01_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 01, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 01) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__01_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -444,6 +532,8 @@ lemma S482_00_11_03_13__01_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 02, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__02_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -452,6 +542,8 @@ lemma S482_00_11_03_13__02_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 02, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__02_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -460,6 +552,8 @@ lemma S482_00_11_03_13__02_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 02, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__02_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -468,6 +562,8 @@ lemma S482_00_11_03_13__02_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 02, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__02_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -476,6 +572,8 @@ lemma S482_00_11_03_13__02_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 10, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__10_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -484,6 +582,8 @@ lemma S482_00_11_03_13__10_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 10, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__10_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -492,6 +592,8 @@ lemma S482_00_11_03_13__10_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 10, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__10_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -500,6 +602,8 @@ lemma S482_00_11_03_13__10_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 10, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__10_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -508,6 +612,8 @@ lemma S482_00_11_03_13__10_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 12, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__12_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -516,6 +622,8 @@ lemma S482_00_11_03_13__12_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 12, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__12_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -524,6 +632,8 @@ lemma S482_00_11_03_13__12_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 12, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__12_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -532,6 +642,8 @@ lemma S482_00_11_03_13__12_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 12, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__12_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -540,6 +652,8 @@ lemma S482_00_11_03_13__12_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 20, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__20_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -548,6 +662,8 @@ lemma S482_00_11_03_13__20_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 20, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__20_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -556,6 +672,8 @@ lemma S482_00_11_03_13__20_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 20, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__20_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -564,6 +682,8 @@ lemma S482_00_11_03_13__20_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 20, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__20_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -572,6 +692,8 @@ lemma S482_00_11_03_13__20_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 21, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__21_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -580,6 +702,8 @@ lemma S482_00_11_03_13__21_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 21, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__21_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -588,6 +712,8 @@ lemma S482_00_11_03_13__21_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 21, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__21_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -596,6 +722,8 @@ lemma S482_00_11_03_13__21_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 21, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__21_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -604,6 +732,8 @@ lemma S482_00_11_03_13__21_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 22, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__22_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -612,6 +742,8 @@ lemma S482_00_11_03_13__22_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 22, N_B at 14): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 14) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__22_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -620,6 +752,8 @@ lemma S482_00_11_03_13__22_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 1 - B2 1 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 22, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__22_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -628,6 +762,8 @@ lemma S482_00_11_03_13__22_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 13, Rabinowitsch sub-chart N_A at 22, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_13__22_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 0 = 0 ∧ B2 0 0 = 0 ∧ B2 1 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -709,7 +845,9 @@ lemma C482_00_11_03_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (1, 0)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False :=
   G482_00_11_03_13 A1 A2 B1 B2 hNA hNB (S482_00_11_03_13__01_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__01_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__01_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__01_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__02_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__02_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__02_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__02_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__10_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__10_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__10_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__10_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__12_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__12_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__12_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__12_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__20_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__20_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__20_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__20_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__21_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__21_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__21_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__21_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__22_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__22_14 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__22_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_13__22_24 A1 A2 B1 B2 l p q hp hA hB)
 
-/-- chart orbit 14: pivots ((0, 0), (1, 1), (0, 3), (1, 4)) (CAS csLB.py/csLBc.py rep 14). -/
+/-! chart orbit 14: pivots ((0, 0), (1, 1), (0, 3), (1, 4)) (CAS csLB.py/csLBc.py rep 14). -/
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 01, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 01) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__01_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -718,6 +856,8 @@ lemma S482_00_11_03_14__01_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 01, N_B at 13): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 01) and of (B1, B2, J_Q) at (pivots, 13) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__01_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -726,6 +866,8 @@ lemma S482_00_11_03_14__01_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 0 - B2 1 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 01, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 01) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__01_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -734,6 +876,8 @@ lemma S482_00_11_03_14__01_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 01, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 01) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__01_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -742,6 +886,8 @@ lemma S482_00_11_03_14__01_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 02, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__02_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -750,6 +896,8 @@ lemma S482_00_11_03_14__02_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 02, N_B at 13): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 13) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__02_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -758,6 +906,8 @@ lemma S482_00_11_03_14__02_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 0 - B2 1 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 02, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__02_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -766,6 +916,8 @@ lemma S482_00_11_03_14__02_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 02, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 02) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__02_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -774,6 +926,8 @@ lemma S482_00_11_03_14__02_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 10, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__10_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -782,6 +936,8 @@ lemma S482_00_11_03_14__10_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 10, N_B at 13): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 13) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__10_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -790,6 +946,8 @@ lemma S482_00_11_03_14__10_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 0 - B2 1 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 10, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__10_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -798,6 +956,8 @@ lemma S482_00_11_03_14__10_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 10, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 10) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__10_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -806,6 +966,8 @@ lemma S482_00_11_03_14__10_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 12, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__12_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -814,6 +976,8 @@ lemma S482_00_11_03_14__12_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 12, N_B at 13): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 13) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__12_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -822,6 +986,8 @@ lemma S482_00_11_03_14__12_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 0 - B2 1 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 12, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__12_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -830,6 +996,8 @@ lemma S482_00_11_03_14__12_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 12, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 12) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__12_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -838,6 +1006,8 @@ lemma S482_00_11_03_14__12_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 20, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__20_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -846,6 +1016,8 @@ lemma S482_00_11_03_14__20_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 20, N_B at 13): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 13) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__20_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -854,6 +1026,8 @@ lemma S482_00_11_03_14__20_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 0 - B2 1 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 20, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__20_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -862,6 +1036,8 @@ lemma S482_00_11_03_14__20_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 20, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 20) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__20_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -870,6 +1046,8 @@ lemma S482_00_11_03_14__20_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 21, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__21_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -878,6 +1056,8 @@ lemma S482_00_11_03_14__21_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 21, N_B at 13): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 13) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__21_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -886,6 +1066,8 @@ lemma S482_00_11_03_14__21_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 0 - B2 1 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 21, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__21_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -894,6 +1076,8 @@ lemma S482_00_11_03_14__21_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 21, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 21) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__21_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -902,6 +1086,8 @@ lemma S482_00_11_03_14__21_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 1 - B2 2 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 22, N_B at 04): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 04) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__22_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -910,6 +1096,8 @@ lemma S482_00_11_03_14__22_04 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 0 1 - B2 0 1 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 22, N_B at 13): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 13) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__22_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -918,6 +1106,8 @@ lemma S482_00_11_03_14__22_13 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 1 0 - B2 1 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 22, N_B at 23): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 23) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__22_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -926,6 +1116,8 @@ lemma S482_00_11_03_14__22_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 �
   (hNB : 1 - B1 2 0 - B2 2 0 ≠ 0) : False := by
   sorry
 
+/-- leaf (orbit 14, Rabinowitsch sub-chart N_A at 22, N_B at 24): the rank pair is the 3×3 minor of (A1, A2, J_P) at columns
+  (pivots, 22) and of (B1, B2, J_Q) at (pivots, 24) (L482Bridge.min3_eq); hp, hA, hB as for plain charts. -/
 lemma S482_00_11_03_14__22_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 1 1 = 0 ∧ B2 0 0 = 0 ∧ B2 1 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -1007,7 +1199,9 @@ lemma C482_00_11_03_14 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (1, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False :=
   G482_00_11_03_14 A1 A2 B1 B2 hNA hNB (S482_00_11_03_14__01_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__01_13 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__01_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__01_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__02_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__02_13 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__02_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__02_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__10_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__10_13 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__10_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__10_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__12_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__12_13 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__12_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__12_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__20_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__20_13 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__20_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__20_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__21_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__21_13 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__21_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__21_24 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__22_04 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__22_13 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__22_23 A1 A2 B1 B2 l p q hp hA hB) (S482_00_11_03_14__22_24 A1 A2 B1 B2 l p q hp hA hB)
 
-/-- chart orbit 15: pivots ((0, 0), (1, 1), (0, 3), (2, 3)) (CAS csLB.py/csLBc.py rep 15). -/
+/-! chart orbit 15: pivots ((0, 0), (1, 1), (0, 3), (2, 3)) (CAS csLB.py/csLBc.py rep 15). -/
+/-- leaf (plain chart 15). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_11_03_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 2 0 = 0 ∧ B2 0 0 = 0 ∧ B2 2 0 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -1016,7 +1210,9 @@ lemma C482_00_11_03_23 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (2, 0)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 16: pivots ((0, 0), (1, 1), (0, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 16). -/
+/-! chart orbit 16: pivots ((0, 0), (1, 1), (0, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 16). -/
+/-- leaf (plain chart 16). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_11_03_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 0 0 = 1 ∧ B1 2 1 = 0 ∧ B2 0 0 = 0 ∧ B2 2 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))
@@ -1025,7 +1221,9 @@ lemma C482_00_11_03_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 
   (hNB : ∃ r c, ¬((r, c) = (0, 0) ∨ (r, c) = (2, 1)) ∧ 1 - B1 r c - B2 r c ≠ 0) : False := by
   sorry
 
-/-- chart orbit 17: pivots ((0, 0), (1, 1), (2, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 17). -/
+/-! chart orbit 17: pivots ((0, 0), (1, 1), (2, 3), (2, 4)) (CAS csLB.py/csLBc.py rep 17). -/
+/-- leaf (plain chart 17). Signature = full call-site supply via P7gap: hp (chart normalisation), hA (layer A), hB (level LN of every
+  element of L), hNA/hNB (rank 3 on P and on Q, chart form of the 3×3 minor, see L482Bridge.min3_eq). A certificate may use a subset. -/
 lemma C482_00_11_23_24 (A1 A2 : Fin 3 → Fin 3 → ℂ) (B1 B2 : Fin 3 → Fin 2 → ℂ) (l p q : Fin 4 → ℂ)
   (hp : A1 0 0 = 1 ∧ A1 1 1 = 0 ∧ A2 0 0 = 0 ∧ A2 1 1 = 1 ∧ B1 2 0 = 1 ∧ B1 2 1 = 0 ∧ B2 2 0 = 0 ∧ B2 2 1 = 1)
   (hA : ∀ m1 m2 n1 n2, LA482 (V482 A1 A2 B1 B2 m1 m2 n1 n2))

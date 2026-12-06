@@ -2,7 +2,9 @@
 (csLBc.load = csL.system layer A + csLB level forms with mu), per chart: Q-linear spans of the coefficient sets must be equal."""
 import sys, itertools, pickle, sympy as sp
 from fractions import Fraction
-sys.path.insert(0, '/workspace/pequalnp/gct219/port/r0/xsl5/cs')
+import os as _os
+PORT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))  # .../gct219/port (repo-relative)
+sys.path.insert(0, PORT + '/r0/xsl5/cs')
 from csL import reps
 import csLBc
 m1, m2, n1, n2 = M4 = sp.symbols('m1 m2 n1 n2')
@@ -72,4 +74,4 @@ if __name__ == '__main__':
             rx_ = sum(ex.add(v) for v in vx); ry = sum(ey.add(v) for v in vy); rxy = sum(exy.add(v) for v in vx + vy)
             out.append((nmx, rx_, ry, rxy, rx_ == ry == rxy))
         res[ci] = out; print(ci, ch, out, 'MATCH' if all(o[-1] for o in out) else 'MISMATCH', flush=True)
-    pickle.dump(res, open(f'cross_{sys.argv[1].replace(",","_") if len(sys.argv)>1 else "all"}.pkl', 'wb'))
+    import json; json.dump({str(k): v for k, v in res.items()}, open(f'cross_{sys.argv[1].replace(",","_") if len(sys.argv)>1 else "all"}.json', 'w'))

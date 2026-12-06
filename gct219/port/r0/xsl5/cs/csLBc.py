@@ -18,10 +18,24 @@ def sysB_by(ch):
     for nm, F in (('cW', cWf), ('pQ', pQf), ('pR', pRf), ('yW', yWf)):
         d = sp.expand(F(t)); out[nm] = sorted({sp.expand(c) for c in sp.Poly(d, *A4, *mu).coeffs()} - {0}, key=sp.default_sort_key) if d != 0 else []
     return out
+EQDIR = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'l482'))  # .../port/l482
+def _parse(txt):
+    # exact: sympy str() of a polynomial with rational coefficients; every free name is mapped to a plain Symbol
+    names = set(re.findall(r'[A-Za-z_][A-Za-z_0-9]*', txt))
+    return sp.sympify(txt, locals={n: sp.Symbol(n) for n in names})
+def load_json(path):
+    import json
+    raw = json.load(open(path))
+    assert raw.get('format') == 'csLBc-eqs/1', path
+    return {k: [_parse(t) for t in v] for k, v in raw['eqs'].items()}
+def dump_json(d, path, ci):
+    import json
+    json.dump({'format': 'csLBc-eqs/1', 'chart': ci, 'note': 'exact Q polynomials as sympy str(); load with csLBc.load_json',
+               'eqs': {k: [str(e) for e in d[k]] for k in sorted(d)}}, open(path, 'w'), indent=0, sort_keys=True)
 def load(ci):
-    cf = f'csLBc_eqs{ci}.pkl'
-    if os.path.exists(cf): return pickle.load(open(cf, 'rb'))
-    ch = reps[ci]; d = sysB_by(ch); d['A'] = sysA(ch); pickle.dump(d, open(cf, 'wb')); return d
+    cf = os.path.join(EQDIR, f'csLBc_eqs{ci}.json')
+    if os.path.exists(cf): return load_json(cf)
+    ch = reps[ci]; d = sysB_by(ch); d['A'] = sysA(ch); dump_json(d, cf, ci); return d
 def sing(src, to):
     pr = subprocess.run(['timeout', '--foreground', '-k', '5', str(to), SING, '-q'], input=src, capture_output=True, text=True); return pr
 if __name__ == '__main__':
@@ -53,4 +67,4 @@ if __name__ == '__main__':
             tot += c*e.xreplace(ren)
         ok = sp.expand(tot) == 1
         print(ch, (i, j), 'drop', sorted(drop), 'cert verified' if ok else 'cert WRONG', f'{nz}/{len(gens)} nonzero, {nt} terms, max {mx}', f'{time.time()-t0:.0f}s', flush=True)
-        pickle.dump((gens, C, vs0), open(f'csLBc_cert{ci}_{i}{j}_{"".join(sorted(drop))}.pkl', 'wb'))
+        import json; json.dump({'gens': [str(e) for e in gens], 'C': C, 'vars': vs0}, open(f'csLBc_cert{ci}_{i}{j}_{"".join(sorted(drop))}.json', 'w'))
