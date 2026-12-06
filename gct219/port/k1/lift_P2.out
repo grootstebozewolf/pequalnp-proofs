@@ -1,0 +1,12 @@
+P2 0 0 span EQUAL gens 57 used 16 terms 161 prods 8780 exact True True 6s
+P2 0 1 span EQUAL gens 57 used 4 terms 4 prods 224 exact True True 4s
+P2 0 2 span EQUAL gens 57 used 6 terms 6 prods 266 exact True True 5s
+P2 1 0 span EQUAL gens 51 used 6 terms 20 prods 658 exact True True 5s
+P2 1 1 span EQUAL gens 51 used 2 terms 2 prods 70 exact True True 4s
+P2 1 2 span EQUAL gens 51 used 3 terms 3 prods 84 exact True True 4s
+P2 2 0 span EQUAL gens 51 used 6 terms 20 prods 658 exact True True 4s
+P2 2 1 span EQUAL gens 51 used 2 terms 2 prods 70 exact True True 4s
+P2 2 2 span EQUAL gens 51 used 3 terms 3 prods 84 exact True True 4s
+P2 3 0 span EQUAL gens 51 used 19 terms 346 prods 14026 exact True True 7s
+P2 3 1 span EQUAL gens 51 used 2 terms 2 prods 72 exact True True 4s
+P2 3 2 span EQUAL gens 51 used 23 terms 201 prods 8357 exact True True 5s

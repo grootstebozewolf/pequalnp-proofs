@@ -1,0 +1,461 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:66:2: error: Tactic `simp` failed with a nested error:
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+ring took 3.2s
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:65:141: warning: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cQm, aEm, aSm, fC, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+    Matrix.cons_val_three, Matrix.cons_val_four, Matrix.cons_val_succ] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:65:159: warning: This simp argument is unused:
+  Matrix.cons_val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cQm, aEm, aSm, fC, Matrix.cons_val_zero, Matrix.cons_val_one, Matrix.cons_val_two,
+    Matrix.cons_val_three, Matrix.cons_val_four, Matrix.head_cons] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6000: error: failed to synthesize
+  HPow ℂ ?m.10219 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6018: error: failed to synthesize
+  HPow ℂ ?m.10243 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6060: error: failed to synthesize
+  HPow ℂ ?m.10299 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6094: error: failed to synthesize
+  HPow ℂ ?m.10343 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6099: error: failed to synthesize
+  HPow ℂ ?m.10351 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6111: error: failed to synthesize
+  HPow ℂ ?m.10367 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6124: error: failed to synthesize
+  HPow ℂ ?m.10387 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6129: error: failed to synthesize
+  HPow ℂ ?m.10395 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6139: error: failed to synthesize
+  HPow ℂ ?m.10411 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6152: error: failed to synthesize
+  HPow ℂ ?m.10431 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6166: error: failed to synthesize
+  HPow ℂ ?m.10451 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6192: error: failed to synthesize
+  HPow ℂ ?m.10487 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:5994: error: failed to synthesize
+  HMul ℂ ?m.10223 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:5994: error: failed to synthesize
+  HDiv ?m.10226 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ℂ ?m.10231 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6009: error: failed to synthesize
+  HMul ℂ ?m.10247 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6009: error: failed to synthesize
+  HDiv ?m.10250 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ?m.10254 ?m.10255 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ?m.10274 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10290 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6054: error: failed to synthesize
+  HMul ℂ ?m.10303 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6054: error: failed to synthesize
+  HDiv ?m.10306 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10310 ?m.10311 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10326 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10338 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6090: error: failed to synthesize
+  HMul ℂ ?m.10347 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6090: error: failed to synthesize
+  HMul ?m.10354 ?m.10355 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6090: error: failed to synthesize
+  HDiv ?m.10358 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ?m.10362 ?m.10363 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6107: error: failed to synthesize
+  HMul ℂ ?m.10371 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6107: error: failed to synthesize
+  HMul ?m.10374 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6107: error: failed to synthesize
+  HDiv ?m.10378 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ?m.10382 ?m.10383 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6122: error: failed to synthesize
+  HMul ℂ ?m.10391 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6122: error: failed to synthesize
+  HMul ?m.10398 ?m.10399 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6122: error: failed to synthesize
+  HDiv ?m.10402 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10406 ?m.10407 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6137: error: failed to synthesize
+  HMul ℂ ?m.10415 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6137: error: failed to synthesize
+  HMul ?m.10418 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6137: error: failed to synthesize
+  HDiv ?m.10422 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10426 ?m.10427 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6150: error: failed to synthesize
+  HMul ℂ ?m.10435 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6150: error: failed to synthesize
+  HDiv ?m.10438 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10442 ?m.10443 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6161: error: failed to synthesize
+  HMul ℂ ?m.10455 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ?m.10458 ?m.10459 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ?m.10470 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10482 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6190: error: failed to synthesize
+  HMul ℂ ?m.10491 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6190: error: failed to synthesize
+  HDiv ?m.10494 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ?m.10498 ?m.10499 ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HSub ?m.10510 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:128: error: failed to synthesize
+  HAdd ?m.10518 ℂ ?m.11780
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6003: error: failed to synthesize
+  OfNat ?m.10219 2
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6020: error: failed to synthesize
+  OfNat ?m.10243 2
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6062: error: failed to synthesize
+  OfNat ?m.10299 2
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6097: error: failed to synthesize
+  OfNat ?m.10343 3
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6101: error: failed to synthesize
+  OfNat ?m.10351 2
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6114: error: failed to synthesize
+  OfNat ?m.10367 3
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6127: error: failed to synthesize
+  OfNat ?m.10387 2
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6131: error: failed to synthesize
+  OfNat ?m.10395 2
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6142: error: failed to synthesize
+  OfNat ?m.10411 2
+maximum recursion depth has been reached
+use `set_option maxRecDepth <num>` to increase limit
+use `set_option diagnostics true` to get diagnostic information
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/workspace/pequalnp/gct219/port/cs7/f/T2.lean:68:6155: error: failed to synthesize
+  OfNat ?m.10431 2
+maximum recursion depth has been reached
+use 

@@ -1,0 +1,6 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+'PEqualNP.Outside.L_gct_215.Br.subCore_www' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.subCore_wwW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.subCore_wWw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PEqualNP.Outside.L_gct_215.Br.subCore_Www' depends on axioms: [propext, Classical.choice, Quot.sound]

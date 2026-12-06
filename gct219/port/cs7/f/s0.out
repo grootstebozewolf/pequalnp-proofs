@@ -1,0 +1,3 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+../../gct219/port/rsswd.sh: line 21: 1437398 Killed                  setsid "$@"

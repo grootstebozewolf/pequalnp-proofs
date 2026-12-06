@@ -1,0 +1,50 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+/workspace/pequalnp/gct219/port/cs7/f/Gb.lean:57:26: warning: Variable name `X` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _X
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/cs7/f/Gb.lean:59:28: warning: Variable name `Y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/cs7/f/Gb.lean:70:26: warning: Variable name `X` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _X
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/cs7/f/Gb.lean:74:28: warning: Variable name `Y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	attribute application 0.188ms
+	compilation (IR) 6.36ms
+	compilation (LCNF base) 172ms
+	compilation (LCNF impure) 311ms
+	compilation (LCNF mono) 489ms
+	congr simp thm 2.22ms
+	declTypeLinter 13.6ms
+	elaboration 1.65s
+	fix level params 73.1ms
+	instantiate metavars 11.1ms
+	let-to-have transformation 0.982ms
+	linting 461ms
+	module linting 1.28ms
+	norm_num 28.8ms
+	parsing 79.6ms
+	process pre-definitions 699ms
+	ring 2.43s
+	share common exprs 1.18s
+	simp 303ms
+	tactic execution 39.9ms
+	tacticAnalysis 15.5ms
+	type checking 2.26s
+	typeclass inference 266ms

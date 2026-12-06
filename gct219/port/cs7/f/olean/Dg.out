@@ -1,0 +1,1763 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:19: warning: This simp argument is unused:
+  M0F_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:27: warning: This simp argument is unused:
+  M0F_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:35: warning: This simp argument is unused:
+  M0F_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:43: warning: This simp argument is unused:
+  M0F_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:51: warning: This simp argument is unused:
+  M0F_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:59: warning: This simp argument is unused:
+  M0F_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:67: warning: This simp argument is unused:
+  M0F_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:75: warning: This simp argument is unused:
+  M0F_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:83: warning: This simp argument is unused:
+  M0F_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:91: warning: This simp argument is unused:
+  M0F_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:99: warning: This simp argument is unused:
+  M0F_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:107: warning: This simp argument is unused:
+  M0F_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:115: warning: This simp argument is unused:
+  M0F_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:123: warning: This simp argument is unused:
+  M0F_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:131: warning: This simp argument is unused:
+  M0F_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:139: warning: This simp argument is unused:
+  M0F_30
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:147: warning: This simp argument is unused:
+  M0F_31
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:155: warning: This simp argument is unused:
+  M0F_32
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:163: warning: This simp argument is unused:
+  M0F_33
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:171: warning: This simp argument is unused:
+  M0F_34
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:339: warning: This simp argument is unused:
+  uB_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:346: warning: This simp argument is unused:
+  uB_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:353: warning: This simp argument is unused:
+  uB_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:360: warning: This simp argument is unused:
+  uB_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:367: warning: This simp argument is unused:
+  uB_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:374: warning: This simp argument is unused:
+  uB_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:381: warning: This simp argument is unused:
+  uB_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:388: warning: This simp argument is unused:
+  uB_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:395: warning: This simp argument is unused:
+  uB_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:402: warning: This simp argument is unused:
+  uB_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:409: warning: This simp argument is unused:
+  uB_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:416: warning: This simp argument is unused:
+  uB_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:423: warning: This simp argument is unused:
+  uB_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:430: warning: This simp argument is unused:
+  uB_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:14:437: warning: This simp argument is unused:
+  uB_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:19: warning: This simp argument is unused:
+  M0F_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:27: warning: This simp argument is unused:
+  M0F_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:35: warning: This simp argument is unused:
+  M0F_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:43: warning: This simp argument is unused:
+  M0F_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:51: warning: This simp argument is unused:
+  M0F_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:59: warning: This simp argument is unused:
+  M0F_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:67: warning: This simp argument is unused:
+  M0F_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:75: warning: This simp argument is unused:
+  M0F_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:83: warning: This simp argument is unused:
+  M0F_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:91: warning: This simp argument is unused:
+  M0F_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:99: warning: This simp argument is unused:
+  M0F_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:107: warning: This simp argument is unused:
+  M0F_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:115: warning: This simp argument is unused:
+  M0F_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:123: warning: This simp argument is unused:
+  M0F_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:131: warning: This simp argument is unused:
+  M0F_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:139: warning: This simp argument is unused:
+  M0F_30
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:147: warning: This simp argument is unused:
+  M0F_31
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:155: warning: This simp argument is unused:
+  M0F_32
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:163: warning: This simp argument is unused:
+  M0F_33
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:171: warning: This simp argument is unused:
+  M0F_34
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:339: warning: This simp argument is unused:
+  uB_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:346: warning: This simp argument is unused:
+  uB_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:353: warning: This simp argument is unused:
+  uB_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:360: warning: This simp argument is unused:
+  uB_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:367: warning: This simp argument is unused:
+  uB_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:374: warning: This simp argument is unused:
+  uB_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:381: warning: This simp argument is unused:
+  uB_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:388: warning: This simp argument is unused:
+  uB_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:395: warning: This simp argument is unused:
+  uB_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:402: warning: This simp argument is unused:
+  uB_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:409: warning: This simp argument is unused:
+  uB_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:416: warning: This simp argument is unused:
+  uB_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:423: warning: This simp argument is unused:
+  uB_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:430: warning: This simp argument is unused:
+  uB_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:18:437: warning: This simp argument is unused:
+  uB_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pQ_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ring took 1.49s
+share common exprs took 1.41s
+elaboration took 664ms
+type checking took 655ms
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:19: warning: This simp argument is unused:
+  M0F_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:27: warning: This simp argument is unused:
+  M0F_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:35: warning: This simp argument is unused:
+  M0F_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:43: warning: This simp argument is unused:
+  M0F_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:51: warning: This simp argument is unused:
+  M0F_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:59: warning: This simp argument is unused:
+  M0F_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:67: warning: This simp argument is unused:
+  M0F_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:75: warning: This simp argument is unused:
+  M0F_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:83: warning: This simp argument is unused:
+  M0F_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:91: warning: This simp argument is unused:
+  M0F_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:99: warning: This simp argument is unused:
+  M0F_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:107: warning: This simp argument is unused:
+  M0F_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:115: warning: This simp argument is unused:
+  M0F_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:123: warning: This simp argument is unused:
+  M0F_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:131: warning: This simp argument is unused:
+  M0F_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:139: warning: This simp argument is unused:
+  M0F_30
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:147: warning: This simp argument is unused:
+  M0F_31
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:155: warning: This simp argument is unused:
+  M0F_32
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:163: warning: This simp argument is unused:
+  M0F_33
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:171: warning: This simp argument is unused:
+  M0F_34
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:339: warning: This simp argument is unused:
+  uB_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:346: warning: This simp argument is unused:
+  uB_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:353: warning: This simp argument is unused:
+  uB_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:360: warning: This simp argument is unused:
+  uB_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:367: warning: This simp argument is unused:
+  uB_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:374: warning: This simp argument is unused:
+  uB_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:381: warning: This simp argument is unused:
+  uB_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:388: warning: This simp argument is unused:
+  uB_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:395: warning: This simp argument is unused:
+  uB_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:402: warning: This simp argument is unused:
+  uB_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:409: warning: This simp argument is unused:
+  uB_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:416: warning: This simp argument is unused:
+  uB_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:423: warning: This simp argument is unused:
+  uB_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:430: warning: This simp argument is unused:
+  uB_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:22:437: warning: This simp argument is unused:
+  uB_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pR_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ring took 1.51s
+share common exprs took 963ms
+elaboration took 540ms
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:19: warning: This simp argument is unused:
+  M0F_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:27: warning: This simp argument is unused:
+  M0F_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:35: warning: This simp argument is unused:
+  M0F_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:43: warning: This simp argument is unused:
+  M0F_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:51: warning: This simp argument is unused:
+  M0F_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:59: warning: This simp argument is unused:
+  M0F_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:67: warning: This simp argument is unused:
+  M0F_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:75: warning: This simp argument is unused:
+  M0F_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:83: warning: This simp argument is unused:
+  M0F_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:91: warning: This simp argument is unused:
+  M0F_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:99: warning: This simp argument is unused:
+  M0F_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:107: warning: This simp argument is unused:
+  M0F_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:115: warning: This simp argument is unused:
+  M0F_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:123: warning: This simp argument is unused:
+  M0F_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:131: warning: This simp argument is unused:
+  M0F_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:139: warning: This simp argument is unused:
+  M0F_30
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:147: warning: This simp argument is unused:
+  M0F_31
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:155: warning: This simp argument is unused:
+  M0F_32
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:163: warning: This simp argument is unused:
+  M0F_33
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:171: warning: This simp argument is unused:
+  M0F_34
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:339: warning: This simp argument is unused:
+  uB_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:346: warning: This simp argument is unused:
+  uB_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:353: warning: This simp argument is unused:
+  uB_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:360: warning: This simp argument is unused:
+  uB_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:367: warning: This simp argument is unused:
+  uB_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:374: warning: This simp argument is unused:
+  uB_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:381: warning: This simp argument is unused:
+  uB_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:388: warning: This simp argument is unused:
+  uB_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:395: warning: This simp argument is unused:
+  uB_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:402: warning: This simp argument is unused:
+  uB_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:409: warning: This simp argument is unused:
+  uB_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:416: warning: This simp argument is unused:
+  uB_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:423: warning: This simp argument is unused:
+  uB_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:430: warning: This simp argument is unused:
+  uB_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:26:437: warning: This simp argument is unused:
+  uB_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [yW_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ring took 2.11s
+share common exprs took 1.32s
+elaboration took 825ms
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:19: warning: This simp argument is unused:
+  M0F_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:27: warning: This simp argument is unused:
+  M0F_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:35: warning: This simp argument is unused:
+  M0F_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:43: warning: This simp argument is unused:
+  M0F_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:51: warning: This simp argument is unused:
+  M0F_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:59: warning: This simp argument is unused:
+  M0F_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:67: warning: This simp argument is unused:
+  M0F_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_12, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:75: warning: This simp argument is unused:
+  M0F_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_13, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:83: warning: This simp argument is unused:
+  M0F_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_14, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:91: warning: This simp argument is unused:
+  M0F_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_20, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:99: warning: This simp argument is unused:
+  M0F_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_21,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:107: warning: This simp argument is unused:
+  M0F_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:115: warning: This simp argument is unused:
+  M0F_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:123: warning: This simp argument is unused:
+  M0F_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:131: warning: This simp argument is unused:
+  M0F_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:139: warning: This simp argument is unused:
+  M0F_30
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:147: warning: This simp argument is unused:
+  M0F_31
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:155: warning: This simp argument is unused:
+  M0F_32
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:163: warning: This simp argument is unused:
+  M0F_33
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:171: warning: This simp argument is unused:
+  M0F_34
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:179: warning: This simp argument is unused:
+  M1F_00
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_01, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:187: warning: This simp argument is unused:
+  M1F_01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_02, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:195: warning: This simp argument is unused:
+  M1F_02
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_03, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:203: warning: This simp argument is unused:
+  M1F_03
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_04, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:211: warning: This simp argument is unused:
+  M1F_04
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_10,
+    M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33, M1F_34,
+    uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:374: warning: This simp argument is unused:
+  uB_10
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:381: warning: This simp argument is unused:
+  uB_11
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:388: warning: This simp argument is unused:
+  uB_12
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:395: warning: This simp argument is unused:
+  uB_13
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_14, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:402: warning: This simp argument is unused:
+  uB_14
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_20, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:409: warning: This simp argument is unused:
+  uB_20
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_21, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:416: warning: This simp argument is unused:
+  uB_21
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_22, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:423: warning: This simp argument is unused:
+  uB_22
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_23, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:430: warning: This simp argument is unused:
+  uB_23
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_24]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/olean/Dg.lean:30:437: warning: This simp argument is unused:
+  uB_24
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y1_0, M0F_00, M0F_01, M0F_02, M0F_03, M0F_04, M0F_10, M0F_11, M0F_12, M0F_13, M0F_14, M0F_20,
+    M0F_21, M0F_22, M0F_23, M0F_24, M0F_30, M0F_31, M0F_32, M0F_33, M0F_34, M1F_00, M1F_01, M1F_02, M1F_03, M1F_04,
+    M1F_10, M1F_11, M1F_12, M1F_13, M1F_14, M1F_20, M1F_21, M1F_22, M1F_23, M1F_24, M1F_30, M1F_31, M1F_32, M1F_33,
+    M1F_34, uB_00, uB_01, uB_02, uB_03, uB_04, uB_10, uB_11, uB_12, uB_13, uB_14, uB_20, uB_21, uB_22, uB_23]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../../gct219/port/rsswd.sh: line 21: 1472025 Killed                  setsid "$@"

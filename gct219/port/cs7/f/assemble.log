@@ -1,0 +1,12 @@
+www 0 from www 0 exact True gens 8 products 542
+www 1 from www 1 exact True gens 8 products 610
+www 2 from www 2 exact True gens 8 products 610
+wwW 0 from wwW 0 exact True gens 10 products 751
+wwW 1 from wwW 1 exact True gens 15 products 2474
+wwW 2 from wwW 2 exact True gens 16 products 1304
+Www 0 from Www 0 exact True gens 16 products 1223
+Www 1 from Www 1 exact True gens 10 products 781
+Www 2 from Www 1 exact True gens 10 products 781
+wWw 0 from wwW 0 exact True gens 10 products 751
+wWw 1 from wwW 2 exact True gens 16 products 1304
+wWw 2 from wWw 2 exact True gens 10 products 676

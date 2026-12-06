@@ -1,0 +1,2 @@
+WATCHDOG KILL: pid 1474108 RssAnon 4264188 kB >= 4 GiB
+peak single-proc VmRSS 9926172 kB; peak RssAnon 4264188 kB; peak RssFile 6219888 kB; exit 137

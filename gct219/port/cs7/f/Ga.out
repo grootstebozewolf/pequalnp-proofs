@@ -1,0 +1,95 @@
+warning: mathlib: repository has local changes:
+  /workspace/pequalnp/pequalnp-proofs/lean/.lake/packages/mathlib
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:54:69: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [cW, s5, Fin.sum_univ_four, ite_false, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:54:79: warning: This simp argument is unused:
+  ite_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [cW, s5, Fin.sum_univ_four, ite_true, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:54:90: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [cW, s5, Fin.sum_univ_four, ite_true, ite_false, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:54:100: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp (config := { decide := true }) only [cW, s5, Fin.sum_univ_four, ite_true, ite_false, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:57:10: warning: Variable name `X` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _X
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:59:12: warning: Variable name `Y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:70:10: warning: Variable name `X` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _X
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:74:12: warning: Variable name `Y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:85:10: warning: Variable name `X` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _X
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/pequalnp/gct219/port/cs7/f/Ga.lean:91:12: warning: Variable name `Y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ring took 6.41s
+share common exprs took 6.07s
+process pre-definitions took 8.66s
+type checking took 12.4s
+cumulative profiling times:
+	attribute application 0.249ms
+	compilation (IR) 17.8ms
+	compilation (LCNF base) 538ms
+	compilation (LCNF impure) 1.73s
+	compilation (LCNF mono) 3.07s
+	congr simp thm 3.68ms
+	declTypeLinter 28.1ms
+	elaboration 5.74s
+	fix level params 433ms
+	instantiate metavars 46.4ms
+	interpretation 0.0524ms
+	let-to-have transformation 1.69ms
+	linting 1.11s
+	module linting 0.311ms
+	norm_num 68.2ms
+	parsing 322ms
+	process pre-definitions 8.99s
+	ring 8.03s
+	share common exprs 6.61s
+	simp 678ms
+	tactic execution 74.9ms
+	tacticAnalysis 24.8ms
+	type checking 13.7s
+	typeclass inference 495ms

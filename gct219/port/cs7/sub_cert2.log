@@ -1,0 +1,12 @@
+www 0 certificate too large: max multiplier chars 345302
+www 1 certificate too large: max multiplier chars 1554087
+www 2 certificate too large: max multiplier chars 345302
+wwW 0 certificate too large: max multiplier chars 2157979
+wwW chart x1=1,y1=0 | exact: True | gens used 23 | mult terms 5732 | mult deg 8 | max coeff chars 20 | used [('w',), (('cW', None), 0), (('cW', None), 1), (('pQ', None), 0), (('pQ', None), 1), (('pQ', None), 2), (('pR', None), 0), (('pR', None), 1), (('pR', None), 2), (('pR', None), 3), (('yW', None), 0), (('yW', None), 1), (('yW', None), 2), (('yW', None), 3), (('yW', None), 4), (('Y1', 0), 0), (('Y1', 0), 1), (('Y1', 0), 2), (('Y1', 0), 3), (('Y1', 1), 0), (('Y1', 1), 1), (('Y1', 1), 2), (('Y1', 1), 3)] 50s
+wwW chart x2=1,y2=0 | exact: True | gens used 23 | mult terms 1846 | mult deg 7 | max coeff chars 15 | used [('w',), (('cW', None), 0), (('cW', None), 1), (('pQ', None), 0), (('pQ', None), 1), (('pQ', None), 2), (('pR', None), 0), (('pR', None), 1), (('pR', None), 2), (('pR', None), 3), (('yW', None), 0), (('yW', None), 1), (('yW', None), 2), (('yW', None), 3), (('yW', None), 4), (('Y1', 0), 0), (('Y1', 0), 1), (('Y1', 0), 2), (('Y1', 0), 3), (('Y1', 1), 0), (('Y1', 1), 1), (('Y1', 1), 2), (('Y1', 1), 3)] 6s
+wWw 0 certificate too large: max multiplier chars 3480725
+wWw 1 certificate too large: max multiplier chars 330563
+wWw 2 certificate too large: max multiplier chars 2157988
+Www chart x0=1,y0=0 | exact: True | gens used 23 | mult terms 1823 | mult deg 7 | max coeff chars 15 | used [('w',), (('cW', None), 0), (('cW', None), 1), (('pQ', None), 0), (('pQ', None), 1), (('pQ', None), 2), (('pR', None), 0), (('pR', None), 1), (('pR', None), 2), (('pR', None), 3), (('yW', None), 0), (('yW', None), 1), (('yW', None), 2), (('yW', None), 3), (('yW', None), 4), (('Y1', 0), 0), (('Y1', 0), 1), (('Y1', 0), 2), (('Y1', 0), 3), (('Y1', 1), 0), (('Y1', 1), 1), (('Y1', 1), 2), (('Y1', 1), 3)] 7s
+Www 1 certificate too large: max multiplier chars 4331373
+Www 2 certificate too large: max multiplier chars 3480750
