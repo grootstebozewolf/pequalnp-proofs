@@ -1,5 +1,5 @@
 import Mathlib
-/-- Degenerate case of part 1 is excluded by `hL` alone (user-supplied, t493u). Not yet compiled. -/
+/-- Degenerate case of part 1 is excluded by `hL` alone (user-supplied, t493u). Compiles (core V). Wiring: L482Param.onesQ_not_mem_W (t509u). -/
 lemma degen_closed_false (a XP XQ : ℂ)
     (h : ∀ s : ℂ, (3 + s*XP) * (12*(1+s*a)*(1+s*(a+1))*((1+s*a)+(1+s*(a+1))))
         + (2 + s*XQ) * (6*(1+s*a)^2*((1+s*a)+3*(1+s*(a+1)))) = 120) : False := by

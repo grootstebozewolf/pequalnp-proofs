@@ -1,5 +1,6 @@
 import P7mS3
 import L482Bridge
+import L482Wire
 open PEqualNP.Outside.L_gct_215
 noncomputable section
 namespace PEqualNP.Outside.L_gct_215
@@ -34,7 +35,7 @@ lemma P7gap {L:Submodule ℂ aC} (hL:aD L) (h7:aX L=7) {i:Fin 4} (Z:u L i=3)
   (e:Module.finrank ℂ (W L i)=5)
   (rA:Module.finrank ℂ ((W L i).map (aK {0,1,2}))=3)
   (rB:Module.finrank ℂ ((W L i).map (aK {3,4}))=3):False:=by
- sorry
+ exact Br.P7gap_of_zero Br.gap0 hL h7 Z J t e rA rB
 /-- vZ counting hypothesis at old line 482: r{0,1,2} + r{3,4} ≤ dim W; the only non-bookkeeping case is P7gap. -/
 lemma P7l482 {L:Submodule ℂ aC} (hL:aD L) (h7:aX L=7) {i:Fin 4} (Z:u L i=3)
   (J:Pi.single 3 (1:ℂ)-Pi.single 4 1∈U L i)
