@@ -116,3 +116,59 @@ def M482E(m):
 UNIT = [[('c', 1 if a == u else 0) for a in range(4)] for u in range(4)]
 def Y1C_ast(i, mono):
     return Y1CE(mono, uBE(i), [M482E(UNIT[u]) for u in range(4)])
+# ---- t551u: generic K-chunk families (Y1 with x; pR 3 slots / dl3; yW 4 slots / dl4) ----
+FAM = {'Y1': ('L482ChunkY1.lean', 4, True), 'pR': ('L482ChunkPR.lean', 3, False), 'yW': ('L482ChunkYW.lean', 4, False)}
+MONOS_PR = MONOS
+MONOS_YW = ['4000','3100','3010','3001','2200','2110','2101','2020','2011','2002','1300','1210','1201','1120','1111','1102','1030','1021','1012','1003',
+            '0400','0310','0301','0220','0211','0202','0130','0121','0112','0103','0040','0031','0022','0013','0004']
+_KC = {}
+def k_terms(fam, mono):
+    """list of terms; each term = list of factors ('x', col) or (Tidx, row, col) with col in 'jkln'."""
+    if (fam, mono) in _KC: return _KC[(fam, mono)]
+    fn, ns, hasx = FAM[fam]
+    txt = open(os.path.join(OLEAN, fn)).read()
+    sig = r'\(x : Fin 5 → ℂ\) ' if hasx else ''
+    idx = ' '.join('jkln'[:ns])
+    m = re.search(rf'^def {fam}K{mono} {sig}\(T1 T2 T3 T4 : aC\) \({idx} : Fin 5\) : ℂ :=\n  (.*)$', txt, re.M)
+    out = []
+    for t in m.group(1).split(' + '):
+        fs = []
+        for f in t.split(' * '):
+            if f == 'x j': fs.append(('x', 'j')); continue
+            mm = re.fullmatch(r'T(\d) \((\d), ([jkln])\)', f); assert mm, f
+            fs.append((int(mm.group(1)), int(mm.group(2)), mm.group(3)))
+        out.append(fs)
+    _KC[(fam, mono)] = out
+    return out
+def dl3E(j, k, l):
+    return ('c', 0) if (j == k or j == l or k == l) else ('c', 1)
+def KE(fam, mono, x, T, cols):
+    acc = None
+    for fs in k_terms(fam, mono):
+        e = None
+        for f in fs:
+            a = x(cols['j']) if f[0] == 'x' else T[f[0] - 1]((f[1], cols[f[2]]))
+            e = a if e is None else ('mul', e, a)
+        acc = e if acc is None else ('add', acc, e)
+    return acc
+def CE(fam, mono, x, T):
+    ns = FAM[fam][1]
+    if ns == 3:
+        return sum5(lambda j: sum5(lambda k: sum5(lambda l: ('mul', dl3E(j, k, l), KE(fam, mono, x, T, {'j': j, 'k': k, 'l': l})))))
+    return sum5(lambda j: sum5(lambda k: sum5(lambda l: sum5(lambda n: ('mul', dl4E(j, k, l, n), KE(fam, mono, x, T, {'j': j, 'k': k, 'l': l, 'n': n}))))))
+def fam_ast(name):
+    """name: Y1C<mono>_u<i> | pRC<mono> | yWC<mono>"""
+    T = [M482E(UNIT[u]) for u in range(4)]
+    if name.startswith('Y1C'): return CE('Y1', name[3:7], uBE(int(name[-1])), T)
+    if name.startswith('pRC'): return CE('pR', name[3:7], None, T)
+    if name.startswith('yWC'): return CE('yW', name[3:7], None, T)
+    raise KeyError(name)
+def KE_lean(fam, mono):
+    acc = None
+    for fs in k_terms(fam, mono):
+        e = None
+        for f in fs:
+            a = '(x j)' if f[0] == 'x' else f'(T{f[0]} ({f[1]}, {f[2]}))'
+            e = a if e is None else f'(.mul {e} {a})'
+        acc = e if acc is None else f'(.add {acc} {e})'
+    return acc

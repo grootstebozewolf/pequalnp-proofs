@@ -101,3 +101,61 @@ Reproduce (from gct219/port/l482; Lean project = pequalnp-proofs/lean at d9268d7
   $PY gen/mkmicro.py                                                # M0..M7 microbenchmarks
   cd .. && OUTDIR=$PWD/rpoly ./build.sh RPK RPF RB RI142 RI219 RI128 RC142c RBr142 M0 M1 M2 M3 M4 M5 M6 M7
   # per-declaration kernel times: grep "type checking took" rpoly/<M>.out ; wall/peak: rpoly/build.log
+ [03:32] COMMIT 2: gct219-rpoly-chain = cb7eb947 (11 files, parent 27910174; temp index, worktree untouched).
+ [03:49] t551u step a: leafmatch.py: all 124 generators matched uniquely (bridge_map json). pR family OK: T133L.fact133_of_leaf (fact 133, pRC0003/0012) axioms clean. yW test with gens 34+50: TYWB0 hit 4 GiB (rc137, gen 50 = yWC1111, 1506 terms); yW is NOT used by the 12_24 certificate (70 orig gens: Y1u 34, pR 15, pQ 10, R1u 9, NA, NB). Retesting yW on smallest gen 34 only.
+ [03:51] yW family OK on smallest generator (gen 34 = yWC0040): TYWL axioms clean. Generating full leaf RL*.
+ [03:57] (b) RLX.final (final combination = D, 152 terms) closes: axioms clean, 5 s. (RLX patched to generic Field/CharZero R; generator patched identically.) Starting (c): facts, largest first (RLF0 = fact 430 alone, 184706 products).
+ [03:57-04:02] (c) ABORT (guard: 4 GiB hit). run_rl.sh pair 1: RLB0 rc=0 23 s 1.07 GB (bridge of 12 generators OK);
+   RLF0 (fact 430 alone, 184706 products, 10 chained steps of <=20000 products) rc=137 after 50 s, RssAnon 4.21 GB (rsswd kill). run_rl.sh stopped itself; no jobs left.
+   Diagnosis from existing data (no further runs): RLF0.lean is 7.2 MB, almost all partial-sum literals S430_k (154 defs x <=500 terms, ~77k terms:
+   intermediate sums swell to ~8.5k terms vs 1443 in the fact). Literal elaboration alone is ~0.9 GB per MB of text (RLD: 3.6 MB -> 3.19 GB anon, 83 s),
+   so RLF0 most likely died in elaboration, before or early in kernel checking. Not a soundness problem; no fact rejected.
+   Not run: RLF1-13, RLB1-5, RLL, Stubs/downstream rebuild, SorryDeps. V 0/99 (counter unchanged at 99 open). No commit.
+   gen/mkleaf.py regenerates all 24 RL*.lean byte-identically (incl. the RLX Field/CharZero patch), checked with cmp at 04:07.
+   build.sh: LP += ${EXTRA_LP} (needed to build L482Stubs/Port7m_r/SorryDeps against rpoly modules), not yet used.
+   Possible fixes (need go-ahead): (1) no partial-sum literals: one step per fact, or steps whose S stay small (order cofactors so partial sums cancel);
+   (2) split literal defs over several modules (each < ~2.5 MB of text); (3) smaller fact modules. RLD (3.19 GB) is itself near the limit -> split it too.
+ [05:47-05:51] t552u CHECK 1: RLlit430.lean = only the 154 literal defs of RLF0 (6.81 MB, no checks), progress file per 10 defs: killed by rsswd at 4.22 GB RssAnon after 167 s, having elaborated 150/154 defs = 6.70 MB. => ~0.6 GB per MB of literal text (+~0.25 GB base), roughly proportional: diagnosis holds (literal elaboration alone exceeds 4 GiB).
+ [05:50-05:53] t552u CHECK 2/3 (estimates, gen/estlit.py, Python only) for fact 430 (173 generator groups, 184706 products):
+   cofactor literals 0.30 MB, fact literal 0.013 MB; per-generator sub-sums S_g (tree leaves) total 15.5 MB (max 6869 terms);
+   greedy group order: running sum never below ~9.7k terms (all checkpoints 61 MB). Cancellation is global: every checkpoint costs ~0.6-0.9 MB,
+   so tree/greedy layouts grow WELL PAST 7.2 MB for 430 (splitting only moves the problem). Facts 476/302: tree 8.1/5.3 MB.
+ [05:51-05:53] kernel probes (gen/probestep.py, imports RLD; not inline):
+   RLk430s0 (inline, deleted): step 0 of RLF0 alone (0.96 MB literals + one 20000-product check): KILLED 4.20 GB at 56 s.
+   PRB10k: one step, 9990 products, S=7222 terms: rc=0, kernel 17.1 s, 2.31 GB anon  (=> ~1.7 ms and ~150 KB per product).
+   PRB5k: step 0 4998 products 6.97 s 1.10 GB; step 1 (S_prev 4128 terms + 4992 products) REJECTED by the kernel: "deep recursion detected"
+   (addR merge recursion depth ~ list length; not a wrong fact, a kernel stack limit; maxRecDepth may not be raised).
+ => DECISION: rerun NOT started. Fact 430 cannot meet the 60 s per-fact guard with this checker (~1.4-1.7 ms/product x 184706 = ~4.5-5 min kernel),
+   independent of layout; ~13 facts have > 40k products (> 60 s). The MetaM literal fallback only fixes literal memory, not kernel time,
+   per-step kernel memory (~150 KB/product => steps <= ~20k) or the merge recursion depth, so its precondition/benefit does not hold: not started.
+   No commit (fact 430 did not pass). V 0/99.
+ [05:59] t553u START: option A as graded decomposition (timebox 1 day). Step 1 Python grading search on fact 430.
+ [06:00-06:10] t553u STEP 1 (Python, gen/gradesearch.py + gen/gradestats.py), fact 430 (184706 products, 12389 distinct product monomials, 145 terms):
+   greedy S (add the var minimising the largest component support): |S| : max support / max products per component / #components
+     1 d_24: 9849/146297/4   2 +lam3: 7646/111684/10   3 +p3: 5737/82349/20   4 +q3: 4106/57743/35   5 +d_14: 2785/43040/56
+     6 +z2: 1732/28343/135   7 +z1: 945/24134/159   8 +lam2: 750/19059/227   9 +p2: 570/14427/309   10 +q2: 405/10190/405
+     11 +c_24: 255/6457/517   12 +c_14: 120/3785/641
+   (support = #distinct product monomials of the component = bound on every partial sum in it; total-degree<=4 sets cannot get products/component < 10k)
+   CHOSEN (global for all facts, generators graded once): S = {d_24,lam3,p3,q3,d_14,z2,z1,lam2,p2,q2,c_24} (11 vars).
+   Components are packed into label intervals (batches) of <= 8000 products, one declaration each.
+   fact 430: 517 components, largest 6473 products (incl. the -1*fact pieces) / support 255 terms; 26 batch declarations (2466..7993 products);
+     cofactor-piece literals 0.35 MB over 28 modules. All 131 facts: 34932 components, 401 batch declarations (max 8000 products, max support 340),
+     583 modules, 11.9 MB total text, largest module 1.2 MB (graded generator literals split over GLD0..GLD3). Every batch identity verified exactly in Python.
+ [06:10-06:25] t553u STEP 2: RG.lean (new, ~150 lines): graded pieces GP = List (label x Poly); pairsIn lo hi data (pairs whose label sum is in [lo,hi));
+   chkB = RF.checkCombF .. (pairsIn ..) []  (identity form, partial sums bounded by the batch); lemmas checkCombF_id (identity form of the existing step,
+   same internals; checkCombF_sound unchanged), graded (consecutive intervals [0,h1),..,[hk,inf) partition the pair sum; label-agnostic, so wrong
+   labels can only make a check fail), fact_close / fact. Builds clean; #print axioms RG.fact, RG.checkCombF_id = [propext, Classical.choice, Quot.sound].
+   No sorry, no native_decide, no option changes. gen/mkgleaf.py = mkleaf.py with graded D (GLD0..3 + GLD: G_g := RG.mergeP GP_g) and graded facts (GLC<j>, GLC<j>b<t>, GLF<j>).
+ [06:13-06:32] t553u STEP 3 (fact 430) first attempts: GLD0..3 graded literals 1.10-1.18 GB anon each (27 s); GLC430b0-9 OK (9-11 s kernel, 1.1-1.5 GB);
+   GLC430b10 REJECTED by the kernel "deep recursion" (not a wrong fact). Diagnosed with a probe module (DBG10, deleted): pair selection, flatR and the merge
+   to [] all pass; the per-PAIR overflow guard chain RF.allOkCs over 1174 pairs is what overflows. Fix (no limits raised): RG.chkB guards the data
+   pieces once (allOkD, nested per generator) and reuses checkCombF via lemma chkB_comb; pairsIn rewritten with explicit recursors (selA/selB/appR,
+   proved equal to the flatMap/filter form). Axioms of RG.fact still [propext, Classical.choice, Quot.sound]. b10/b11/b21/b24 then pass (11.9-13.7 s, 1.33-1.59 GB).
+   mkgleaf.py: extra batch cap 2400 pairs (largest passing so far 2286).
+ [06:40-06:46] mkgleaf.py regenerated (dat = datc0 ++ (datc1 ++ ..), 16 entries each, after GLF430 hit the elaborator recursion limit in simp
+   over the 173-entry list; batch cap 2400 pairs): 608 modules, 416 batches. Fact 430 rebuilt end to end 06:43:20-06:46:07 (2.8 min wall, 2 jobs):
+   GLC430 (data) 8 s 0.37 GB; 26 batch declarations GLC430b0..25: kernel 5.1 / 9.6 / 11.1 s (min/median/max), sum 248 s for 184706 products
+   (~1.3 ms/product); RssAnon 0.76 / 1.31 / 1.53 GB. GLF430.fact430 (explicit hypotheses = its 173 generators/facts): 3 s,
+   axioms [propext, Classical.choice, Quot.sound]. => FACT 430 PASSES. (06:32-06:49 interrupted; run had already finished, checked on resume, no duplicates.)
+   Reproduce: PY gen/mkgleaf.py S482_00_11_03_13__12_24 GL leaf 0 0; cd .. && OUTDIR=$PWD/rpoly ./build.sh RPK RPF RB RG;
+     rpoly/run_gl.sh GLD0 GLD1 GLD2 GLD3 GLD GLC430 GLC430b0+GLC430b1 ... GLC430b24+GLC430b25 GLF430   (log: rpoly/run_gl.log)
