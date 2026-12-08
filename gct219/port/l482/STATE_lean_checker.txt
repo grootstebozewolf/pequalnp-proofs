@@ -206,3 +206,19 @@ Reproduce (from gct219/port/l482; Lean project = pequalnp-proofs/lean at d9268d7
    (cd .. && OUTDIR=$PWD/rpoly EXTRA_LP=$PWD/rpoly ./build.sh GLX GLL)                                        # final + leaf
    ../olean_v/vbuild.sh L482Stubs L482Bridge L482Part3 L482Charts L482Param L482Dispatch L482Wire Port7m_r SorryDeps
    python3 gen/factstats.py; python3 gen/brstats.py
+14:34 COMMIT 251703b5 on gct219-rpoly-chain (parent cdafa12e), local only, temp index, no trailer, 24 files (sources/scripts/stats/olean_v; no generated GL*.lean). Not pushed. pequalnp-proofs clean on main d9268d7f; wt-p7geo uncommitted changes untouched. DONE t557u.
+14:48 t559u(14:45 'fix 3 repro blockers'): commit A prep: vbuild.sh now reads chain from olean/ (+m7/Port7m_r); closure check finds also untracked Chunk*/ExtractA/ExtractAll/ExtractB/Lin and changed Extract/DegenCase -> included in A.
+14:48 COMMIT A 491141e0 (chain into olean/ & m7/, closure files, vbuild.sh refs)
+15:00 COMMIT B 90d01ffe: cert 10079437 B, mac4 json 2500295 B, regen_gl.sh + GL_manifest.sha256 (621 files); regen_gl.sh run: byte-identical (5 min, python sympy 1.14); stale rpoly/GLB1p.lean (probe leftover, not in closure) excluded from manifest
+== t559u note: the 60 s per-declaration limit is measured on SOLO runs ==
+  run_gl.sh/drive_gl.sh stop on a declaration > 60 s; 2 jobs ran in parallel on a shared box, so wall times inflate under contention.
+  Three declarations tripped the limit under contention and passed alone (all within the limit; kernel time per decl is deterministic work):
+    GLC303b1 decl 303.1: 194 s contended -> 9.9 s alone (1.15 GB)
+    GLC444b0 decl 444.0: 125.9 s contended -> 10.5 s alone (1.32 GB RssAnon)
+    GLC182b1 decl 182.1: 108.4 s contended -> 6.5 s alone
+  Also: GLB5 chunk pRC1110.04 185.5 s contended -> 2.8 s alone (module 167 s solo, RssAnon 1.44 GB); GLC191b0/GLC273b1/GLC273b2/GLB9 had module wall > 60 s under contention, decls < 60 s, and solo 13/12/8/41 s.
+  The per-fact/bridge numbers in factstats.txt/brstats.txt/fact_times.csv are the last rc=0 entry per module (i.e. the solo rerun where one exists).
+  Reproduction after t559u: (1) rpoly/regen_gl.sh --install (621 generated files, checked against GL_manifest.sha256),
+  (2) build.sh GLD0..GLD3 GLD GLM GLB0..17 (OUTDIR=rpoly EXTRA_LP=rpoly), (3) rpoly/drive_gl.sh gl_facts_seq.txt, (4) build.sh GLX GLL, (5) olean_v/vbuild.sh <chain> (sources in olean/, m7/, olean_v/L482Stubs.lean).
+  Commits t559u: 491141e0 (A chain+closure), 90d01ffe (B inputs+regen); C = paths+this note. 251703b5 is also scratch, not for merge.
+15:10 t559u verification: olean_v/vbuild.sh (repo-relative, chain from olean/ and m7/, copies moved away) all 9 modules rc=0 (15:02-15:05); L482Stubs axioms of S482_00_11_03_13__12_24 = [propext, Classical.choice, Quot.sound]; SorryDeps: P7sV closure 75488 constants; sorry-carrying: 98.
