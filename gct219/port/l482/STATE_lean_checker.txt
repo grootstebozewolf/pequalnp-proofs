@@ -1,0 +1,103 @@
+STATE_lean_checker.txt  (t532u, Lean engineering route for GB-4; started 2026-12-07 22:19 CET)
+Work dir: scratch gct219/port/l482/rpoly (mirrored to wt-p7geo/gct219/port/l482/rpoly)
+Rules: only V counts; <=2 jobs; timeout -k 5 --foreground; rsswd 4GiB; no native_decide; default heartbeats.
+Plan order: core checker (RPoly.lean) first because the hB bridge (step 1) reuses its AST/eval; then step 1 bridge; then step 3 cofactors.
+Progress:
+ [22:3x] start; no jobs running; pequalnp-proofs clean at d9268d7f.
+ [22:20-22:35] RPoly.lean (dense ℚ, AST E, bind, checkEq_sound) builds, 0 sorry. Kernel bench: (1+Σ26 vars)^2 = 9.1 s kernel, 1.7 GB.
+   RPolyZ (ℤ) same speed. Packed-key bench (RKbench*): ~0.2-0.4 ms per merge step, ~20-30 KB RSS per step (kernel caching).
+ [22:36] RPK.lean (packed keys base 256, guard mask gd nv, ℤ coeffs, balanced merge tree, checkComb_sound/checkComb_false) builds, 0 sorry.
+ [22:30] macsolve.cpp: new mode `factstrack K` (per-fact cofactors). rpoly/cofsize.py replays a saved chain with tracking.
+   12_24 p0: all 579 facts: 849,097 cofactor terms / 46.7 M products; final CERT 152 terms; dependency cone = 131 facts,
+   61,511 cofactor terms, 2,478,499 products, 70 of 124 generators used.  (23 s, 0.98 GB)
+ [~22:45] cofexact.py 12_24: cone 131 facts lifted from 10 primes, stable vs 9, max 73 bits; EXACT over QQ (flint): 131/131 facts ok, final == 1. EXACT_OK. cert_S482_00_11_03_13__12_24.json
+ [22:50-23:00] RKT1 benchmark (RPK checkComb, 10 pairs x 10 cof terms x 100 gen terms = 10k products, F 8290 terms): kernel 606 s, 2.98 GB. => ~60 ms/product. Investigating.
+   Literal encoding: (Int,Nat) pair literals time out elaboration at 500 terms; Nat-packed literals (RK.decL) 1000/def fine (0.25 s); 2000/def hits maxRecDepth (compiler) -> noncomputable defs, <=1000 per def.
+ [23:10] resumed after interruption. RKT4 lean (pid 3234556, pgid 3234403) was orphaned: its rsswd+timeout parents died with the tool abort.
+   Attached rpoly/wd_attach.sh (same 4 GiB RssAnon rule + 400 s remaining of the 770 s cap), log peak_RKT4_attached.txt. RKT5 was never started.
+ [23:11-23:25] kernel timings (decide +kernel, default heartbeats, rsswd):
+   RKT0 1k products 2.4 s | RKT5 4k products (4 pairs) 89.5 s, 1.08 GB | RKT1 10k (10 pairs) 606 s, 2.98 GB | RKT4 10k (1 pair, 10x1000) 464 s, 2.22 GB
+   REAL 12_24 cone facts (exact cofactors, gen/mkfact.py, integer-scaled):
+     fact 142:   391 products ->   5.6 s kernel, 0.16 GB, `#print axioms fact142` = [propext, Classical.choice, Quot.sound]
+     fact 219: 2,055 products ->  40.2 s kernel, 0.46 GB, axioms clean
+     fact 128: 5,733 products ->  T (770 s cap, rc=124)
+   => cost is superlinear (~14 ms/product at 400, ~20 at 2k, >130 at 6k). Cone needs 2,478,499 products (median fact 14k, max 185k).
+   Even split into ~400-product declarations: ~6,000+ declarations, >= ~10 h kernel, plus ~10^6 literal partial-sum terms; and the hB bridge not counted.
+   DECISION: stop the Lean certificate run for 12_24 (would be days-scale with the bridge); V stays 0.  Step 1 (hB bridge) not built: it feeds this same checker.
+ [23:26] rsswd.sh: added TERM/INT/HUP trap that kills the setsid group (RF128 and RKT4 had orphaned after the outer timeout). Backup /tmp/rsswd.sh.bak.
+ [23:27] running (1 job): cofsize.py p0 cone sizes for 02_04 then C482_00_01_03_14 (size info only; no exact lift for the other leaves: cut).
+ [23:28] removed ad-hoc-generated bench sources RKT0/4/5, NLit (inline generators, not reproducible); their .out/peak files and timings kept.
+ [23:53] cone sizes at p0 (cofsize.py): 02_04: 292 of 833 facts, 381,837 cofactor terms, 23,311,066 products (514 s, 1.71 GB);
+   C482_00_01_03_14: 289 of 780 facts, 897,110 cofactor terms, 106,758,731 products (810 s, 2.06 GB). C482_00_01_03_04: no full chain (T) -> not measured.
+ FINAL (t532u): V 0/99. Built: RPoly.lean, RPolyZ.lean, RPK.lean (sound reflective checkers, 0 sorry), macsolve factstrack, cofsize.py, cofexact.py,
+   gen/mkfact.py, rsswd trap fix. 12_24 certificate EXACT over QQ (cone). Lean: 2 real facts kernel-checked with clean axioms (142, 219); 129 cone facts + final + hB bridge not done.
+   No jobs running. pequalnp-proofs clean at d9268d7f. No commits.
+ [02:11] t549u: Kronecker go/no-go started. No jobs running at start.
+ [02:11-02:22] Kronecker sizing: data has 26 vars, per-variable degree <= 3 in literals, total degree <= 4 in products.
+   x_j -> B^(D^j) needs exponents up to ~5^25 (~2^58): numbers of ~2^58 * b bits -> impossible.
+   Smallest usable ring hom: B_4 weights (gen/b4greedy.py, greedy, 466 s): w_max = 1,162,748 -> Kronecker integers ~4.65M*b bits.
+   After integer scaling M is small (fact 142: 33 bits, 219: 39, 128: 36) -> ~158-186 Mbit = ~20-23 MB per value.
+   Probe gen/mkkron.py (no proof, timing only) on fact 142 with b=40: WATCHDOG KILL at 4 GiB after 50 s. -> Kronecker NO-GO.
+ [02:22-02:33] diagnosis on RPK: fact 219 allOk 1.2 s, merge tree 34.4 s; keys-only merge (no coefficient arithmetic) 11.9 s.
+   fact 128 keys-only merge: 605 s (!) -> the blow-up is in lazily-built merge trees, not Int/ℚ arithmetic, not decide/Decidable, not brecOn per se.
+   Next: chained checker = many small checkComb steps over Python-supplied literal partial sums S_k (no new soundness proof: S_{k} = 1·S_{k-1} + Σ chunk, via checkComb_sound).
+ [02:33-02:41] gen/mkchain.py (chained checker; literal partial sums every CH single-term cofactors; soundness = RK.checkComb_sound per step, no new axioms):
+   RC142 (CH 16): 2 steps, ~5.3 s, axioms clean. RC219 (CH 16): 5 steps, 37 s wall, axioms clean.
+   RC128 (CH 16): 16 steps, 303 s wall (was T at 770 s), `#print axioms fact128` = [propext, Classical.choice, Quot.sound].
+   Per step ~1,000 products + |S|~600 -> ~20-25 s each: now linear, but ~20 ms/product.
+   RC219b (CH 4): 18 steps, 56 s (worse: S re-merged more often). Floor ~15-20 ms/product.
+ [02:42] VERDICT t549u: NO-GO (fact 128 needs ~300 s, gate was < 10 s). Full 12_24 not started.
+   Estimate full 12_24 with chained checker: 2.48 M products x ~18 ms ~ 45,000 s (~12.5 h CPU, ~6-7 h wall at 2 jobs) + S literals + hB bridge (not built).
+   Removed inline-generated diagnostic sources RX219/RX128/RY219/RY128 (timings kept in .out files). No jobs running. pequalnp-proofs clean d9268d7f.
+ [02:44] t550u: COMMITTED (owner pt550u) chained checker to NEW local branch gct219-rpoly-chain = 27910174 (parent 4faff5d0), via a temporary index:
+   worktree stays on gct219-p7geo-wire with its uncommitted changes untouched; no push. 16 files (RPK/RPoly/RPolyZ, RC142/219/128, mkchain/mkfact, cofsize/cofexact,
+   macsolve.cpp, mac4gen/mac4run/mac6stage/span_check/mkcoef). cofsize/cofexact sys.path made repo-relative first. pequalnp-proofs clean d9268d7f.
+ [02:45-02:57] per-primitive microbenchmarks (gen/mkmicro.py M0-M7, 2000 realistic terms, 26 vars, 73-bit coeffs; F1-F6 inline variants):
+   decoded (RK.decL) literals: walk+decode keys 0.75 ms/item; Int mul+add incl. decode 5.9 ms; merge step (RK.add) 2.3 ms; `==` of two equal 2000-term polys 21.8 s (= ~5 ms per DECODE).
+   raw literals (Int.ofNat/Int.negSucc, Nat key; elaboration 0.29 s / 4000 terms): RK.add merge 0.7 ms/step; `==` 0.54 ms/elem; Int.mul+add (match fns) 0.34 ms.
+   recursor-based (Nat.rec/List.casesOn/Bool.rec, noncomputable) merge 0.42 ms/step; List.rec Int mul+add with `*`,`+` 0.14 ms.
+   No Rat/gcd anywhere in RPK (ℤ only); no mergeSort/WF; keys are already one Nat (Nat.add / Nat.blt). Hotspot #1 = literal decoding (RK.dec1: 2^(8*nv) goes through Mathlib Monoid.npow, Nat.cast, BEq-via-DecidableEq): ~5 ms per term.
+   Hotspot #2 = brecOn/match-compiled recursion: ~2x vs explicit recursors.
+ [02:57-03:02] FIX: rpoly/RPF.lean (fast ops: raw Int.ofNat/Int.negSucc literals, Nat.rec/List.rec/casesOn/Bool.rec recursion, constant merge fuel, explicit Bool peq/ibeq;
+   each op proved equal to / eval-compatible with RPK, soundness RF.checkCombF_sound reduces to RK lemmas; 0 sorry). gen/mkchainF.py (raw literals, cofactors grouped per generator,
+   steps cut by a product budget, S last in the tree).
+   Results (kernel = sum of decl type-checking, wall = whole file incl. ~2 s startup):
+     chained CH16: RG142 wall 2 s; RG219 wall 4 s (kernel ~1.9 s); RG128 wall 11 s (kernel ~12 s)
+     RH128 CH64 wall 8 s (6.8 s); one step per fact (budget 100k): RI142 0.6 s kernel / 4 s wall; RI219 3.95 s / 8 s; RI128 4.04 s / 7 s, 0.6 GB.
+     all `#print axioms factN` = [propext, Classical.choice, Quot.sound].  => ~0.7-2 ms per multiplication (was ~18 ms; target 0.2 ms not reached; above-5-ms stop rule not triggered).
+ [03:02] cleanup: deleted inline-generated/stale F1-F6, Pp, RG*, RH* .lean/.olean (their .out timings kept). RI142/219/128, RC142c, RBr142
+   regenerate byte-identically from gen/mkchainF.py, gen/mkconeF.py, gen/mkbridge.py (checked with cmp).
+ [03:05-03:28] STEP 4 hB bridge for fact 142 — DONE, kernel-checked, axioms clean:
+   rpoly/RB.lean (new, 0 sorry): AST E (int const, var, + - * neg, /numeral) -> toP (kernel) -> integer RPK poly with eval P = d*eval e, d>0;
+     toP_sound, chk_zero, zero_of_scl.
+   gen/mkconeF.py -> RC142c.lean: cone of 142 = facts 124,127,128,130,131,142 from 11 original generators (0,1,2,71,72,73,106-109,123),
+     NV=44 (26 chart vars first, then 10 eliminated + 8 pivot atoms); theorem cone142. build 11 s wall, 0.65 GB anon.
+   gen/bridgecore.py, bridgematch.py, mkbridge.py -> RBr142.lean: yv = leaf point (z1,z2 = Rabinowitsch inverses);
+     mirrors: explicit coeff defs parsed from text (pQc8-10, R1u2c5-7, cWc1-4, Q1u*c*), generic Y1CE/M482E/uBE with eval lemmas (simp only, no ring on big terms);
+     generator match (unique): G0=pQc10, G1=pQc9, G2=pQc8, G71..73=R1u2c7..5, G106..109=Y1C{0003,0012,0021,0030}(uB 2), G123=NB.
+     each G_i: N_i*G_i = a*P_src + sum h_l*P_lin (pivots + 10 linear eqs) by RF.checkCombF.
+   theorem RBr142.fact142_of_leaf (exact leaf binders hp hA hB hNA hNB) : RK.eval (yv ..) 44 RC142c.G142 = 0
+     axioms [propext, Classical.choice, Quot.sound]; build 16 s wall, 0.85 GB anon. 39 decide +kernel checks.
+   V still 0/99 (this is one fact of 131 + final contradiction for one leaf).
+
+==== t551u (03:31 CET) commit-2 record: timing tables and how to reproduce ====
+Per-fact (leaf S482_00_11_03_13__12_24), old = t549u chained RPK checker (RC*.lean), new = RPF one step per fact (RI*.lean):
+  fact | old kernel | new kernel | new wall (incl. ~2-3 s Lean startup)
+  142  |   ~5.3 s   |   0.61 s   |  4 s
+  219  |    37 s    |   3.95 s   |  8 s
+  128  |   303 s    |   4.04 s   |  7 s   (0.6 GB anon)
+Per-primitive (2000 realistic terms, decide +kernel; gen/mkmicro.py -> M0..M7):
+  walk+decode keys (RK.decL)     0.75 ms/item
+  Int mul+add                    5.9 ms (with decode) | 0.34 ms raw literals, match fns | 0.14 ms raw literals, List.rec
+  merge step                     2.3 ms (RK.add, decoded) | 0.7 ms (RK.add, raw) | 0.42 ms (RF.addR, recursors)
+  == on equal polys              ~5 ms/elem (decode) | 0.52-0.54 ms/elem (raw, peq)
+  => ~0.7-2 ms per multiplication now (was ~18 ms).
+Reproduce (from gct219/port/l482; Lean project = pequalnp-proofs/lean at d9268d7f, Mathlib fc4f59e5):
+  cd rpoly && PY=<python with sympy+flint>
+  $PY cofexact.py S482_00_11_03_13__12_24 10                        # -> cert_S482_00_11_03_13__12_24.json (needs ../mac4/<leaf>.json from extract/mac4gen.py)
+  for j in 142 219 128; do $PY gen/mkchainF.py S482_00_11_03_13__12_24 RI$j 100000 $j; done
+  $PY gen/mkconeF.py S482_00_11_03_13__12_24 RC142c 100000 44 142
+  $PY gen/mkbridge.py S482_00_11_03_13__12_24 RBr142 RC142c 142
+  $PY gen/mkmicro.py                                                # M0..M7 microbenchmarks
+  cd .. && OUTDIR=$PWD/rpoly ./build.sh RPK RPF RB RI142 RI219 RI128 RC142c RBr142 M0 M1 M2 M3 M4 M5 M6 M7
+  # per-declaration kernel times: grep "type checking took" rpoly/<M>.out ; wall/peak: rpoly/build.log
