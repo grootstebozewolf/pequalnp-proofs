@@ -1,0 +1,9 @@
+14:23:23 L482Stubs rc=0 11s peak single-proc VmRSS 7078348 kB; peak RssAnon 508532 kB; peak RssFile 6569816 kB; exit 0 errors=0
+14:23:28 L482Bridge rc=0 5s peak single-proc VmRSS 6906812 kB; peak RssAnon 330716 kB; peak RssFile 6576096 kB; exit 0 errors=0
+14:24:32 L482Part3 rc=0 64s peak single-proc VmRSS 9288012 kB; peak RssAnon 2794616 kB; peak RssFile 6586928 kB; exit 0 errors=0
+14:24:50 L482Charts rc=0 18s peak single-proc VmRSS 8844468 kB; peak RssAnon 2257140 kB; peak RssFile 6587328 kB; exit 0 errors=0
+14:25:03 L482Param rc=0 13s peak single-proc VmRSS 7178148 kB; peak RssAnon 583256 kB; peak RssFile 6594892 kB; exit 0 errors=0
+14:25:14 L482Dispatch rc=0 11s peak single-proc VmRSS 7038428 kB; peak RssAnon 445284 kB; peak RssFile 6593144 kB; exit 0 errors=0
+14:25:19 L482Wire rc=0 5s peak single-proc VmRSS 6916972 kB; peak RssAnon 335564 kB; peak RssFile 6581408 kB; exit 0 errors=0
+14:25:26 Port7m_r rc=0 7s peak single-proc VmRSS 6995044 kB; peak RssAnon 389720 kB; peak RssFile 6605324 kB; exit 0 errors=0
+14:27:51 SorryDeps rc=0 145s peak single-proc VmRSS 9751144 kB; peak RssAnon 550856 kB; peak RssFile 9323928 kB; exit 0 errors=0

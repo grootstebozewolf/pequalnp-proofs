@@ -1,0 +1,7 @@
+fact modules with rc=0 entry 594 of 594 missing []
+module wall s min/median/max 1.00/8.00/41.00
+module RssAnon GB min/median/max 0.07/0.86/1.53
+decls 416 kernel s min/median/max 0.20/7.84/38.57
+ms/product median 1.08
+per fact (131 facts): summed module wall s 2.0/25.0/306.0; summed kernel s 0.3/14.8/248.1; peak RssAnon GB 0.1/1.2/1.5
+max-wall fact 430 max-kernel fact 430

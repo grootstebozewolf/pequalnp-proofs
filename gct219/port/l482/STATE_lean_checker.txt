@@ -159,3 +159,50 @@ Reproduce (from gct219/port/l482; Lean project = pequalnp-proofs/lean at d9268d7
    axioms [propext, Classical.choice, Quot.sound]. => FACT 430 PASSES. (06:32-06:49 interrupted; run had already finished, checked on resume, no duplicates.)
    Reproduce: PY gen/mkgleaf.py S482_00_11_03_13__12_24 GL leaf 0 0; cd .. && OUTDIR=$PWD/rpoly ./build.sh RPK RPF RB RG;
      rpoly/run_gl.sh GLD0 GLD1 GLD2 GLD3 GLD GLC430 GLC430b0+GLC430b1 ... GLC430b24+GLC430b25 GLF430   (log: rpoly/run_gl.log)
+ [06:47] COMMIT 3: gct219-rpoly-chain = cdafa12e (parent cb7eb947; 11 files: RG.lean, run_gl.sh, gen/{gradesearch,gradestats,mkgleaf,mkleaf,leafmatch,bridgecore}.py,
+   bridge_map json, build.sh, this file; temp index, local only, worktree gct219-p7geo-wire untouched, no generated GL*.lean).
+ [06:50-06:55] t553u STEP 4 full-leaf run (run_gl.sh, 289 groups: GLM, GLB0-5 pairs, GLX, fact C/batch/F modules largest first, GLL): ABORT (guard: 4 GiB).
+   GLM rc=0 67 s 0.45 GB; GLB0 rc=0 26 s 1.07 GB (pQc1-10, pRC0003, pRC0012); GLB1 (12 pR generators pRC0021..pRC2001) killed by rsswd at 4.24 GB after 157 s.
+   Probes (single-generator copies of GLB1, deleted): gen 12 pRC0021 (185 terms) 0.87 GB, RB.chk 3.8 s; gen 15 pRC0111 (472 terms) 3.17 GB, RB.chk 21.8 s;
+   gen 23 pRC1101 (613 terms) ALONE hits 4.20 GB (killed 29 s). => the hB BRIDGE (RB.chk normalising the pR mirror pRCE(M482E U1..U4)), not the facts,
+   is the blocker: its intermediate expansion is far larger than the 185-613-term result. Not graded, not part of step 1-3. pR gens with 311-613 terms
+   (0111, 1011, 1101, 1110, 0201, 0210, 2001, 2010) are at or over the limit. No fact other than 430 was checked in this run (facts were queued after the bridges).
+   Prepared, not run: olean_v/ (L482Stubs with leaf 12_24 := GLL.leaf, downstream chain copies, SorryDeps, vbuild.sh). V 0/99; no commit 4.
+   Fix options (need go-ahead): (a) split each pR mirror check by its chunk sum (pRC = sum of K-chunk terms; chk each summand, add with checkCombF);
+   (b) RF-style fast ops inside RB.toP; (c) grade the RB normalisation like the facts. Facts alone: next would be the 130 remaining fact groups (~45-60 min est.).
+
+== t557u (12:34 CET "Continue") ==
+12:34-12:51 Bridge. (b) RF fast ops in RB normaliser: rpoly/RBF.lean (toPR via E.rec, toPR_eq, chkF_zero; builds, axioms clean) -> probe gen 15: 3.63 GB / 33.8 s, WORSE than RB.chk; not used.
+  (a) chunked pR/Y1 mirror check per (j,k) chunk (mkgleaf.py CHUNK_FAM='pRC,Y1C'): existing lemmas only (RB.toP_sound, RG.checkCombF_id, RB.chk_zero); no new soundness lemma.
+  GLM, GLB0-17, GLX all rc=0; module RssAnon max 1.43 GB (GLB5); per-generator stats: rpoly/brstats.txt (gen/brstats.py).
+  NOTE: GLB5 chunk pRC1110.04 took 185.5 s while concurrent with GLC303b1 (also slow, 194 s; alone 9.9 s) -> host contention; GLB5 to be rebuilt alone to verify 60 s guard.
+12:34 facts run started (2 jobs, run_gl.sh, budget from gl_facts_t0 = 12:34 -> ends ~15:14).
+  STOP GLC303b1 (194 s, contention) -> alone 9.9 s / 1.15 GB; resumed 13:09 (gl_rest.txt).
+  STOP GLC444b0 decl 125.9 s (contention) -> alone 13:20 10.5 s / 1.32 GB RssAnon; resumed 13:21 (gl_rest2.txt, 353 modules).
+13:24 interrupted; on resume runner pid 3696911 still going (GLC323b*), 351 modules rc=0 so far. Not duplicated.
+13:48 facts run progressing (pid 3696911), 471 rc=0 lines in run_gl.log, no new STOP.
+13:55 STOP slow decl GLC182b1 108.4 s (6134 products; neighbour 182b0 8.2 s) -> contention. 14:01 resumed via rpoly/drive_gl.sh gl_rest2.txt (re-runs remaining groups; on slow-decl STOP re-runs that module ALONE once, continues only if <=60 s). 540 rc=0 lines at 14:01.
+14:15 step1: facts ALLDONE 14:06:06; 566/566 t557u fact modules rc=0 last status (plus 28 fact-430 modules from t553u) = 594 fact modules (131 facts) all with fresh .olean. GLD*.lean mtime 06:43 > .olean 06:30 -> checking content.
+14:19 GLD*: rebuilt in l482/gldchk from current sources, oleans byte-identical to rpoly/ (touched rpoly/GLD*.olean). 14:19 GLB5 rebuild ALONE (60 s guard check).
+14:19-14:20 GLB5 alone: rc=0 167 s, RssAnon 1.44 GB, max chunk decl 2.9 s (pRC1110 total 43.4 s; contended run had 185.5 s chunk). Bridge stats rpoly/brstats.txt. Fact stats rpoly/factstats.txt (594/594). Rebuilding alone (wall >60 s under contention, decls <60 s): GLC191b0 GLC273b1 GLC273b2 GLB9.
+14:22 solo rebuilds rc=0: GLC191b0 13 s/9.6 s decl, GLC273b1 12 s/10.2 s, GLC273b2 8 s/6.4 s, GLB9 41 s RssAnon 0.61 GB. factstats updated. Next: GLL.
+14:22 GLL rc=0 23 s RssAnon 0.70 GB; #print axioms GLL.leaf = [propext, Classical.choice, Quot.sound]; rg native_decide/implemented_by/extern/sorry in rpoly/*.lean: see next line.
+  (only hit: comment in RPK.lean line 10 '(no native_decide)'; no native_decide/implemented_by/extern/sorry in rpoly sources). 14:23 starting olean_v/vbuild.sh.
+14:33 V CHECK PASSED. olean_v/vbuild.log: L482Stubs 11 s, L482Bridge 5 s, L482Part3 64 s (RssAnon 2.67 GB), L482Charts 18 s, L482Param 13 s, L482Dispatch 11 s, L482Wire 5 s, Port7m_r 7 s, SorryDeps 145 s; all rc=0.
+  L482Stubs: 'Br.S482_00_11_03_13__12_24' depends on axioms: [propext, Classical.choice, Quot.sound].
+  SorryDeps: "P7sV closure: 75488 constants; sorry-carrying: 98" (baseline 99) -> counter 0/99 -> 1/99.
+  t557u results summary:
+   bridge: approach (a) chunked pR/Y1 mirror checks (existing lemmas only); 70 generators, time min/median/max 0.1/8.9/43.6 s, max chunk decl 2.9 s,
+     module RssAnon max 1.44 GB (GLB5 solo 167 s). (b) RBF fast-op normaliser: worse (gen 15 3.63 GB/33.8 s), kept only as rpoly/RBF.lean, unused.
+   facts: 131 facts / 594 modules / 416 kernel decls all rc=0. decl kernel s 0.20/7.84/38.57 (min/median/max), median 1.08 ms/product;
+     module wall 1/8/41 s, module RssAnon 0.07/0.86/1.53 GB; per fact summed kernel s 0.3/14.8/248.1, peak RssAnon 0.1/1.2/1.5 GB.
+     contention reruns (solo): 3 slow-decl STOPs (GLC303b1 194->9.9 s, GLC444b0 125.9->10.5 s, GLC182b1 108.4->6.5 s) + 4 slow-wall modules (GLC191b0, GLC273b1, GLC273b2, GLB9) + GLB5.
+     raw: rpoly/run_gl.log, rpoly/fact_times.csv, rpoly/factstats.txt, rpoly/brstats.txt.
+   leaf: GLL.leaf axioms [propext, Classical.choice, Quot.sound]; V: sorry-carrying 99 -> 98 (1/99).
+  REPRODUCE (box, from /workspace/pequalnp/gct219/port/l482/rpoly):
+   /workspace/pequalnp/gct219/sympyvenv/bin/python gen/mkgleaf.py S482_00_11_03_13__12_24 GL leaf 0 0 4     # GL*.lean + GL_plan.json
+   (cd .. && OUTDIR=$PWD/rpoly EXTRA_LP=$PWD/rpoly ./build.sh GLD0 GLD1 GLD2 GLD3 GLD GLM GLB0 ... GLB17)    # data + bridge
+   RUN_T0=$(date +%s) ./drive_gl.sh gl_rest.txt  (or ./run_gl.sh <groups from gl_facts_seq.txt>)            # facts, 2 jobs, fail fast
+   (cd .. && OUTDIR=$PWD/rpoly EXTRA_LP=$PWD/rpoly ./build.sh GLX GLL)                                        # final + leaf
+   ../olean_v/vbuild.sh L482Stubs L482Bridge L482Part3 L482Charts L482Param L482Dispatch L482Wire Port7m_r SorryDeps
+   python3 gen/factstats.py; python3 gen/brstats.py

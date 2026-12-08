@@ -1,0 +1,1162 @@
+06:13:26 start t553u fact 430 run
+06:13:54 GLD1 rc=0 28s peak single-proc VmRSS 2753520 kB; peak RssAnon 1136012 kB; peak RssFile 1617508 kB; exit 0 errors=0 maxTC=0.00s
+06:14:21 GLD2 rc=0 26s peak single-proc VmRSS 2724752 kB; peak RssAnon 1100012 kB; peak RssFile 1624740 kB; exit 0 errors=0 maxTC=0.00s
+06:14:31 GLD3 rc=0 9s peak single-proc VmRSS 2059020 kB; peak RssAnon 427628 kB; peak RssFile 1631392 kB; exit 0 errors=0 maxTC=0.00s
+06:14:33 GLD rc=0 2s peak single-proc VmRSS 1702284 kB; peak RssAnon 102304 kB; peak RssFile 1599980 kB; exit 0 errors=0 maxTC=0.00s
+06:14:40 GLC430 rc=0 7s peak single-proc VmRSS 2100776 kB; peak RssAnon 394992 kB; peak RssFile 1705784 kB; exit 0 errors=0 maxTC=0.00s
+06:14:53 GLC430b0 rc=0 12s peak single-proc VmRSS 2745504 kB; peak RssAnon 1096716 kB; peak RssFile 1649040 kB; exit 0 errors=0 maxTC=9.44s
+  decl 430.0 9580 ms 6473 products
+06:14:53 GLC430b1 rc=0 13s peak single-proc VmRSS 2904284 kB; peak RssAnon 1255528 kB; peak RssFile 1648756 kB; exit 0 errors=0 maxTC=10.70s
+  decl 430.1 10756 ms 6708 products
+GROUPDONE 06:14:53
+06:17:46 GLC430b2 rc=0 14s peak single-proc VmRSS 2925320 kB; peak RssAnon 1345020 kB; peak RssFile 1580300 kB; exit 0 errors=0 maxTC=11.90s
+  decl 430.2 11972 ms 7428 products
+06:17:46 GLC430b3 rc=0 14s peak single-proc VmRSS 2920148 kB; peak RssAnon 1341976 kB; peak RssFile 1578172 kB; exit 0 errors=0 maxTC=11.80s
+  decl 430.3 11885 ms 7330 products
+06:18:01 GLC430b4 rc=0 15s peak single-proc VmRSS 3083440 kB; peak RssAnon 1495548 kB; peak RssFile 1587892 kB; exit 0 errors=0 maxTC=11.20s
+  decl 430.4 11230 ms 7565 products
+06:18:01 GLC430b5 rc=0 14s peak single-proc VmRSS 2923232 kB; peak RssAnon 1335524 kB; peak RssFile 1587708 kB; exit 0 errors=0 maxTC=10.20s
+  decl 430.5 10189 ms 7346 products
+06:18:14 GLC430b6 rc=0 13s peak single-proc VmRSS 3119588 kB; peak RssAnon 1507676 kB; peak RssFile 1611912 kB; exit 0 errors=0 maxTC=11.10s
+  decl 430.6 11129 ms 7967 products
+06:18:14 GLC430b7 rc=0 11s peak single-proc VmRSS 2887168 kB; peak RssAnon 1275164 kB; peak RssFile 1612004 kB; exit 0 errors=0 maxTC=8.92s
+  decl 430.7 8957 ms 6515 products
+06:18:28 GLC430b8 rc=0 14s peak single-proc VmRSS 3008688 kB; peak RssAnon 1432040 kB; peak RssFile 1576648 kB; exit 0 errors=0 maxTC=11.40s
+  decl 430.8 11383 ms 7067 products
+06:18:28 GLC430b9 rc=0 14s peak single-proc VmRSS 3006572 kB; peak RssAnon 1430292 kB; peak RssFile 1576280 kB; exit 0 errors=0 maxTC=10.90s
+  decl 430.9 10983 ms 7795 products
+06:18:40 GLC430b10 rc=1 12s peak single-proc VmRSS 2161960 kB; peak RssAnon 582020 kB; peak RssFile 1581460 kB; exit 1 errors=1 maxTC=2.94s
+STOP rc GLC430b10
+06:24:53 RG.pairsIn rewritten with explicit recursors (b10/b11 deep recursion = brecOn filter over long skip runs); rebuilding
+06:25:20 GLD0 rc=0 27s peak single-proc VmRSS 2799408 kB; peak RssAnon 1183456 kB; peak RssFile 1615952 kB; exit 0 errors=0 maxTC=0.00s
+06:25:46 GLD1 rc=0 26s peak single-proc VmRSS 2775484 kB; peak RssAnon 1152696 kB; peak RssFile 1622788 kB; exit 0 errors=0 maxTC=0.00s
+06:26:13 GLD2 rc=0 27s peak single-proc VmRSS 2743028 kB; peak RssAnon 1114780 kB; peak RssFile 1628248 kB; exit 0 errors=0 maxTC=0.00s
+06:26:23 GLD3 rc=0 10s peak single-proc VmRSS 2088680 kB; peak RssAnon 455520 kB; peak RssFile 1633160 kB; exit 0 errors=0 maxTC=0.00s
+06:26:25 GLD rc=0 2s peak single-proc VmRSS 1749616 kB; peak RssAnon 116756 kB; peak RssFile 1632860 kB; exit 0 errors=0 maxTC=0.00s
+06:26:32 GLC430 rc=0 7s peak single-proc VmRSS 2118160 kB; peak RssAnon 411304 kB; peak RssFile 1706856 kB; exit 0 errors=0 maxTC=0.00s
+06:26:40 GLC430b10 rc=1 8s peak single-proc VmRSS 1880572 kB; peak RssAnon 295488 kB; peak RssFile 1590108 kB; exit 1 errors=1 maxTC=1.07s
+STOP rc GLC430b10
+06:29:46 b10 cause = allOkCs guard chain over 1174 pairs (DBG10: pairsIn/flatR/merge fine, allOkCs deep). RG.chkB now guards data pieces once (allOkD) -> chkB_comb; rebuilding
+06:30:16 GLD0 rc=0 30s peak single-proc VmRSS 2783700 kB; peak RssAnon 1167676 kB; peak RssFile 1616024 kB; exit 0 errors=0 maxTC=0.00s
+06:30:46 GLD1 rc=0 30s peak single-proc VmRSS 2758748 kB; peak RssAnon 1135900 kB; peak RssFile 1622848 kB; exit 0 errors=0 maxTC=0.00s
+06:31:14 GLD2 rc=0 28s peak single-proc VmRSS 2729388 kB; peak RssAnon 1101080 kB; peak RssFile 1628308 kB; exit 0 errors=0 maxTC=0.00s
+06:31:25 GLD3 rc=0 11s peak single-proc VmRSS 2091480 kB; peak RssAnon 458260 kB; peak RssFile 1633220 kB; exit 0 errors=0 maxTC=0.00s
+06:31:27 GLD rc=0 2s peak single-proc VmRSS 1750812 kB; peak RssAnon 117768 kB; peak RssFile 1633044 kB; exit 0 errors=0 maxTC=0.00s
+06:31:36 GLC430 rc=0 9s peak single-proc VmRSS 2116452 kB; peak RssAnon 409604 kB; peak RssFile 1706848 kB; exit 0 errors=0 maxTC=0.00s
+06:31:52 GLC430b10 rc=0 13s peak single-proc VmRSS 2954996 kB; peak RssAnon 1331772 kB; peak RssFile 1623224 kB; exit 0 errors=0 maxTC=11.80s
+  decl 430.10 11861 ms 6499 products
+06:31:52 GLC430b21 rc=0 16s peak single-proc VmRSS 3210724 kB; peak RssAnon 1585920 kB; peak RssFile 1624804 kB; exit 0 errors=0 maxTC=13.70s
+  decl 430.21 13691 ms 7926 products
+06:32:07 GLC430b11 rc=0 15s peak single-proc VmRSS 3164564 kB; peak RssAnon 1564112 kB; peak RssFile 1600452 kB; exit 0 errors=0 maxTC=13.00s
+  decl 430.11 13072 ms 7993 products
+06:32:07 GLC430b24 rc=0 15s peak single-proc VmRSS 3137456 kB; peak RssAnon 1536884 kB; peak RssFile 1600572 kB; exit 0 errors=0 maxTC=12.50s
+  decl 430.24 12531 ms 7808 products
+GROUPDONE 06:32:07
+06:33:12 GLC430b0 rc=0 11s peak single-proc VmRSS 2643776 kB; peak RssAnon 1056596 kB; peak RssFile 1587180 kB; exit 0 errors=0 maxTC=8.98s
+  decl 430.0 8999 ms 6473 products
+06:33:12 GLC430b1 rc=0 12s peak single-proc VmRSS 2804748 kB; peak RssAnon 1210368 kB; peak RssFile 1594380 kB; exit 0 errors=0 maxTC=9.69s
+  decl 430.1 9713 ms 6708 products
+06:33:25 GLC430b2 rc=0 13s peak single-proc VmRSS 2887976 kB; peak RssAnon 1288584 kB; peak RssFile 1599392 kB; exit 0 errors=0 maxTC=10.40s
+  decl 430.2 10482 ms 7428 products
+06:33:25 GLC430b3 rc=0 13s peak single-proc VmRSS 2883120 kB; peak RssAnon 1283984 kB; peak RssFile 1599136 kB; exit 0 errors=0 maxTC=10.60s
+  decl 430.3 10636 ms 7330 products
+06:33:39 GLC430b4 rc=0 14s peak single-proc VmRSS 3019660 kB; peak RssAnon 1427324 kB; peak RssFile 1592336 kB; exit 0 errors=0 maxTC=11.20s
+  decl 430.4 11259 ms 7565 products
+06:33:39 GLC430b5 rc=0 13s peak single-proc VmRSS 2870784 kB; peak RssAnon 1278396 kB; peak RssFile 1592388 kB; exit 0 errors=0 maxTC=10.40s
+  decl 430.5 10402 ms 7346 products
+06:33:53 GLC430b6 rc=0 14s peak single-proc VmRSS 3098840 kB; peak RssAnon 1443476 kB; peak RssFile 1655364 kB; exit 0 errors=0 maxTC=12.50s
+  decl 430.6 12555 ms 7967 products
+06:33:53 GLC430b7 rc=0 12s peak single-proc VmRSS 2876648 kB; peak RssAnon 1221208 kB; peak RssFile 1655440 kB; exit 0 errors=0 maxTC=10.70s
+  decl 430.7 10688 ms 6515 products
+06:34:07 GLC430b8 rc=0 14s peak single-proc VmRSS 2978060 kB; peak RssAnon 1371036 kB; peak RssFile 1607024 kB; exit 0 errors=0 maxTC=11.30s
+  decl 430.8 11361 ms 7067 products
+06:34:07 GLC430b9 rc=0 14s peak single-proc VmRSS 2986864 kB; peak RssAnon 1377296 kB; peak RssFile 1609568 kB; exit 0 errors=0 maxTC=11.40s
+  decl 430.9 11431 ms 7795 products
+06:34:20 GLC430b12 rc=0 13s peak single-proc VmRSS 2859740 kB; peak RssAnon 1279776 kB; peak RssFile 1579964 kB; exit 0 errors=0 maxTC=10.40s
+  decl 430.12 10468 ms 5445 products
+06:34:20 GLC430b13 rc=0 13s peak single-proc VmRSS 2973480 kB; peak RssAnon 1393392 kB; peak RssFile 1580088 kB; exit 0 errors=0 maxTC=11.20s
+  decl 430.13 11246 ms 7799 products
+06:34:34 GLC430b14 rc=0 14s peak single-proc VmRSS 3073824 kB; peak RssAnon 1456660 kB; peak RssFile 1617164 kB; exit 0 errors=0 maxTC=12.30s
+  decl 430.14 12295 ms 7636 products
+06:34:34 GLC430b15 rc=0 14s peak single-proc VmRSS 2957248 kB; peak RssAnon 1340560 kB; peak RssFile 1616688 kB; exit 0 errors=0 maxTC=11.80s
+  decl 430.15 11798 ms 6218 products
+06:34:49 GLC430b16 rc=0 13s peak single-proc VmRSS 2965040 kB; peak RssAnon 1382808 kB; peak RssFile 1582232 kB; exit 0 errors=0 maxTC=11.60s
+  decl 430.16 11646 ms 7740 products
+06:34:49 GLC430b17 rc=0 14s peak single-proc VmRSS 3021944 kB; peak RssAnon 1443604 kB; peak RssFile 1578340 kB; exit 0 errors=0 maxTC=11.80s
+  decl 430.17 11861 ms 7589 products
+06:35:22 GLC430b18 rc=0 33s peak single-proc VmRSS 2394556 kB; peak RssAnon 1494188 kB; peak RssFile 1618548 kB; exit 0 errors=0 maxTC=16.50s
+  decl 430.18 16578 ms 7298 products
+06:35:22 GLC430b19 rc=0 32s peak single-proc VmRSS 2397888 kB; peak RssAnon 1364724 kB; peak RssFile 1619704 kB; exit 0 errors=0 maxTC=15.30s
+  decl 430.19 16105 ms 7740 products
+06:35:54 GLC430b20 rc=0 32s peak single-proc VmRSS 2805008 kB; peak RssAnon 1429428 kB; peak RssFile 1589524 kB; exit 0 errors=0 maxTC=19.90s
+  decl 430.20 20058 ms 7587 products
+06:35:54 GLC430b22 rc=0 32s peak single-proc VmRSS 2690292 kB; peak RssAnon 1375368 kB; peak RssFile 1588672 kB; exit 0 errors=0 maxTC=20.20s
+  decl 430.22 20259 ms 7833 products
+06:36:38 GLC430b23 rc=0 44s peak single-proc VmRSS 2952268 kB; peak RssAnon 1346700 kB; peak RssFile 1605568 kB; exit 0 errors=0 maxTC=23.00s
+  decl 430.23 23078 ms 7080 products
+06:36:38 GLC430b25 rc=0 22s peak single-proc VmRSS 2391336 kB; peak RssAnon 785784 kB; peak RssFile 1605552 kB; exit 0 errors=0 maxTC=14.20s
+  decl 430.25 14194 ms 2466 products
+06:36:41 GLF430 rc=1 3s peak single-proc VmRSS 1722988 kB; peak RssAnon 120800 kB; peak RssFile 1602188 kB; exit 1 errors=1 maxTC=0.00s
+STOP rc GLF430
+06:43:20 GLF430 failed: elaborator maxRecDepth in simp over the 173-entry dat (no limit raised). dat now datc0 ++ (datc1 ++ ..) chunks of 16; regenerated (pairs cap 2400: 416 batches); rebuilding fact 430
+06:43:28 GLC430 rc=0 8s peak single-proc VmRSS 2060920 kB; peak RssAnon 375236 kB; peak RssFile 1685684 kB; exit 0 errors=0 maxTC=0.00s
+06:43:39 GLC430b0 rc=0 10s peak single-proc VmRSS 2630264 kB; peak RssAnon 1065768 kB; peak RssFile 1565468 kB; exit 0 errors=0 maxTC=8.26s
+  decl 430.0 8288 ms 6473 products
+06:43:39 GLC430b1 rc=0 11s peak single-proc VmRSS 2786748 kB; peak RssAnon 1220008 kB; peak RssFile 1566740 kB; exit 0 errors=0 maxTC=9.49s
+  decl 430.1 9513 ms 6708 products
+06:43:52 GLC430b2 rc=0 13s peak single-proc VmRSS 2858476 kB; peak RssAnon 1296348 kB; peak RssFile 1562128 kB; exit 0 errors=0 maxTC=10.70s
+  decl 430.2 10728 ms 7428 products
+06:43:52 GLC430b3 rc=0 12s peak single-proc VmRSS 2857496 kB; peak RssAnon 1294324 kB; peak RssFile 1563172 kB; exit 0 errors=0 maxTC=9.34s
+  decl 430.3 9370 ms 7330 products
+06:44:04 GLC430b4 rc=0 12s peak single-proc VmRSS 3003424 kB; peak RssAnon 1435676 kB; peak RssFile 1567748 kB; exit 0 errors=0 maxTC=10.50s
+  decl 430.4 10552 ms 7565 products
+06:44:04 GLC430b5 rc=0 12s peak single-proc VmRSS 2853424 kB; peak RssAnon 1286920 kB; peak RssFile 1566504 kB; exit 0 errors=0 maxTC=9.57s
+  decl 430.5 9594 ms 7346 products
+06:44:17 GLC430b6 rc=0 12s peak single-proc VmRSS 3030272 kB; peak RssAnon 1445540 kB; peak RssFile 1584732 kB; exit 0 errors=0 maxTC=10.30s
+  decl 430.6 10345 ms 7967 products
+06:44:17 GLC430b7 rc=0 10s peak single-proc VmRSS 2809620 kB; peak RssAnon 1225300 kB; peak RssFile 1584320 kB; exit 0 errors=0 maxTC=8.85s
+  decl 430.7 8874 ms 6515 products
+06:44:29 GLC430b8 rc=0 12s peak single-proc VmRSS 2945828 kB; peak RssAnon 1371156 kB; peak RssFile 1574672 kB; exit 0 errors=0 maxTC=10.10s
+  decl 430.8 10143 ms 7067 products
+06:44:29 GLC430b9 rc=0 12s peak single-proc VmRSS 2953348 kB; peak RssAnon 1377412 kB; peak RssFile 1575936 kB; exit 0 errors=0 maxTC=10.10s
+  decl 430.9 10159 ms 7795 products
+06:44:41 GLC430b10 rc=0 11s peak single-proc VmRSS 2912156 kB; peak RssAnon 1343304 kB; peak RssFile 1568852 kB; exit 0 errors=0 maxTC=9.12s
+  decl 430.10 9150 ms 6499 products
+06:44:41 GLC430b11 rc=0 12s peak single-proc VmRSS 3140808 kB; peak RssAnon 1571188 kB; peak RssFile 1569620 kB; exit 0 errors=0 maxTC=10.50s
+  decl 430.11 10548 ms 7993 products
+06:44:53 GLC430b12 rc=0 11s peak single-proc VmRSS 2852028 kB; peak RssAnon 1281884 kB; peak RssFile 1570144 kB; exit 0 errors=0 maxTC=8.95s
+  decl 430.12 8974 ms 5445 products
+06:44:53 GLC430b13 rc=0 12s peak single-proc VmRSS 2964824 kB; peak RssAnon 1395200 kB; peak RssFile 1569624 kB; exit 0 errors=0 maxTC=9.59s
+  decl 430.13 9613 ms 7799 products
+06:45:06 GLC430b14 rc=0 13s peak single-proc VmRSS 3055204 kB; peak RssAnon 1458324 kB; peak RssFile 1596880 kB; exit 0 errors=0 maxTC=10.30s
+  decl 430.14 10299 ms 7636 products
+06:45:06 GLC430b15 rc=0 12s peak single-proc VmRSS 2939816 kB; peak RssAnon 1342612 kB; peak RssFile 1597204 kB; exit 0 errors=0 maxTC=9.48s
+  decl 430.15 9505 ms 6218 products
+06:45:17 GLC430b16 rc=0 11s peak single-proc VmRSS 2981904 kB; peak RssAnon 1382940 kB; peak RssFile 1598964 kB; exit 0 errors=0 maxTC=9.60s
+  decl 430.16 9624 ms 7740 products
+06:45:17 GLC430b17 rc=0 11s peak single-proc VmRSS 3040712 kB; peak RssAnon 1444664 kB; peak RssFile 1597024 kB; exit 0 errors=0 maxTC=9.93s
+  decl 430.17 9947 ms 7589 products
+06:45:29 GLC430b18 rc=0 12s peak single-proc VmRSS 3111884 kB; peak RssAnon 1507508 kB; peak RssFile 1604376 kB; exit 0 errors=0 maxTC=9.75s
+  decl 430.18 9773 ms 7298 products
+06:45:29 GLC430b19 rc=0 12s peak single-proc VmRSS 2981176 kB; peak RssAnon 1376516 kB; peak RssFile 1604660 kB; exit 0 errors=0 maxTC=9.40s
+  decl 430.19 9419 ms 7740 products
+06:45:41 GLC430b20 rc=0 11s peak single-proc VmRSS 3045188 kB; peak RssAnon 1437408 kB; peak RssFile 1607780 kB; exit 0 errors=0 maxTC=9.82s
+  decl 430.20 9855 ms 7587 products
+06:45:41 GLC430b21 rc=0 12s peak single-proc VmRSS 3207256 kB; peak RssAnon 1599380 kB; peak RssFile 1607876 kB; exit 0 errors=0 maxTC=11.00s
+  decl 430.21 11070 ms 7926 products
+06:45:53 GLC430b22 rc=0 11s peak single-proc VmRSS 2954004 kB; peak RssAnon 1386864 kB; peak RssFile 1567140 kB; exit 0 errors=0 maxTC=9.20s
+  decl 430.22 9221 ms 7833 products
+06:45:53 GLC430b23 rc=0 11s peak single-proc VmRSS 2917908 kB; peak RssAnon 1349376 kB; peak RssFile 1568532 kB; exit 0 errors=0 maxTC=8.89s
+  decl 430.23 8913 ms 7080 products
+06:46:04 GLC430b24 rc=0 11s peak single-proc VmRSS 3125740 kB; peak RssAnon 1547480 kB; peak RssFile 1578260 kB; exit 0 errors=0 maxTC=9.46s
+  decl 430.24 9479 ms 7808 products
+06:46:04 GLC430b25 rc=0 6s peak single-proc VmRSS 2370840 kB; peak RssAnon 794708 kB; peak RssFile 1576132 kB; exit 0 errors=0 maxTC=5.10s
+  decl 430.25 5122 ms 2466 products
+06:46:07 GLF430 rc=0 3s peak single-proc VmRSS 1793228 kB; peak RssAnon 158140 kB; peak RssFile 1635088 kB; exit 0 errors=0 maxTC=0.00s
+GROUPDONE 06:46:07
+06:50:46 START full-leaf graded run (t553u step 4), 160 min budget from now; 289 groups, fact 430 modules already built (not rebuilt)
+06:51:53 GLM rc=0 67s peak single-proc VmRSS 6833416 kB; peak RssAnon 451740 kB; peak RssFile 6381676 kB; exit 0 errors=0 maxTC=0.11s
+06:54:31 GLB0 rc=0 26s peak single-proc VmRSS 7294984 kB; peak RssAnon 1073580 kB; peak RssFile 6221624 kB; exit 0 errors=0 maxTC=4.03s
+06:54:31 GLB1 rc=137 157s peak single-proc VmRSS 9848048 kB; peak RssAnon 4240824 kB; peak RssFile 6220872 kB; exit 137 errors=0 maxTC=0.00s
+STOP rc GLB1
+12:34:40 START t557u facts run: 130 facts (430 done), 1 job sequential (other slot = bridge work), 160 min budget
+12:35:10 GLC476 rc=0 29s peak single-proc VmRSS 1903556 kB; peak RssAnon 247420 kB; peak RssFile 1656136 kB; exit 0 errors=0 maxTC=0.00s
+12:35:14 GLC302 rc=0 4s peak single-proc VmRSS 1859756 kB; peak RssAnon 221524 kB; peak RssFile 1638232 kB; exit 0 errors=0 maxTC=0.00s
+12:35:19 GLC303 rc=0 5s peak single-proc VmRSS 1787604 kB; peak RssAnon 178684 kB; peak RssFile 1608920 kB; exit 0 errors=0 maxTC=0.00s
+12:35:24 GLC375 rc=0 5s peak single-proc VmRSS 1785172 kB; peak RssAnon 176252 kB; peak RssFile 1608920 kB; exit 0 errors=0 maxTC=0.00s
+12:35:28 GLC239 rc=0 4s peak single-proc VmRSS 1807156 kB; peak RssAnon 185056 kB; peak RssFile 1622100 kB; exit 0 errors=0 maxTC=0.00s
+12:35:33 GLC428 rc=0 5s peak single-proc VmRSS 1787804 kB; peak RssAnon 178876 kB; peak RssFile 1608928 kB; exit 0 errors=0 maxTC=0.00s
+12:35:38 GLC300 rc=0 5s peak single-proc VmRSS 1882932 kB; peak RssAnon 241080 kB; peak RssFile 1641852 kB; exit 0 errors=0 maxTC=0.00s
+12:35:42 GLC246 rc=0 4s peak single-proc VmRSS 1853268 kB; peak RssAnon 207716 kB; peak RssFile 1645552 kB; exit 0 errors=0 maxTC=0.00s
+12:35:45 GLC444 rc=0 3s peak single-proc VmRSS 1772740 kB; peak RssAnon 163816 kB; peak RssFile 1608924 kB; exit 0 errors=0 maxTC=0.00s
+12:35:48 GLC343 rc=0 3s peak single-proc VmRSS 1767316 kB; peak RssAnon 158384 kB; peak RssFile 1608932 kB; exit 0 errors=0 maxTC=0.00s
+12:35:52 GLC238 rc=0 3s peak single-proc VmRSS 1788592 kB; peak RssAnon 160300 kB; peak RssFile 1628292 kB; exit 0 errors=0 maxTC=0.00s
+12:35:55 GLC442 rc=0 3s peak single-proc VmRSS 1764976 kB; peak RssAnon 156044 kB; peak RssFile 1608932 kB; exit 0 errors=0 maxTC=0.00s
+12:35:58 GLC242 rc=0 3s peak single-proc VmRSS 1815552 kB; peak RssAnon 175116 kB; peak RssFile 1640436 kB; exit 0 errors=0 maxTC=0.00s
+12:36:02 GLC323 rc=0 4s peak single-proc VmRSS 1806272 kB; peak RssAnon 171424 kB; peak RssFile 1634848 kB; exit 0 errors=0 maxTC=0.00s
+12:36:05 GLC372 rc=0 3s peak single-proc VmRSS 1843624 kB; peak RssAnon 184828 kB; peak RssFile 1658796 kB; exit 0 errors=0 maxTC=0.00s
+12:36:08 GLC321 rc=0 3s peak single-proc VmRSS 1803980 kB; peak RssAnon 169440 kB; peak RssFile 1634540 kB; exit 0 errors=0 maxTC=0.00s
+12:36:11 GLC244 rc=0 3s peak single-proc VmRSS 1750456 kB; peak RssAnon 141712 kB; peak RssFile 1608744 kB; exit 0 errors=0 maxTC=0.00s
+12:36:14 GLC341 rc=0 3s peak single-proc VmRSS 1824904 kB; peak RssAnon 180692 kB; peak RssFile 1644212 kB; exit 0 errors=0 maxTC=0.00s
+12:36:17 GLC431 rc=0 3s peak single-proc VmRSS 1831404 kB; peak RssAnon 180736 kB; peak RssFile 1650668 kB; exit 0 errors=0 maxTC=0.00s
+12:36:20 GLC191 rc=0 3s peak single-proc VmRSS 1744536 kB; peak RssAnon 135192 kB; peak RssFile 1609344 kB; exit 0 errors=0 maxTC=0.00s
+12:36:23 GLC190 rc=0 2s peak single-proc VmRSS 1750908 kB; peak RssAnon 141564 kB; peak RssFile 1609344 kB; exit 0 errors=0 maxTC=0.00s
+12:36:26 GLC277 rc=0 3s peak single-proc VmRSS 1751068 kB; peak RssAnon 141724 kB; peak RssFile 1609344 kB; exit 0 errors=0 maxTC=0.00s
+12:36:29 GLC298 rc=0 3s peak single-proc VmRSS 1748736 kB; peak RssAnon 139392 kB; peak RssFile 1609344 kB; exit 0 errors=0 maxTC=0.00s
+12:36:32 GLC213 rc=0 3s peak single-proc VmRSS 1746816 kB; peak RssAnon 137472 kB; peak RssFile 1609344 kB; exit 0 errors=0 maxTC=0.00s
+12:36:35 GLC230 rc=0 3s peak single-proc VmRSS 1751144 kB; peak RssAnon 141800 kB; peak RssFile 1609344 kB; exit 0 errors=0 maxTC=0.00s
+12:36:37 GLC272 rc=0 2s peak single-proc VmRSS 1748964 kB; peak RssAnon 139616 kB; peak RssFile 1609348 kB; exit 0 errors=0 maxTC=0.00s
+12:36:40 GLC194 rc=0 3s peak single-proc VmRSS 1746688 kB; peak RssAnon 137340 kB; peak RssFile 1609348 kB; exit 0 errors=0 maxTC=0.00s
+12:36:43 GLC229 rc=0 3s peak single-proc VmRSS 1744744 kB; peak RssAnon 135396 kB; peak RssFile 1609348 kB; exit 0 errors=0 maxTC=0.00s
+12:36:45 GLC200 rc=0 2s peak single-proc VmRSS 1746768 kB; peak RssAnon 137420 kB; peak RssFile 1609348 kB; exit 0 errors=0 maxTC=0.00s
+12:36:48 GLC192 rc=0 3s peak single-proc VmRSS 1740444 kB; peak RssAnon 131092 kB; peak RssFile 1609352 kB; exit 0 errors=0 maxTC=0.00s
+12:36:51 GLC199 rc=0 2s peak single-proc VmRSS 1744512 kB; peak RssAnon 135176 kB; peak RssFile 1609336 kB; exit 0 errors=0 maxTC=0.00s
+12:36:54 GLC188 rc=0 3s peak single-proc VmRSS 1744540 kB; peak RssAnon 135188 kB; peak RssFile 1609352 kB; exit 0 errors=0 maxTC=0.00s
+12:36:57 GLC370 rc=0 3s peak single-proc VmRSS 1782100 kB; peak RssAnon 149768 kB; peak RssFile 1632332 kB; exit 0 errors=0 maxTC=0.00s
+12:37:00 GLC197 rc=0 3s peak single-proc VmRSS 1738360 kB; peak RssAnon 129008 kB; peak RssFile 1609352 kB; exit 0 errors=0 maxTC=0.00s
+12:37:02 GLC187 rc=0 2s peak single-proc VmRSS 1742756 kB; peak RssAnon 133164 kB; peak RssFile 1609592 kB; exit 0 errors=0 maxTC=0.00s
+12:37:05 GLC195 rc=0 3s peak single-proc VmRSS 1777672 kB; peak RssAnon 146160 kB; peak RssFile 1631512 kB; exit 0 errors=0 maxTC=0.00s
+12:37:09 GLC198 rc=0 4s peak single-proc VmRSS 1751048 kB; peak RssAnon 120720 kB; peak RssFile 1630328 kB; exit 0 errors=0 maxTC=0.00s
+12:37:11 GLC196 rc=0 2s peak single-proc VmRSS 1720656 kB; peak RssAnon 110940 kB; peak RssFile 1609716 kB; exit 0 errors=0 maxTC=0.00s
+12:37:14 GLC216 rc=0 3s peak single-proc VmRSS 1719436 kB; peak RssAnon 109844 kB; peak RssFile 1609592 kB; exit 0 errors=0 maxTC=0.00s
+12:37:18 GLC215 rc=0 4s peak single-proc VmRSS 1720232 kB; peak RssAnon 110520 kB; peak RssFile 1609712 kB; exit 0 errors=0 maxTC=0.00s
+12:37:20 GLC274 rc=0 2s peak single-proc VmRSS 1719216 kB; peak RssAnon 109500 kB; peak RssFile 1609716 kB; exit 0 errors=0 maxTC=0.00s
+12:37:23 GLC276 rc=0 3s peak single-proc VmRSS 1718748 kB; peak RssAnon 109032 kB; peak RssFile 1609716 kB; exit 0 errors=0 maxTC=0.00s
+12:37:26 GLC273 rc=0 3s peak single-proc VmRSS 1771040 kB; peak RssAnon 138444 kB; peak RssFile 1632596 kB; exit 0 errors=0 maxTC=0.00s
+12:37:29 GLC275 rc=0 3s peak single-proc VmRSS 1750560 kB; peak RssAnon 118544 kB; peak RssFile 1632016 kB; exit 0 errors=0 maxTC=0.00s
+12:37:32 GLC240 rc=0 3s peak single-proc VmRSS 1763604 kB; peak RssAnon 124192 kB; peak RssFile 1639412 kB; exit 0 errors=0 maxTC=0.00s
+12:37:35 GLC217 rc=0 3s peak single-proc VmRSS 1723232 kB; peak RssAnon 113520 kB; peak RssFile 1609712 kB; exit 0 errors=0 maxTC=0.00s
+12:37:38 GLC270 rc=0 3s peak single-proc VmRSS 1742828 kB; peak RssAnon 133112 kB; peak RssFile 1609716 kB; exit 0 errors=0 maxTC=0.00s
+12:37:40 GLC218 rc=0 2s peak single-proc VmRSS 1775880 kB; peak RssAnon 139604 kB; peak RssFile 1636276 kB; exit 0 errors=0 maxTC=0.00s
+12:37:43 GLC278 rc=0 3s peak single-proc VmRSS 1788468 kB; peak RssAnon 156056 kB; peak RssFile 1632412 kB; exit 0 errors=0 maxTC=0.00s
+12:37:46 GLC184 rc=0 3s peak single-proc VmRSS 1726400 kB; peak RssAnon 116876 kB; peak RssFile 1609524 kB; exit 0 errors=0 maxTC=0.00s
+12:37:49 GLC314 rc=0 3s peak single-proc VmRSS 1736884 kB; peak RssAnon 127168 kB; peak RssFile 1609716 kB; exit 0 errors=0 maxTC=0.00s
+12:37:51 GLC212 rc=0 2s peak single-proc VmRSS 1736692 kB; peak RssAnon 126976 kB; peak RssFile 1609716 kB; exit 0 errors=0 maxTC=0.00s
+12:37:54 GLC205 rc=0 3s peak single-proc VmRSS 1764460 kB; peak RssAnon 135144 kB; peak RssFile 1629316 kB; exit 0 errors=0 maxTC=0.00s
+12:37:57 GLC267 rc=0 3s peak single-proc VmRSS 1736680 kB; peak RssAnon 126964 kB; peak RssFile 1609716 kB; exit 0 errors=0 maxTC=0.00s
+12:37:59 GLC183 rc=0 2s peak single-proc VmRSS 1734396 kB; peak RssAnon 125060 kB; peak RssFile 1609336 kB; exit 0 errors=0 maxTC=0.00s
+12:38:02 GLC204 rc=0 3s peak single-proc VmRSS 1734628 kB; peak RssAnon 124908 kB; peak RssFile 1609720 kB; exit 0 errors=0 maxTC=0.00s
+12:38:05 GLC266 rc=0 3s peak single-proc VmRSS 1778512 kB; peak RssAnon 148612 kB; peak RssFile 1629900 kB; exit 0 errors=0 maxTC=0.00s
+12:38:07 GLC214 rc=0 2s peak single-proc VmRSS 1791324 kB; peak RssAnon 152188 kB; peak RssFile 1639136 kB; exit 0 errors=0 maxTC=0.00s
+12:38:10 GLC174 rc=0 3s peak single-proc VmRSS 1743044 kB; peak RssAnon 133324 kB; peak RssFile 1609720 kB; exit 0 errors=0 maxTC=0.00s
+12:38:13 GLC171 rc=0 3s peak single-proc VmRSS 1730464 kB; peak RssAnon 120744 kB; peak RssFile 1609720 kB; exit 0 errors=0 maxTC=0.00s
+12:38:15 GLC264 rc=0 2s peak single-proc VmRSS 1728436 kB; peak RssAnon 118716 kB; peak RssFile 1609720 kB; exit 0 errors=0 maxTC=0.00s
+12:38:18 GLC427 rc=0 3s peak single-proc VmRSS 1799572 kB; peak RssAnon 154908 kB; peak RssFile 1644664 kB; exit 0 errors=0 maxTC=0.00s
+12:38:21 GLC258 rc=0 3s peak single-proc VmRSS 1728436 kB; peak RssAnon 118716 kB; peak RssFile 1609720 kB; exit 0 errors=0 maxTC=0.00s
+12:38:23 GLC262 rc=0 2s peak single-proc VmRSS 1765176 kB; peak RssAnon 131132 kB; peak RssFile 1634044 kB; exit 0 errors=0 maxTC=0.00s
+12:38:26 GLC318 rc=0 3s peak single-proc VmRSS 1724500 kB; peak RssAnon 114780 kB; peak RssFile 1609720 kB; exit 0 errors=0 maxTC=0.00s
+12:38:29 GLC283 rc=0 3s peak single-proc VmRSS 1764276 kB; peak RssAnon 131084 kB; peak RssFile 1633192 kB; exit 0 errors=0 maxTC=0.00s
+12:38:31 GLC182 rc=0 2s peak single-proc VmRSS 1728412 kB; peak RssAnon 118880 kB; peak RssFile 1609532 kB; exit 0 errors=0 maxTC=0.00s
+12:38:33 GLC201 rc=0 2s peak single-proc VmRSS 1724280 kB; peak RssAnon 114748 kB; peak RssFile 1609532 kB; exit 0 errors=0 maxTC=0.00s
+12:38:36 GLC172 rc=0 3s peak single-proc VmRSS 1736828 kB; peak RssAnon 127108 kB; peak RssFile 1609720 kB; exit 0 errors=0 maxTC=0.00s
+12:38:39 GLC173 rc=0 3s peak single-proc VmRSS 1738880 kB; peak RssAnon 129364 kB; peak RssFile 1609516 kB; exit 0 errors=0 maxTC=0.00s
+12:38:41 GLC254 rc=0 2s peak single-proc VmRSS 1734680 kB; peak RssAnon 124956 kB; peak RssFile 1609724 kB; exit 0 errors=0 maxTC=0.00s
+12:38:44 GLC255 rc=0 3s peak single-proc VmRSS 1785264 kB; peak RssAnon 153256 kB; peak RssFile 1632008 kB; exit 0 errors=0 maxTC=0.00s
+12:38:47 GLC179 rc=0 3s peak single-proc VmRSS 1719180 kB; peak RssAnon 112768 kB; peak RssFile 1606412 kB; exit 0 errors=0 maxTC=0.00s
+12:38:49 GLC180 rc=0 2s peak single-proc VmRSS 1736508 kB; peak RssAnon 126964 kB; peak RssFile 1609544 kB; exit 0 errors=0 maxTC=0.00s
+12:38:52 GLC253 rc=0 3s peak single-proc VmRSS 1736740 kB; peak RssAnon 127008 kB; peak RssFile 1609732 kB; exit 0 errors=0 maxTC=0.00s
+12:38:55 GLC317 rc=0 3s peak single-proc VmRSS 1736652 kB; peak RssAnon 127108 kB; peak RssFile 1609544 kB; exit 0 errors=0 maxTC=0.00s
+12:38:57 GLC252 rc=0 2s peak single-proc VmRSS 1724328 kB; peak RssAnon 114784 kB; peak RssFile 1609544 kB; exit 0 errors=0 maxTC=0.00s
+12:39:00 GLC261 rc=0 3s peak single-proc VmRSS 1738748 kB; peak RssAnon 129080 kB; peak RssFile 1609668 kB; exit 0 errors=0 maxTC=0.00s
+12:39:03 GLC256 rc=0 3s peak single-proc VmRSS 1730484 kB; peak RssAnon 120940 kB; peak RssFile 1609544 kB; exit 0 errors=0 maxTC=0.00s
+12:39:06 GLC257 rc=0 3s peak single-proc VmRSS 1738792 kB; peak RssAnon 129060 kB; peak RssFile 1609732 kB; exit 0 errors=0 maxTC=0.00s
+12:39:08 GLC251 rc=0 2s peak single-proc VmRSS 1722236 kB; peak RssAnon 112692 kB; peak RssFile 1609544 kB; exit 0 errors=0 maxTC=0.00s
+12:39:10 GLC292 rc=0 2s peak single-proc VmRSS 1724412 kB; peak RssAnon 114804 kB; peak RssFile 1609608 kB; exit 0 errors=0 maxTC=0.00s
+12:39:13 GLC282 rc=0 2s peak single-proc VmRSS 1726552 kB; peak RssAnon 116880 kB; peak RssFile 1609672 kB; exit 0 errors=0 maxTC=0.00s
+12:39:21 GLC228 rc=0 8s peak single-proc VmRSS 2673760 kB; peak RssAnon 1043416 kB; peak RssFile 1630344 kB; exit 0 errors=0 maxTC=6.08s
+  decl 228.0 6098 ms 5938 products
+12:39:24 GLC128 rc=0 2s peak single-proc VmRSS 1731012 kB; peak RssAnon 121104 kB; peak RssFile 1609908 kB; exit 0 errors=0 maxTC=0.00s
+12:39:27 GLC129 rc=0 3s peak single-proc VmRSS 1700848 kB; peak RssAnon 104352 kB; peak RssFile 1596496 kB; exit 0 errors=0 maxTC=0.00s
+12:39:33 GLC140 rc=0 6s peak single-proc VmRSS 2349868 kB; peak RssAnon 720600 kB; peak RssFile 1629268 kB; exit 0 errors=0 maxTC=3.71s
+  decl 140.0 3736 ms 3982 products
+12:39:39 GLC141 rc=0 6s peak single-proc VmRSS 2339372 kB; peak RssAnon 712404 kB; peak RssFile 1626968 kB; exit 0 errors=0 maxTC=3.63s
+  decl 141.0 3651 ms 3919 products
+12:39:42 GLC131 rc=0 3s peak single-proc VmRSS 1732772 kB; peak RssAnon 122828 kB; peak RssFile 1609944 kB; exit 0 errors=0 maxTC=0.00s
+12:39:48 GLC342 rc=0 6s peak single-proc VmRSS 2254340 kB; peak RssAnon 619360 kB; peak RssFile 1636640 kB; exit 0 errors=0 maxTC=3.25s
+  decl 342.0 3265 ms 3240 products
+12:39:53 GLC231 rc=0 5s peak single-proc VmRSS 2287060 kB; peak RssAnon 658208 kB; peak RssFile 1628852 kB; exit 0 errors=0 maxTC=3.66s
+  decl 231.0 3684 ms 3348 products
+12:39:56 GLC132 rc=0 2s peak single-proc VmRSS 1726628 kB; peak RssAnon 116848 kB; peak RssFile 1609780 kB; exit 0 errors=0 maxTC=0.00s
+12:39:58 GLC156 rc=0 2s peak single-proc VmRSS 1701328 kB; peak RssAnon 104352 kB; peak RssFile 1596976 kB; exit 0 errors=0 maxTC=0.00s
+12:40:03 GLC340 rc=0 5s peak single-proc VmRSS 2149364 kB; peak RssAnon 516928 kB; peak RssFile 1632436 kB; exit 0 errors=0 maxTC=2.55s
+  decl 340.0 2574 ms 2713 products
+12:40:08 GLC133 rc=0 5s peak single-proc VmRSS 2155152 kB; peak RssAnon 529268 kB; peak RssFile 1625884 kB; exit 0 errors=0 maxTC=2.32s
+  decl 133.0 2342 ms 2441 products
+12:40:12 GLC219 rc=0 4s peak single-proc VmRSS 2075680 kB; peak RssAnon 446596 kB; peak RssFile 1629084 kB; exit 0 errors=0 maxTC=1.91s
+  decl 219.0 1936 ms 2156 products
+12:40:17 GLC222 rc=0 5s peak single-proc VmRSS 2075652 kB; peak RssAnon 446500 kB; peak RssFile 1629152 kB; exit 0 errors=0 maxTC=1.78s
+  decl 222.0 1799 ms 2156 products
+12:40:21 GLC224 rc=0 4s peak single-proc VmRSS 2073680 kB; peak RssAnon 444552 kB; peak RssFile 1629128 kB; exit 0 errors=0 maxTC=1.99s
+  decl 224.0 2007 ms 2156 products
+12:40:25 GLC226 rc=0 4s peak single-proc VmRSS 2073648 kB; peak RssAnon 444552 kB; peak RssFile 1629096 kB; exit 0 errors=0 maxTC=2.00s
+  decl 226.0 2025 ms 2156 products
+12:40:29 GLC138 rc=0 4s peak single-proc VmRSS 2051720 kB; peak RssAnon 426156 kB; peak RssFile 1625564 kB; exit 0 errors=0 maxTC=1.86s
+  decl 138.0 1878 ms 2027 products
+12:40:33 GLC139 rc=0 4s peak single-proc VmRSS 2051300 kB; peak RssAnon 426148 kB; peak RssFile 1625152 kB; exit 0 errors=0 maxTC=1.89s
+  decl 139.0 1912 ms 2027 products
+12:40:38 GLC130 rc=0 4s peak single-proc VmRSS 1973440 kB; peak RssAnon 346992 kB; peak RssFile 1626448 kB; exit 0 errors=0 maxTC=1.56s
+  decl 130.0 1578 ms 1480 products
+12:40:41 GLC169 rc=0 3s peak single-proc VmRSS 1977376 kB; peak RssAnon 351068 kB; peak RssFile 1626308 kB; exit 0 errors=0 maxTC=1.33s
+  decl 169.0 1352 ms 1473 products
+12:40:45 GLC157 rc=0 3s peak single-proc VmRSS 1968872 kB; peak RssAnon 342884 kB; peak RssFile 1625988 kB; exit 0 errors=0 maxTC=1.28s
+  decl 157.0 1305 ms 1418 products
+12:40:49 GLC160 rc=0 4s peak single-proc VmRSS 1967220 kB; peak RssAnon 340852 kB; peak RssFile 1626368 kB; exit 0 errors=0 maxTC=1.38s
+  decl 160.0 1403 ms 1418 products
+12:40:53 GLC161 rc=0 3s peak single-proc VmRSS 1941668 kB; peak RssAnon 315612 kB; peak RssFile 1626056 kB; exit 0 errors=0 maxTC=1.22s
+  decl 161.0 1238 ms 1418 products
+12:40:56 GLC163 rc=0 3s peak single-proc VmRSS 1949736 kB; peak RssAnon 323808 kB; peak RssFile 1625928 kB; exit 0 errors=0 maxTC=1.27s
+  decl 163.0 1285 ms 1418 products
+12:40:59 GLC164 rc=0 3s peak single-proc VmRSS 1968228 kB; peak RssAnon 342240 kB; peak RssFile 1625988 kB; exit 0 errors=0 maxTC=1.17s
+  decl 164.0 1191 ms 1418 products
+12:41:03 GLC165 rc=0 3s peak single-proc VmRSS 1968232 kB; peak RssAnon 342240 kB; peak RssFile 1625992 kB; exit 0 errors=0 maxTC=1.24s
+  decl 165.0 1265 ms 1418 products
+12:41:06 GLC166 rc=0 3s peak single-proc VmRSS 1967576 kB; peak RssAnon 340828 kB; peak RssFile 1626748 kB; exit 0 errors=0 maxTC=1.30s
+  decl 166.0 1322 ms 1418 products
+12:41:10 GLC167 rc=0 4s peak single-proc VmRSS 1967328 kB; peak RssAnon 340840 kB; peak RssFile 1626488 kB; exit 0 errors=0 maxTC=1.39s
+  decl 167.0 1411 ms 1418 products
+12:41:14 GLC168 rc=0 4s peak single-proc VmRSS 1966636 kB; peak RssAnon 340828 kB; peak RssFile 1625808 kB; exit 0 errors=0 maxTC=1.29s
+  decl 168.0 1310 ms 1418 products
+12:41:17 GLC170 rc=0 3s peak single-proc VmRSS 1951736 kB; peak RssAnon 325816 kB; peak RssFile 1625920 kB; exit 0 errors=0 maxTC=1.22s
+  decl 170.0 1247 ms 1344 products
+12:41:21 GLC134 rc=0 4s peak single-proc VmRSS 1955820 kB; peak RssAnon 332000 kB; peak RssFile 1623820 kB; exit 0 errors=0 maxTC=1.29s
+  decl 134.0 1309 ms 1410 products
+12:41:24 GLC124 rc=0 3s peak single-proc VmRSS 1909816 kB; peak RssAnon 284908 kB; peak RssFile 1624908 kB; exit 0 errors=0 maxTC=1.03s
+  decl 124.0 1058 ms 1055 products
+12:41:27 GLC127 rc=0 3s peak single-proc VmRSS 1889084 kB; peak RssAnon 264356 kB; peak RssFile 1624728 kB; exit 0 errors=0 maxTC=0.85s
+  decl 127.0 869 ms 912 products
+12:41:30 GLC345 rc=0 3s peak single-proc VmRSS 1821840 kB; peak RssAnon 188516 kB; peak RssFile 1633324 kB; exit 0 errors=0 maxTC=0.64s
+  decl 345.0 655 ms 823 products
+12:41:33 GLC354 rc=0 3s peak single-proc VmRSS 1835992 kB; peak RssAnon 206968 kB; peak RssFile 1629024 kB; exit 0 errors=0 maxTC=0.52s
+  decl 354.0 541 ms 644 products
+12:41:36 GLC155 rc=0 3s peak single-proc VmRSS 1821524 kB; peak RssAnon 194676 kB; peak RssFile 1626848 kB; exit 0 errors=0 maxTC=0.43s
+  decl 155.0 448 ms 528 products
+12:41:38 GLC142 rc=0 2s peak single-proc VmRSS 1734896 kB; peak RssAnon 112700 kB; peak RssFile 1622196 kB; exit 0 errors=0 maxTC=0.29s
+  decl 142.0 310 ms 413 products
+12:41:40 GLC145 rc=0 2s peak single-proc VmRSS 1734832 kB; peak RssAnon 112704 kB; peak RssFile 1622128 kB; exit 0 errors=0 maxTC=0.28s
+  decl 145.0 294 ms 413 products
+12:41:42 GLC146 rc=0 2s peak single-proc VmRSS 1760520 kB; peak RssAnon 135284 kB; peak RssFile 1625236 kB; exit 0 errors=0 maxTC=0.27s
+  decl 146.0 283 ms 413 products
+12:41:44 GLC147 rc=0 2s peak single-proc VmRSS 1745560 kB; peak RssAnon 120684 kB; peak RssFile 1624876 kB; exit 0 errors=0 maxTC=0.32s
+  decl 147.0 341 ms 413 products
+12:41:47 GLC148 rc=0 3s peak single-proc VmRSS 1799316 kB; peak RssAnon 174188 kB; peak RssFile 1625128 kB; exit 0 errors=0 maxTC=0.34s
+  decl 148.0 357 ms 413 products
+12:41:50 GLC149 rc=0 3s peak single-proc VmRSS 1800436 kB; peak RssAnon 174188 kB; peak RssFile 1626248 kB; exit 0 errors=0 maxTC=0.32s
+  decl 149.0 338 ms 413 products
+12:41:52 GLC150 rc=0 2s peak single-proc VmRSS 1800944 kB; peak RssAnon 174196 kB; peak RssFile 1626748 kB; exit 0 errors=0 maxTC=0.30s
+  decl 150.0 322 ms 413 products
+12:41:55 GLC151 rc=0 3s peak single-proc VmRSS 1798016 kB; peak RssAnon 172144 kB; peak RssFile 1625872 kB; exit 0 errors=0 maxTC=0.34s
+  decl 151.0 355 ms 413 products
+12:41:58 GLC152 rc=0 3s peak single-proc VmRSS 1731216 kB; peak RssAnon 112704 kB; peak RssFile 1618512 kB; exit 0 errors=0 maxTC=0.29s
+  decl 152.0 304 ms 413 products
+12:42:00 GLC153 rc=0 2s peak single-proc VmRSS 1722540 kB; peak RssAnon 112708 kB; peak RssFile 1609832 kB; exit 0 errors=0 maxTC=0.29s
+  decl 153.0 306 ms 413 products
+12:42:03 GLC154 rc=0 3s peak single-proc VmRSS 1704432 kB; peak RssAnon 106400 kB; peak RssFile 1598032 kB; exit 0 errors=0 maxTC=0.27s
+  decl 154.0 291 ms 413 products
+12:42:14 GLC476b0 rc=0 11s peak single-proc VmRSS 2824192 kB; peak RssAnon 1205956 kB; peak RssFile 1618236 kB; exit 0 errors=0 maxTC=8.97s
+  decl 476.0 8998 ms 7394 products
+12:42:26 GLC476b1 rc=0 12s peak single-proc VmRSS 2986388 kB; peak RssAnon 1368068 kB; peak RssFile 1618320 kB; exit 0 errors=0 maxTC=9.73s
+  decl 476.1 9762 ms 7958 products
+12:42:37 GLC476b2 rc=0 11s peak single-proc VmRSS 2807156 kB; peak RssAnon 1188888 kB; peak RssFile 1618268 kB; exit 0 errors=0 maxTC=8.79s
+  decl 476.2 8820 ms 6815 products
+12:42:49 GLC476b3 rc=0 12s peak single-proc VmRSS 2951664 kB; peak RssAnon 1333396 kB; peak RssFile 1618268 kB; exit 0 errors=0 maxTC=8.84s
+  decl 476.3 8867 ms 7929 products
+12:43:00 GLC476b4 rc=0 11s peak single-proc VmRSS 2936968 kB; peak RssAnon 1318648 kB; peak RssFile 1618320 kB; exit 0 errors=0 maxTC=9.65s
+  decl 476.4 9677 ms 7906 products
+12:43:12 GLC476b5 rc=0 11s peak single-proc VmRSS 3030632 kB; peak RssAnon 1412312 kB; peak RssFile 1618320 kB; exit 0 errors=0 maxTC=9.87s
+  decl 476.5 9896 ms 7826 products
+12:43:23 GLC476b6 rc=0 11s peak single-proc VmRSS 2948288 kB; peak RssAnon 1329972 kB; peak RssFile 1618316 kB; exit 0 errors=0 maxTC=8.79s
+  decl 476.6 8810 ms 7250 products
+12:43:34 GLC476b7 rc=0 11s peak single-proc VmRSS 2915268 kB; peak RssAnon 1296904 kB; peak RssFile 1618364 kB; exit 0 errors=0 maxTC=8.24s
+  decl 476.7 8260 ms 6781 products
+12:43:44 GLC476b8 rc=0 10s peak single-proc VmRSS 3019040 kB; peak RssAnon 1400332 kB; peak RssFile 1618708 kB; exit 0 errors=0 maxTC=8.79s
+  decl 476.8 8812 ms 7935 products
+12:43:54 GLC476b9 rc=0 9s peak single-proc VmRSS 2952340 kB; peak RssAnon 1332860 kB; peak RssFile 1619480 kB; exit 0 errors=0 maxTC=8.23s
+  decl 476.9 8256 ms 7172 products
+12:44:05 GLC476b10 rc=0 11s peak single-proc VmRSS 3013080 kB; peak RssAnon 1393332 kB; peak RssFile 1619748 kB; exit 0 errors=0 maxTC=8.75s
+  decl 476.10 8771 ms 7902 products
+12:44:16 GLC476b11 rc=0 11s peak single-proc VmRSS 3062188 kB; peak RssAnon 1441456 kB; peak RssFile 1620732 kB; exit 0 errors=0 maxTC=9.24s
+  decl 476.11 9257 ms 7887 products
+12:44:27 GLC476b12 rc=0 11s peak single-proc VmRSS 3037972 kB; peak RssAnon 1416688 kB; peak RssFile 1622172 kB; exit 0 errors=0 maxTC=8.93s
+  decl 476.12 8950 ms 7720 products
+12:44:33 GLC476b13 rc=0 6s peak single-proc VmRSS 2161104 kB; peak RssAnon 539284 kB; peak RssFile 1621820 kB; exit 0 errors=0 maxTC=3.51s
+  decl 476.13 3530 ms 1420 products
+12:44:38 GLC302b0 rc=0 5s peak single-proc VmRSS 2396420 kB; peak RssAnon 778804 kB; peak RssFile 1617616 kB; exit 0 errors=0 maxTC=3.96s
+  decl 302.0 3983 ms 5770 products
+12:44:45 GLC302b1 rc=0 7s peak single-proc VmRSS 2556496 kB; peak RssAnon 938536 kB; peak RssFile 1617960 kB; exit 0 errors=0 maxTC=5.01s
+  decl 302.1 5036 ms 6993 products
+12:44:54 GLC302b2 rc=0 9s peak single-proc VmRSS 2589084 kB; peak RssAnon 970728 kB; peak RssFile 1618356 kB; exit 0 errors=0 maxTC=7.39s
+  decl 302.2 7410 ms 7206 products
+12:45:03 GLC302b3 rc=0 9s peak single-proc VmRSS 2604072 kB; peak RssAnon 984980 kB; peak RssFile 1619092 kB; exit 0 errors=0 maxTC=6.29s
+  decl 302.3 6310 ms 7142 products
+12:45:13 GLC302b4 rc=0 10s peak single-proc VmRSS 2795732 kB; peak RssAnon 1176276 kB; peak RssFile 1619456 kB; exit 0 errors=0 maxTC=8.21s
+  decl 302.4 8231 ms 7443 products
+12:45:22 GLC302b5 rc=0 9s peak single-proc VmRSS 2708188 kB; peak RssAnon 1088384 kB; peak RssFile 1619804 kB; exit 0 errors=0 maxTC=7.21s
+  decl 302.5 7238 ms 7813 products
+12:45:32 GLC302b6 rc=0 10s peak single-proc VmRSS 2730480 kB; peak RssAnon 1110200 kB; peak RssFile 1620280 kB; exit 0 errors=0 maxTC=7.36s
+  decl 302.6 7382 ms 7571 products
+12:45:42 GLC302b7 rc=0 10s peak single-proc VmRSS 2726788 kB; peak RssAnon 1105932 kB; peak RssFile 1620856 kB; exit 0 errors=0 maxTC=7.91s
+  decl 302.7 7934 ms 7348 products
+12:45:50 GLC302b8 rc=0 8s peak single-proc VmRSS 2689132 kB; peak RssAnon 1067656 kB; peak RssFile 1621476 kB; exit 0 errors=0 maxTC=7.12s
+  decl 302.8 7141 ms 7658 products
+12:45:59 GLC302b9 rc=0 9s peak single-proc VmRSS 2695764 kB; peak RssAnon 1073988 kB; peak RssFile 1621776 kB; exit 0 errors=0 maxTC=6.83s
+  decl 302.9 6857 ms 7346 products
+12:46:09 GLC302b10 rc=0 10s peak single-proc VmRSS 2731384 kB; peak RssAnon 1109264 kB; peak RssFile 1622120 kB; exit 0 errors=0 maxTC=7.47s
+  decl 302.10 7492 ms 7649 products
+12:46:16 GLC302b11 rc=0 7s peak single-proc VmRSS 2389464 kB; peak RssAnon 766540 kB; peak RssFile 1622924 kB; exit 0 errors=0 maxTC=5.00s
+  decl 302.11 5021 ms 4903 products
+12:46:25 GLC303b0 rc=0 9s peak single-proc VmRSS 2655056 kB; peak RssAnon 1031212 kB; peak RssFile 1623844 kB; exit 0 errors=0 maxTC=6.95s
+  decl 303.0 6973 ms 7839 products
+12:49:43 GLC303b1 rc=0 198s peak single-proc VmRSS 2763528 kB; peak RssAnon 1140288 kB; peak RssFile 1624488 kB; exit 0 errors=0 maxTC=194.00s
+  decl 303.1 194186 ms 7822 products
+STOP slow decl in GLC303b1
+12:51:00 bridge (chunked pR/Y1 mirror checks): GLM rc=0 29s 0.44GB; GLB5 rc=0 316s 1.50GB (incl. pRC1101 = gen 23). Queueing GLB0-4,6-17 (1 job)
+12:51:33 GLB0 rc=0 33s peak single-proc VmRSS 6644732 kB; peak RssAnon 430672 kB; peak RssFile 6214060 kB; exit 0 errors=0 maxTC=0.43s
+12:51:46 GLB1 rc=0 13s peak single-proc VmRSS 6715672 kB; peak RssAnon 461796 kB; peak RssFile 6253876 kB; exit 0 errors=0 maxTC=0.59s
+12:52:11 GLB2 rc=0 25s peak single-proc VmRSS 6931324 kB; peak RssAnon 672988 kB; peak RssFile 6258336 kB; exit 0 errors=0 maxTC=1.76s
+12:53:34 GLB3 rc=0 83s peak single-proc VmRSS 7419296 kB; peak RssAnon 1161468 kB; peak RssFile 6258008 kB; exit 0 errors=0 maxTC=6.22s
+12:55:04 GLB4 rc=0 89s peak single-proc VmRSS 7556208 kB; peak RssAnon 1298500 kB; peak RssFile 6257888 kB; exit 0 errors=0 maxTC=4.94s
+12:55:27 GLB6 rc=0 23s peak single-proc VmRSS 7005680 kB; peak RssAnon 747804 kB; peak RssFile 6258256 kB; exit 0 errors=0 maxTC=2.80s
+12:55:33 GLB7 rc=0 6s peak single-proc VmRSS 6603652 kB; peak RssAnon 350124 kB; peak RssFile 6253528 kB; exit 0 errors=0 maxTC=0.00s
+12:55:59 GLB8 rc=0 26s peak single-proc VmRSS 6958176 kB; peak RssAnon 700528 kB; peak RssFile 6257648 kB; exit 0 errors=0 maxTC=1.94s
+13:01:16 GLB9 rc=0 317s peak single-proc VmRSS 5809048 kB; peak RssAnon 622896 kB; peak RssFile 5629716 kB; exit 0 errors=0 maxTC=2.44s
+13:02:53 GLB10 rc=0 97s peak single-proc VmRSS 6440076 kB; peak RssAnon 857344 kB; peak RssFile 5582732 kB; exit 0 errors=0 maxTC=2.06s
+13:03:43 GLB11 rc=0 50s peak single-proc VmRSS 6459440 kB; peak RssAnon 761104 kB; peak RssFile 5698336 kB; exit 0 errors=0 maxTC=1.64s
+13:04:23 GLB12 rc=0 40s peak single-proc VmRSS 6340780 kB; peak RssAnon 642412 kB; peak RssFile 5698368 kB; exit 0 errors=0 maxTC=0.93s
+13:05:33 GLB13 rc=0 69s peak single-proc VmRSS 6570264 kB; peak RssAnon 871764 kB; peak RssFile 5698500 kB; exit 0 errors=0 maxTC=2.14s
+13:06:05 GLB14 rc=0 32s peak single-proc VmRSS 6287448 kB; peak RssAnon 589080 kB; peak RssFile 5698368 kB; exit 0 errors=0 maxTC=0.77s
+13:06:38 GLB15 rc=0 33s peak single-proc VmRSS 6412572 kB; peak RssAnon 713904 kB; peak RssFile 5698668 kB; exit 0 errors=0 maxTC=1.28s
+13:07:51 GLB16 rc=0 73s peak single-proc VmRSS 6574784 kB; peak RssAnon 876300 kB; peak RssFile 5698484 kB; exit 0 errors=0 maxTC=3.00s
+13:08:04 GLB17 rc=0 12s peak single-proc VmRSS 6066696 kB; peak RssAnon 313320 kB; peak RssFile 5753376 kB; exit 0 errors=0 maxTC=0.00s
+13:08:19 GLX rc=0 14s peak single-proc VmRSS 2250148 kB; peak RssAnon 691688 kB; peak RssFile 1560452 kB; exit 0 errors=0 maxTC=9.78s
+GROUPDONE 13:08:19
+13:08:55 bridge complete (GLB0-17 + GLX rc=0). Re-running GLC303b1 alone (was 194 s while GLB5 ran in parallel) to separate contention from intrinsic cost
+13:09:08 GLC303b1 rc=0 13s peak single-proc VmRSS 2711092 kB; peak RssAnon 1152776 kB; peak RssFile 1558316 kB; exit 0 errors=0 maxTC=9.90s
+  decl 303.1 9947 ms 7822 products
+GROUPDONE 13:09:08
+13:09:23 RESUME facts (2 jobs, fact modules only), budget still counted from 12:34
+13:09:36 GLC303b2 rc=0 12s peak single-proc VmRSS 2528968 kB; peak RssAnon 1028228 kB; peak RssFile 1501328 kB; exit 0 errors=0 maxTC=8.91s
+  decl 303.2 8941 ms 7203 products
+13:09:36 GLC303b3 rc=0 13s peak single-proc VmRSS 2610220 kB; peak RssAnon 1109248 kB; peak RssFile 1500972 kB; exit 0 errors=0 maxTC=9.61s
+  decl 303.3 9638 ms 7650 products
+13:09:48 GLC303b4 rc=0 12s peak single-proc VmRSS 2702876 kB; peak RssAnon 1196444 kB; peak RssFile 1507212 kB; exit 0 errors=0 maxTC=9.72s
+  decl 303.4 9746 ms 7945 products
+13:09:48 GLC303b5 rc=0 11s peak single-proc VmRSS 2636332 kB; peak RssAnon 1130660 kB; peak RssFile 1505672 kB; exit 0 errors=0 maxTC=8.80s
+  decl 303.5 8847 ms 7762 products
+13:09:58 GLC303b6 rc=0 10s peak single-proc VmRSS 2618984 kB; peak RssAnon 1124548 kB; peak RssFile 1494436 kB; exit 0 errors=0 maxTC=8.68s
+  decl 303.6 8701 ms 7466 products
+13:09:59 GLC303b7 rc=0 10s peak single-proc VmRSS 2614792 kB; peak RssAnon 1122236 kB; peak RssFile 1492556 kB; exit 0 errors=0 maxTC=8.38s
+  decl 303.7 8404 ms 7926 products
+13:10:10 GLC303b8 rc=0 11s peak single-proc VmRSS 2627516 kB; peak RssAnon 1114572 kB; peak RssFile 1513876 kB; exit 0 errors=0 maxTC=9.24s
+  decl 303.8 9260 ms 7640 products
+13:10:10 GLC303b9 rc=0 10s peak single-proc VmRSS 2608284 kB; peak RssAnon 1095008 kB; peak RssFile 1513276 kB; exit 0 errors=0 maxTC=8.12s
+  decl 303.9 8156 ms 7319 products
+13:10:21 GLC303b10 rc=0 8s peak single-proc VmRSS 2309352 kB; peak RssAnon 788068 kB; peak RssFile 1522164 kB; exit 0 errors=0 maxTC=5.26s
+  decl 303.10 5292 ms 4979 products
+13:10:21 GLC375b0 rc=0 11s peak single-proc VmRSS 2731956 kB; peak RssAnon 1205100 kB; peak RssFile 1526856 kB; exit 0 errors=0 maxTC=8.82s
+  decl 375.0 8851 ms 7134 products
+13:10:35 GLC375b1 rc=0 13s peak single-proc VmRSS 2733736 kB; peak RssAnon 1226476 kB; peak RssFile 1507260 kB; exit 0 errors=0 maxTC=10.50s
+  decl 375.1 10550 ms 7468 products
+13:10:35 GLC375b2 rc=0 14s peak single-proc VmRSS 2839576 kB; peak RssAnon 1334500 kB; peak RssFile 1505076 kB; exit 0 errors=0 maxTC=11.20s
+  decl 375.2 11268 ms 7823 products
+13:10:49 GLC375b3 rc=0 14s peak single-proc VmRSS 2893132 kB; peak RssAnon 1392880 kB; peak RssFile 1500252 kB; exit 0 errors=0 maxTC=11.50s
+  decl 375.3 11474 ms 7635 products
+13:10:49 GLC375b4 rc=0 13s peak single-proc VmRSS 2929468 kB; peak RssAnon 1428376 kB; peak RssFile 1501092 kB; exit 0 errors=0 maxTC=11.10s
+  decl 375.4 11150 ms 7977 products
+13:11:02 GLC375b5 rc=0 13s peak single-proc VmRSS 2943984 kB; peak RssAnon 1416472 kB; peak RssFile 1527512 kB; exit 0 errors=0 maxTC=11.20s
+  decl 375.5 11213 ms 7947 products
+13:11:02 GLC375b6 rc=0 13s peak single-proc VmRSS 2907512 kB; peak RssAnon 1377472 kB; peak RssFile 1530040 kB; exit 0 errors=0 maxTC=11.00s
+  decl 375.6 10996 ms 7636 products
+13:11:15 GLC375b7 rc=0 12s peak single-proc VmRSS 2766016 kB; peak RssAnon 1257224 kB; peak RssFile 1508792 kB; exit 0 errors=0 maxTC=10.00s
+  decl 375.7 10045 ms 6560 products
+13:11:15 GLC375b8 rc=0 13s peak single-proc VmRSS 2771904 kB; peak RssAnon 1261336 kB; peak RssFile 1511468 kB; exit 0 errors=0 maxTC=10.30s
+  decl 375.8 10359 ms 6696 products
+13:11:25 GLC375b9 rc=0 5s peak single-proc VmRSS 2013600 kB; peak RssAnon 505864 kB; peak RssFile 1507736 kB; exit 0 errors=0 maxTC=3.29s
+  decl 375.9 3311 ms 1309 products
+13:11:25 GLC239b0 rc=0 10s peak single-proc VmRSS 2739020 kB; peak RssAnon 1236920 kB; peak RssFile 1502100 kB; exit 0 errors=0 maxTC=8.15s
+  decl 239.0 8167 ms 7556 products
+13:11:37 GLC239b1 rc=0 12s peak single-proc VmRSS 2728504 kB; peak RssAnon 1217108 kB; peak RssFile 1511396 kB; exit 0 errors=0 maxTC=9.58s
+  decl 239.1 9615 ms 7408 products
+13:11:37 GLC239b2 rc=0 12s peak single-proc VmRSS 2794584 kB; peak RssAnon 1281144 kB; peak RssFile 1513440 kB; exit 0 errors=0 maxTC=9.81s
+  decl 239.2 9833 ms 7597 products
+13:11:50 GLC239b3 rc=0 13s peak single-proc VmRSS 2844636 kB; peak RssAnon 1351080 kB; peak RssFile 1493556 kB; exit 0 errors=0 maxTC=10.20s
+  decl 239.3 10275 ms 7890 products
+13:11:50 GLC239b4 rc=0 13s peak single-proc VmRSS 2843808 kB; peak RssAnon 1349108 kB; peak RssFile 1494700 kB; exit 0 errors=0 maxTC=10.70s
+  decl 239.4 10760 ms 7873 products
+13:12:03 GLC239b5 rc=0 13s peak single-proc VmRSS 2794156 kB; peak RssAnon 1297900 kB; peak RssFile 1496256 kB; exit 0 errors=0 maxTC=9.78s
+  decl 239.5 9805 ms 7380 products
+13:12:03 GLC239b6 rc=0 13s peak single-proc VmRSS 2852064 kB; peak RssAnon 1354876 kB; peak RssFile 1497188 kB; exit 0 errors=0 maxTC=10.30s
+  decl 239.6 10341 ms 7999 products
+13:12:16 GLC239b7 rc=0 13s peak single-proc VmRSS 2895740 kB; peak RssAnon 1355836 kB; peak RssFile 1539904 kB; exit 0 errors=0 maxTC=10.70s
+  decl 239.7 10697 ms 7930 products
+13:12:16 GLC239b8 rc=0 11s peak single-proc VmRSS 2738388 kB; peak RssAnon 1198692 kB; peak RssFile 1539696 kB; exit 0 errors=0 maxTC=8.94s
+  decl 239.8 8975 ms 6469 products
+13:12:30 GLC428b0 rc=0 14s peak single-proc VmRSS 2781160 kB; peak RssAnon 1267652 kB; peak RssFile 1513508 kB; exit 0 errors=0 maxTC=11.00s
+  decl 428.0 11026 ms 7715 products
+13:12:30 GLC428b1 rc=0 14s peak single-proc VmRSS 2805044 kB; peak RssAnon 1289008 kB; peak RssFile 1516036 kB; exit 0 errors=0 maxTC=11.20s
+  decl 428.1 11206 ms 7802 products
+13:12:44 GLC428b2 rc=0 13s peak single-proc VmRSS 2890392 kB; peak RssAnon 1383424 kB; peak RssFile 1506968 kB; exit 0 errors=0 maxTC=11.00s
+  decl 428.2 11005 ms 7879 products
+13:12:44 GLC428b3 rc=0 14s peak single-proc VmRSS 2922224 kB; peak RssAnon 1414432 kB; peak RssFile 1507792 kB; exit 0 errors=0 maxTC=11.40s
+  decl 428.3 11389 ms 7801 products
+13:12:58 GLC428b4 rc=0 14s peak single-proc VmRSS 2930136 kB; peak RssAnon 1425096 kB; peak RssFile 1505040 kB; exit 0 errors=0 maxTC=11.30s
+  decl 428.4 11290 ms 7909 products
+13:12:58 GLC428b5 rc=0 14s peak single-proc VmRSS 2893116 kB; peak RssAnon 1388528 kB; peak RssFile 1504588 kB; exit 0 errors=0 maxTC=11.30s
+  decl 428.5 11299 ms 7742 products
+13:13:12 GLC428b6 rc=0 13s peak single-proc VmRSS 2878720 kB; peak RssAnon 1381216 kB; peak RssFile 1498408 kB; exit 0 errors=0 maxTC=11.00s
+  decl 428.6 11005 ms 7517 products
+13:13:12 GLC428b7 rc=0 14s peak single-proc VmRSS 2919156 kB; peak RssAnon 1422180 kB; peak RssFile 1496976 kB; exit 0 errors=0 maxTC=11.60s
+  decl 428.7 11631 ms 7830 products
+13:13:22 GLC428b8 rc=0 6s peak single-proc VmRSS 2007960 kB; peak RssAnon 507092 kB; peak RssFile 1500868 kB; exit 0 errors=0 maxTC=3.45s
+  decl 428.8 3472 ms 1535 products
+13:13:22 GLC300b0 rc=0 10s peak single-proc VmRSS 2739024 kB; peak RssAnon 1240036 kB; peak RssFile 1498988 kB; exit 0 errors=0 maxTC=7.60s
+  decl 300.0 7622 ms 7836 products
+13:13:35 GLC300b1 rc=0 12s peak single-proc VmRSS 2716128 kB; peak RssAnon 1191024 kB; peak RssFile 1525164 kB; exit 0 errors=0 maxTC=9.33s
+  decl 300.1 9369 ms 7713 products
+13:13:35 GLC300b2 rc=0 13s peak single-proc VmRSS 2855184 kB; peak RssAnon 1333292 kB; peak RssFile 1521892 kB; exit 0 errors=0 maxTC=10.20s
+  decl 300.2 10207 ms 7986 products
+13:13:47 GLC300b3 rc=0 12s peak single-proc VmRSS 2741820 kB; peak RssAnon 1238492 kB; peak RssFile 1503328 kB; exit 0 errors=0 maxTC=9.23s
+  decl 300.3 9266 ms 7658 products
+13:13:47 GLC300b4 rc=0 12s peak single-proc VmRSS 2801512 kB; peak RssAnon 1299220 kB; peak RssFile 1502292 kB; exit 0 errors=0 maxTC=9.33s
+  decl 300.4 9361 ms 7964 products
+13:13:57 GLC300b5 rc=0 10s peak single-proc VmRSS 2715504 kB; peak RssAnon 1180552 kB; peak RssFile 1534952 kB; exit 0 errors=0 maxTC=8.17s
+  decl 300.5 8195 ms 7238 products
+13:13:57 GLC300b6 rc=0 9s peak single-proc VmRSS 2578308 kB; peak RssAnon 1043612 kB; peak RssFile 1534696 kB; exit 0 errors=0 maxTC=7.00s
+  decl 300.6 7031 ms 6273 products
+13:14:07 GLC300b7 rc=0 10s peak single-proc VmRSS 2823072 kB; peak RssAnon 1289984 kB; peak RssFile 1533088 kB; exit 0 errors=0 maxTC=8.09s
+  decl 300.7 8115 ms 7900 products
+13:14:07 GLC300b8 rc=0 6s peak single-proc VmRSS 2138708 kB; peak RssAnon 604504 kB; peak RssFile 1534204 kB; exit 0 errors=0 maxTC=3.78s
+  decl 300.8 3795 ms 3205 products
+13:14:21 GLC246b0 rc=0 12s peak single-proc VmRSS 2765936 kB; peak RssAnon 1265608 kB; peak RssFile 1500328 kB; exit 0 errors=0 maxTC=9.87s
+  decl 246.0 9902 ms 7613 products
+13:14:21 GLC246b1 rc=0 13s peak single-proc VmRSS 2819264 kB; peak RssAnon 1320532 kB; peak RssFile 1498732 kB; exit 0 errors=0 maxTC=10.80s
+  decl 246.1 10841 ms 7933 products
+13:14:34 GLC246b2 rc=0 13s peak single-proc VmRSS 2880296 kB; peak RssAnon 1389260 kB; peak RssFile 1491036 kB; exit 0 errors=0 maxTC=10.10s
+  decl 246.2 10099 ms 7996 products
+13:14:34 GLC246b3 rc=0 12s peak single-proc VmRSS 2845016 kB; peak RssAnon 1356464 kB; peak RssFile 1488552 kB; exit 0 errors=0 maxTC=9.88s
+  decl 246.3 9903 ms 7664 products
+13:14:46 GLC246b4 rc=0 12s peak single-proc VmRSS 2875800 kB; peak RssAnon 1368132 kB; peak RssFile 1507668 kB; exit 0 errors=0 maxTC=9.97s
+  decl 246.4 10007 ms 7792 products
+13:14:46 GLC246b5 rc=0 12s peak single-proc VmRSS 2907776 kB; peak RssAnon 1400236 kB; peak RssFile 1508112 kB; exit 0 errors=0 maxTC=10.20s
+  decl 246.5 10275 ms 7892 products
+13:14:58 GLC246b6 rc=0 12s peak single-proc VmRSS 2893024 kB; peak RssAnon 1394324 kB; peak RssFile 1498700 kB; exit 0 errors=0 maxTC=9.05s
+  decl 246.6 9067 ms 7822 products
+13:14:58 GLC246b7 rc=0 4s peak single-proc VmRSS 1821892 kB; peak RssAnon 325216 kB; peak RssFile 1496676 kB; exit 0 errors=0 maxTC=1.72s
+  decl 246.7 1744 ms 687 products
+13:17:07 GLC444b0 rc=0 129s peak single-proc VmRSS 1943556 kB; peak RssAnon 1318860 kB; peak RssFile 1524344 kB; exit 0 errors=0 maxTC=125.00s
+  decl 444.0 125881 ms 7997 products
+STOP slow decl in GLC444b0
+13:20:55 GLC444b0 rc=0 24s peak single-proc VmRSS 2913884 kB; peak RssAnon 1321876 kB; peak RssFile 1592008 kB; exit 0 errors=0 maxTC=10.40s
+  decl 444.0 10487 ms 7997 products
+GROUPDONE 13:20:55
+RESUME2 13:21:07 after GLC444b0 alone 10.5s (first run 125.9s under contention)
+13:21:19 GLC444b1 rc=0 12s peak single-proc VmRSS 2902688 kB; peak RssAnon 1299656 kB; peak RssFile 1603032 kB; exit 0 errors=0 maxTC=9.50s
+  decl 444.1 9548 ms 7765 products
+13:21:33 GLC444b2 rc=0 12s peak single-proc VmRSS 2693988 kB; peak RssAnon 1150312 kB; peak RssFile 1543676 kB; exit 0 errors=0 maxTC=9.15s
+  decl 444.2 9205 ms 6026 products
+13:21:33 GLC444b3 rc=0 14s peak single-proc VmRSS 2927808 kB; peak RssAnon 1384772 kB; peak RssFile 1543036 kB; exit 0 errors=0 maxTC=11.30s
+  decl 444.3 11282 ms 7796 products
+13:21:45 GLC444b4 rc=0 12s peak single-proc VmRSS 2792284 kB; peak RssAnon 1253172 kB; peak RssFile 1539112 kB; exit 0 errors=0 maxTC=9.75s
+  decl 444.4 9792 ms 6956 products
+13:21:45 GLC444b5 rc=0 11s peak single-proc VmRSS 2733024 kB; peak RssAnon 1191372 kB; peak RssFile 1541652 kB; exit 0 errors=0 maxTC=8.74s
+  decl 444.5 8790 ms 6425 products
+13:21:58 GLC444b6 rc=0 10s peak single-proc VmRSS 2501056 kB; peak RssAnon 942680 kB; peak RssFile 1558376 kB; exit 0 errors=0 maxTC=6.71s
+  decl 444.6 6731 ms 4649 products
+13:21:58 GLC343b0 rc=0 13s peak single-proc VmRSS 2841388 kB; peak RssAnon 1281012 kB; peak RssFile 1560376 kB; exit 0 errors=0 maxTC=9.58s
+  decl 343.0 9609 ms 7952 products
+13:22:10 GLC343b1 rc=0 12s peak single-proc VmRSS 2863288 kB; peak RssAnon 1279860 kB; peak RssFile 1583428 kB; exit 0 errors=0 maxTC=10.00s
+  decl 343.1 10050 ms 7845 products
+13:22:10 GLC343b2 rc=0 11s peak single-proc VmRSS 2831164 kB; peak RssAnon 1246740 kB; peak RssFile 1584424 kB; exit 0 errors=0 maxTC=9.47s
+  decl 343.2 9503 ms 7264 products
+13:22:24 GLC343b3 rc=0 14s peak single-proc VmRSS 2970636 kB; peak RssAnon 1408848 kB; peak RssFile 1561788 kB; exit 0 errors=0 maxTC=11.50s
+  decl 343.3 11559 ms 7988 products
+13:22:24 GLC343b4 rc=0 13s peak single-proc VmRSS 2782656 kB; peak RssAnon 1219344 kB; peak RssFile 1563312 kB; exit 0 errors=0 maxTC=10.50s
+  decl 343.4 10488 ms 6827 products
+13:22:36 GLC343b5 rc=0 12s peak single-proc VmRSS 2819928 kB; peak RssAnon 1265696 kB; peak RssFile 1554232 kB; exit 0 errors=0 maxTC=8.44s
+  decl 343.5 8467 ms 6856 products
+13:22:36 GLC343b6 rc=0 5s peak single-proc VmRSS 1857716 kB; peak RssAnon 304816 kB; peak RssFile 1552900 kB; exit 0 errors=0 maxTC=1.87s
+  decl 343.6 1901 ms 544 products
+13:22:48 GLC238b0 rc=0 12s peak single-proc VmRSS 2822564 kB; peak RssAnon 1250188 kB; peak RssFile 1572376 kB; exit 0 errors=0 maxTC=9.81s
+  decl 238.0 9847 ms 7990 products
+13:22:48 GLC238b1 rc=0 11s peak single-proc VmRSS 2855728 kB; peak RssAnon 1282660 kB; peak RssFile 1573068 kB; exit 0 errors=0 maxTC=9.37s
+  decl 238.1 9400 ms 7887 products
+13:23:01 GLC238b2 rc=0 13s peak single-proc VmRSS 2897040 kB; peak RssAnon 1352804 kB; peak RssFile 1544236 kB; exit 0 errors=0 maxTC=10.50s
+  decl 238.2 10562 ms 7994 products
+13:23:01 GLC238b3 rc=0 13s peak single-proc VmRSS 2876992 kB; peak RssAnon 1335788 kB; peak RssFile 1541204 kB; exit 0 errors=0 maxTC=11.10s
+  decl 238.3 11124 ms 7941 products
+13:23:14 GLC238b4 rc=0 12s peak single-proc VmRSS 2939016 kB; peak RssAnon 1376816 kB; peak RssFile 1562200 kB; exit 0 errors=0 maxTC=10.20s
+  decl 238.4 10199 ms 7972 products
+13:23:14 GLC238b5 rc=0 4s peak single-proc VmRSS 2042504 kB; peak RssAnon 480836 kB; peak RssFile 1561668 kB; exit 0 errors=0 maxTC=2.68s
+  decl 238.5 2700 ms 2082 products
+13:23:28 GLC442b0 rc=0 11s peak single-proc VmRSS 2818992 kB; peak RssAnon 1235568 kB; peak RssFile 1583424 kB; exit 0 errors=0 maxTC=8.75s
+  decl 442.0 8774 ms 7398 products
+13:23:28 GLC442b1 rc=0 14s peak single-proc VmRSS 2917716 kB; peak RssAnon 1336168 kB; peak RssFile 1581548 kB; exit 0 errors=0 maxTC=11.00s
+  decl 442.1 10999 ms 7995 products
+13:23:40 GLC442b2 rc=0 12s peak single-proc VmRSS 2906076 kB; peak RssAnon 1329912 kB; peak RssFile 1576164 kB; exit 0 errors=0 maxTC=10.50s
+  decl 442.2 10485 ms 7560 products
+13:23:40 GLC442b3 rc=0 11s peak single-proc VmRSS 2811056 kB; peak RssAnon 1235228 kB; peak RssFile 1575828 kB; exit 0 errors=0 maxTC=8.96s
+  decl 442.3 8998 ms 6707 products
+13:23:51 GLC442b4 rc=0 11s peak single-proc VmRSS 2955744 kB; peak RssAnon 1389224 kB; peak RssFile 1566520 kB; exit 0 errors=0 maxTC=9.04s
+  decl 442.4 9066 ms 7893 products
+13:23:52 GLC442b5 rc=0 7s peak single-proc VmRSS 2362820 kB; peak RssAnon 795232 kB; peak RssFile 1567588 kB; exit 0 errors=0 maxTC=4.97s
+  decl 442.5 4994 ms 3870 products
+13:24:03 GLC242b0 rc=0 10s peak single-proc VmRSS 2804440 kB; peak RssAnon 1253372 kB; peak RssFile 1551068 kB; exit 0 errors=0 maxTC=8.48s
+  decl 242.0 8501 ms 7945 products
+13:24:03 GLC242b1 rc=0 11s peak single-proc VmRSS 2891516 kB; peak RssAnon 1342284 kB; peak RssFile 1549232 kB; exit 0 errors=0 maxTC=9.20s
+  decl 242.1 9219 ms 7934 products
+13:24:15 GLC242b2 rc=0 11s peak single-proc VmRSS 2959216 kB; peak RssAnon 1357376 kB; peak RssFile 1602724 kB; exit 0 errors=0 maxTC=9.28s
+  decl 242.2 9316 ms 7941 products
+13:24:15 GLC242b3 rc=0 12s peak single-proc VmRSS 2962252 kB; peak RssAnon 1360412 kB; peak RssFile 1601840 kB; exit 0 errors=0 maxTC=9.95s
+  decl 242.3 9986 ms 7959 products
+13:24:27 GLC242b4 rc=0 12s peak single-proc VmRSS 2974344 kB; peak RssAnon 1403440 kB; peak RssFile 1570904 kB; exit 0 errors=0 maxTC=9.05s
+  decl 242.4 9066 ms 8000 products
+13:24:27 GLC242b5 rc=0 3s peak single-proc VmRSS 1776648 kB; peak RssAnon 206332 kB; peak RssFile 1570316 kB; exit 0 errors=0 maxTC=1.04s
+  decl 242.5 1063 ms 220 products
+13:24:36 GLC323b0 rc=0 8s peak single-proc VmRSS 2669452 kB; peak RssAnon 1125960 kB; peak RssFile 1543492 kB; exit 0 errors=0 maxTC=6.87s
+  decl 323.0 6889 ms 7844 products
+13:24:36 GLC323b1 rc=0 9s peak single-proc VmRSS 2685428 kB; peak RssAnon 1139088 kB; peak RssFile 1546340 kB; exit 0 errors=0 maxTC=7.06s
+  decl 323.1 7083 ms 7852 products
+13:24:47 GLC323b2 rc=0 10s peak single-proc VmRSS 2804544 kB; peak RssAnon 1250420 kB; peak RssFile 1554124 kB; exit 0 errors=0 maxTC=8.13s
+  decl 323.2 8164 ms 7736 products
+13:24:47 GLC323b3 rc=0 11s peak single-proc VmRSS 2804448 kB; peak RssAnon 1251116 kB; peak RssFile 1553332 kB; exit 0 errors=0 maxTC=8.71s
+  decl 323.3 8734 ms 7758 products
+13:24:58 GLC323b4 rc=0 10s peak single-proc VmRSS 2807508 kB; peak RssAnon 1261544 kB; peak RssFile 1545964 kB; exit 0 errors=0 maxTC=7.81s
+  decl 323.4 7834 ms 7850 products
+13:24:58 GLC372b0 rc=0 11s peak single-proc VmRSS 2788732 kB; peak RssAnon 1238316 kB; peak RssFile 1550416 kB; exit 0 errors=0 maxTC=8.23s
+  decl 372.0 8254 ms 7365 products
+13:25:08 GLC372b1 rc=0 9s peak single-proc VmRSS 2771060 kB; peak RssAnon 1219148 kB; peak RssFile 1551912 kB; exit 0 errors=0 maxTC=7.82s
+  decl 372.1 7844 ms 7008 products
+13:25:08 GLC372b2 rc=0 7s peak single-proc VmRSS 2485032 kB; peak RssAnon 933972 kB; peak RssFile 1551060 kB; exit 0 errors=0 maxTC=5.74s
+  decl 372.2 5765 ms 4816 products
+13:25:16 GLC372b3 rc=0 8s peak single-proc VmRSS 2565596 kB; peak RssAnon 1011436 kB; peak RssFile 1554160 kB; exit 0 errors=0 maxTC=6.58s
+  decl 372.3 6603 ms 5575 products
+13:25:16 GLC372b4 rc=0 7s peak single-proc VmRSS 2552216 kB; peak RssAnon 996308 kB; peak RssFile 1555908 kB; exit 0 errors=0 maxTC=6.11s
+  decl 372.4 6137 ms 5301 products
+13:25:25 GLC372b5 rc=0 7s peak single-proc VmRSS 2410692 kB; peak RssAnon 803740 kB; peak RssFile 1606952 kB; exit 0 errors=0 maxTC=4.93s
+  decl 372.5 4958 ms 3888 products
+13:25:25 GLC321b0 rc=0 9s peak single-proc VmRSS 2672644 kB; peak RssAnon 1069460 kB; peak RssFile 1603184 kB; exit 0 errors=0 maxTC=6.31s
+  decl 321.0 6329 ms 7130 products
+13:25:36 GLC321b1 rc=0 9s peak single-proc VmRSS 2666620 kB; peak RssAnon 1103156 kB; peak RssFile 1563464 kB; exit 0 errors=0 maxTC=7.08s
+  decl 321.1 7100 ms 7627 products
+13:25:36 GLC321b2 rc=0 11s peak single-proc VmRSS 2824608 kB; peak RssAnon 1263248 kB; peak RssFile 1561360 kB; exit 0 errors=0 maxTC=8.61s
+  decl 321.2 8635 ms 7613 products
+13:25:46 GLC321b3 rc=0 10s peak single-proc VmRSS 2832784 kB; peak RssAnon 1270184 kB; peak RssFile 1562600 kB; exit 0 errors=0 maxTC=8.01s
+  decl 321.3 8033 ms 7903 products
+13:25:46 GLC321b4 rc=0 7s peak single-proc VmRSS 2356152 kB; peak RssAnon 794716 kB; peak RssFile 1561436 kB; exit 0 errors=0 maxTC=4.61s
+  decl 321.4 4626 ms 4902 products
+13:25:57 GLC244b0 rc=0 11s peak single-proc VmRSS 2858744 kB; peak RssAnon 1304740 kB; peak RssFile 1554004 kB; exit 0 errors=0 maxTC=8.90s
+  decl 244.0 8922 ms 7951 products
+13:25:57 GLC244b1 rc=0 11s peak single-proc VmRSS 2875080 kB; peak RssAnon 1321356 kB; peak RssFile 1553724 kB; exit 0 errors=0 maxTC=8.96s
+  decl 244.1 8975 ms 7715 products
+13:26:08 GLC244b2 rc=0 11s peak single-proc VmRSS 2965652 kB; peak RssAnon 1407580 kB; peak RssFile 1558072 kB; exit 0 errors=0 maxTC=9.15s
+  decl 244.2 9175 ms 7929 products
+13:26:08 GLC244b3 rc=0 11s peak single-proc VmRSS 2965516 kB; peak RssAnon 1406284 kB; peak RssFile 1559272 kB; exit 0 errors=0 maxTC=9.31s
+  decl 244.3 9333 ms 7961 products
+13:26:18 GLC244b4 rc=0 5s peak single-proc VmRSS 2026380 kB; peak RssAnon 477668 kB; peak RssFile 1548712 kB; exit 0 errors=0 maxTC=2.42s
+  decl 244.4 2441 ms 2080 products
+13:26:18 GLC341b0 rc=0 10s peak single-proc VmRSS 2818536 kB; peak RssAnon 1270948 kB; peak RssFile 1547588 kB; exit 0 errors=0 maxTC=7.24s
+  decl 341.0 7266 ms 7949 products
+13:26:29 GLC341b1 rc=0 10s peak single-proc VmRSS 2767780 kB; peak RssAnon 1218448 kB; peak RssFile 1549332 kB; exit 0 errors=0 maxTC=7.74s
+  decl 341.1 7762 ms 7274 products
+13:26:29 GLC341b2 rc=0 11s peak single-proc VmRSS 2910208 kB; peak RssAnon 1359808 kB; peak RssFile 1550400 kB; exit 0 errors=0 maxTC=8.84s
+  decl 341.2 8863 ms 7711 products
+13:26:44 GLC341b3 rc=0 15s peak single-proc VmRSS 2738560 kB; peak RssAnon 1167976 kB; peak RssFile 1570584 kB; exit 0 errors=0 maxTC=12.90s
+  decl 341.3 12918 ms 6454 products
+13:26:44 GLC341b4 rc=0 10s peak single-proc VmRSS 2224040 kB; peak RssAnon 651700 kB; peak RssFile 1572340 kB; exit 0 errors=0 maxTC=8.41s
+  decl 341.4 8452 ms 3233 products
+13:27:00 GLC431b0 rc=0 15s peak single-proc VmRSS 2773508 kB; peak RssAnon 1218812 kB; peak RssFile 1554696 kB; exit 0 errors=0 maxTC=12.30s
+  decl 431.0 12365 ms 7887 products
+13:27:00 GLC431b1 rc=0 16s peak single-proc VmRSS 2912620 kB; peak RssAnon 1356608 kB; peak RssFile 1556224 kB; exit 0 errors=0 maxTC=13.70s
+  decl 431.1 13708 ms 7998 products
+13:27:19 GLC431b2 rc=0 19s peak single-proc VmRSS 2934028 kB; peak RssAnon 1321096 kB; peak RssFile 1612932 kB; exit 0 errors=0 maxTC=17.00s
+  decl 431.2 17056 ms 7667 products
+13:27:19 GLC431b3 rc=0 19s peak single-proc VmRSS 2924940 kB; peak RssAnon 1312012 kB; peak RssFile 1612928 kB; exit 0 errors=0 maxTC=16.70s
+  decl 431.3 16769 ms 7335 products
+13:35:00 GLC431b4 rc=0 4s peak single-proc VmRSS 1771388 kB; peak RssAnon 210248 kB; peak RssFile 1561140 kB; exit 0 errors=0 maxTC=1.68s
+  decl 431.4 1695 ms 142 products
+13:35:00 GLC191b0 rc=0 461s peak single-proc VmRSS 2817608 kB; peak RssAnon 1259148 kB; peak RssFile 1558460 kB; exit 0 errors=0 maxTC=18.20s
+  decl 191.0 18219 ms 7959 products
+13:35:15 GLC191b1 rc=0 14s peak single-proc VmRSS 2841436 kB; peak RssAnon 1287572 kB; peak RssFile 1553864 kB; exit 0 errors=0 maxTC=11.10s
+  decl 191.1 11171 ms 7948 products
+13:35:15 GLC191b2 rc=0 15s peak single-proc VmRSS 2833712 kB; peak RssAnon 1280704 kB; peak RssFile 1553008 kB; exit 0 errors=0 maxTC=11.50s
+  decl 191.2 11525 ms 7949 products
+13:35:25 GLC191b3 rc=0 10s peak single-proc VmRSS 2756448 kB; peak RssAnon 1170348 kB; peak RssFile 1586100 kB; exit 0 errors=0 maxTC=7.45s
+  decl 191.3 7499 ms 7253 products
+13:35:25 GLC190b0 rc=0 10s peak single-proc VmRSS 2823864 kB; peak RssAnon 1237752 kB; peak RssFile 1586112 kB; exit 0 errors=0 maxTC=7.73s
+  decl 190.0 7756 ms 7788 products
+13:35:36 GLC190b1 rc=0 11s peak single-proc VmRSS 2885272 kB; peak RssAnon 1291716 kB; peak RssFile 1593556 kB; exit 0 errors=0 maxTC=7.94s
+  decl 190.1 7959 ms 7886 products
+13:35:36 GLC190b2 rc=0 11s peak single-proc VmRSS 2876896 kB; peak RssAnon 1284536 kB; peak RssFile 1592360 kB; exit 0 errors=0 maxTC=8.04s
+  decl 190.2 8068 ms 7929 products
+13:35:47 GLC190b3 rc=0 10s peak single-proc VmRSS 2731680 kB; peak RssAnon 1121452 kB; peak RssFile 1610228 kB; exit 0 errors=0 maxTC=7.77s
+  decl 190.3 7845 ms 6833 products
+13:35:47 GLC277b0 rc=0 11s peak single-proc VmRSS 2839204 kB; peak RssAnon 1226672 kB; peak RssFile 1612532 kB; exit 0 errors=0 maxTC=9.16s
+  decl 277.0 9188 ms 7930 products
+13:35:59 GLC277b1 rc=0 12s peak single-proc VmRSS 2843552 kB; peak RssAnon 1305684 kB; peak RssFile 1538788 kB; exit 0 errors=0 maxTC=9.41s
+  decl 277.1 9448 ms 7944 products
+13:35:59 GLC277b2 rc=0 12s peak single-proc VmRSS 2861860 kB; peak RssAnon 1321448 kB; peak RssFile 1540412 kB; exit 0 errors=0 maxTC=9.09s
+  decl 277.2 9123 ms 7913 products
+13:36:10 GLC277b3 rc=0 9s peak single-proc VmRSS 2643052 kB; peak RssAnon 1099248 kB; peak RssFile 1543804 kB; exit 0 errors=0 maxTC=6.93s
+  decl 277.3 6959 ms 6371 products
+13:36:10 GLC298b0 rc=0 11s peak single-proc VmRSS 2850468 kB; peak RssAnon 1308236 kB; peak RssFile 1542232 kB; exit 0 errors=0 maxTC=8.63s
+  decl 298.0 8654 ms 7831 products
+13:36:21 GLC298b1 rc=0 11s peak single-proc VmRSS 2848296 kB; peak RssAnon 1295732 kB; peak RssFile 1553456 kB; exit 0 errors=0 maxTC=8.51s
+  decl 298.1 8530 ms 7672 products
+13:36:21 GLC298b2 rc=0 11s peak single-proc VmRSS 2890820 kB; peak RssAnon 1338816 kB; peak RssFile 1552004 kB; exit 0 errors=0 maxTC=8.73s
+  decl 298.2 8754 ms 7759 products
+13:36:32 GLC298b3 rc=0 9s peak single-proc VmRSS 2728300 kB; peak RssAnon 1175600 kB; peak RssFile 1552700 kB; exit 0 errors=0 maxTC=7.14s
+  decl 298.3 7176 ms 6733 products
+13:36:32 GLC213b0 rc=0 11s peak single-proc VmRSS 2891068 kB; peak RssAnon 1338532 kB; peak RssFile 1552536 kB; exit 0 errors=0 maxTC=8.66s
+  decl 213.0 8688 ms 7964 products
+13:36:45 GLC213b1 rc=0 10s peak single-proc VmRSS 2904128 kB; peak RssAnon 1322636 kB; peak RssFile 1581492 kB; exit 0 errors=0 maxTC=8.06s
+  decl 213.1 8094 ms 7887 products
+13:36:45 GLC213b2 rc=0 13s peak single-proc VmRSS 2918864 kB; peak RssAnon 1342816 kB; peak RssFile 1576048 kB; exit 0 errors=0 maxTC=10.50s
+  decl 213.2 10557 ms 7713 products
+13:36:54 GLC213b3 rc=0 7s peak single-proc VmRSS 2569176 kB; peak RssAnon 958980 kB; peak RssFile 1610196 kB; exit 0 errors=0 maxTC=4.97s
+  decl 213.3 4994 ms 5193 products
+13:36:54 GLC230b0 rc=0 9s peak single-proc VmRSS 2886992 kB; peak RssAnon 1276444 kB; peak RssFile 1610548 kB; exit 0 errors=0 maxTC=7.33s
+  decl 230.0 7354 ms 7905 products
+13:37:05 GLC230b1 rc=0 10s peak single-proc VmRSS 2865540 kB; peak RssAnon 1323000 kB; peak RssFile 1542540 kB; exit 0 errors=0 maxTC=8.35s
+  decl 230.1 8379 ms 7998 products
+13:37:05 GLC230b2 rc=0 11s peak single-proc VmRSS 2861924 kB; peak RssAnon 1319992 kB; peak RssFile 1541932 kB; exit 0 errors=0 maxTC=8.62s
+  decl 230.2 8644 ms 7679 products
+13:37:14 GLC230b3 rc=0 6s peak single-proc VmRSS 2379484 kB; peak RssAnon 838116 kB; peak RssFile 1541368 kB; exit 0 errors=0 maxTC=4.20s
+  decl 230.3 4232 ms 4581 products
+13:37:14 GLC272b0 rc=0 9s peak single-proc VmRSS 2775828 kB; peak RssAnon 1235492 kB; peak RssFile 1540336 kB; exit 0 errors=0 maxTC=6.54s
+  decl 272.0 6566 ms 7940 products
+13:37:24 GLC272b1 rc=0 9s peak single-proc VmRSS 2823284 kB; peak RssAnon 1273544 kB; peak RssFile 1549740 kB; exit 0 errors=0 maxTC=7.67s
+  decl 272.1 7689 ms 7871 products
+13:37:24 GLC272b2 rc=0 10s peak single-proc VmRSS 2862572 kB; peak RssAnon 1315196 kB; peak RssFile 1547376 kB; exit 0 errors=0 maxTC=8.29s
+  decl 272.2 8307 ms 7956 products
+13:37:34 GLC272b3 rc=0 6s peak single-proc VmRSS 2444708 kB; peak RssAnon 834028 kB; peak RssFile 1610680 kB; exit 0 errors=0 maxTC=4.50s
+  decl 272.3 4524 ms 4775 products
+13:37:34 GLC194b0 rc=0 9s peak single-proc VmRSS 2822448 kB; peak RssAnon 1212860 kB; peak RssFile 1609588 kB; exit 0 errors=0 maxTC=7.08s
+  decl 194.0 7105 ms 7820 products
+13:37:43 GLC194b1 rc=0 9s peak single-proc VmRSS 2885876 kB; peak RssAnon 1275552 kB; peak RssFile 1610324 kB; exit 0 errors=0 maxTC=7.38s
+  decl 194.1 7404 ms 7927 products
+13:37:43 GLC194b2 rc=0 9s peak single-proc VmRSS 2850548 kB; peak RssAnon 1240160 kB; peak RssFile 1610388 kB; exit 0 errors=0 maxTC=7.38s
+  decl 194.2 7400 ms 7802 products
+13:37:52 GLC194b3 rc=0 5s peak single-proc VmRSS 2226264 kB; peak RssAnon 638020 kB; peak RssFile 1588244 kB; exit 0 errors=0 maxTC=2.99s
+  decl 194.3 3030 ms 3842 products
+13:37:52 GLC229b0 rc=0 9s peak single-proc VmRSS 2837220 kB; peak RssAnon 1247764 kB; peak RssFile 1589456 kB; exit 0 errors=0 maxTC=7.04s
+  decl 229.0 7070 ms 7876 products
+13:38:02 GLC229b1 rc=0 9s peak single-proc VmRSS 2795244 kB; peak RssAnon 1259504 kB; peak RssFile 1535740 kB; exit 0 errors=0 maxTC=7.44s
+  decl 229.1 7455 ms 7372 products
+13:38:02 GLC229b2 rc=0 9s peak single-proc VmRSS 2741644 kB; peak RssAnon 1205808 kB; peak RssFile 1535836 kB; exit 0 errors=0 maxTC=7.26s
+  decl 229.2 7282 ms 6895 products
+13:38:11 GLC229b3 rc=0 7s peak single-proc VmRSS 2347220 kB; peak RssAnon 786908 kB; peak RssFile 1560312 kB; exit 0 errors=0 maxTC=3.98s
+  decl 229.3 4003 ms 4214 products
+13:38:11 GLC200b0 rc=0 9s peak single-proc VmRSS 2813220 kB; peak RssAnon 1253868 kB; peak RssFile 1559352 kB; exit 0 errors=0 maxTC=6.93s
+  decl 200.0 6953 ms 7956 products
+13:38:20 GLC200b1 rc=0 9s peak single-proc VmRSS 2801688 kB; peak RssAnon 1264492 kB; peak RssFile 1537196 kB; exit 0 errors=0 maxTC=7.20s
+  decl 200.1 7224 ms 7980 products
+13:38:20 GLC200b2 rc=0 9s peak single-proc VmRSS 2783768 kB; peak RssAnon 1247148 kB; peak RssFile 1536620 kB; exit 0 errors=0 maxTC=7.22s
+  decl 200.2 7244 ms 7791 products
+13:38:28 GLC200b3 rc=0 4s peak single-proc VmRSS 2097584 kB; peak RssAnon 549268 kB; peak RssFile 1548316 kB; exit 0 errors=0 maxTC=2.38s
+  decl 200.3 2399 ms 3116 products
+13:38:28 GLC192b0 rc=0 8s peak single-proc VmRSS 2792840 kB; peak RssAnon 1247676 kB; peak RssFile 1545164 kB; exit 0 errors=0 maxTC=6.53s
+  decl 192.0 6553 ms 7988 products
+13:38:37 GLC192b1 rc=0 9s peak single-proc VmRSS 2865552 kB; peak RssAnon 1306896 kB; peak RssFile 1558656 kB; exit 0 errors=0 maxTC=7.33s
+  decl 192.1 7355 ms 7994 products
+13:38:37 GLC192b2 rc=0 9s peak single-proc VmRSS 2832744 kB; peak RssAnon 1275100 kB; peak RssFile 1557644 kB; exit 0 errors=0 maxTC=7.49s
+  decl 192.2 7509 ms 7984 products
+13:38:46 GLC192b3 rc=0 5s peak single-proc VmRSS 2031240 kB; peak RssAnon 493928 kB; peak RssFile 1537312 kB; exit 0 errors=0 maxTC=2.07s
+  decl 192.3 2087 ms 2749 products
+13:38:46 GLC199b0 rc=0 9s peak single-proc VmRSS 2801204 kB; peak RssAnon 1264124 kB; peak RssFile 1537080 kB; exit 0 errors=0 maxTC=6.79s
+  decl 199.0 6809 ms 7941 products
+13:38:56 GLC199b1 rc=0 10s peak single-proc VmRSS 2821108 kB; peak RssAnon 1278920 kB; peak RssFile 1542188 kB; exit 0 errors=0 maxTC=7.73s
+  decl 199.1 7750 ms 7983 products
+13:38:56 GLC199b2 rc=0 10s peak single-proc VmRSS 2814472 kB; peak RssAnon 1271348 kB; peak RssFile 1543124 kB; exit 0 errors=0 maxTC=7.86s
+  decl 199.2 7876 ms 7892 products
+13:39:05 GLC199b3 rc=0 4s peak single-proc VmRSS 1998504 kB; peak RssAnon 450952 kB; peak RssFile 1547552 kB; exit 0 errors=0 maxTC=2.09s
+  decl 199.3 2113 ms 2364 products
+13:39:05 GLC188b0 rc=0 9s peak single-proc VmRSS 2816708 kB; peak RssAnon 1268092 kB; peak RssFile 1548616 kB; exit 0 errors=0 maxTC=7.31s
+  decl 188.0 7327 ms 7997 products
+13:39:16 GLC188b1 rc=0 11s peak single-proc VmRSS 2870160 kB; peak RssAnon 1318020 kB; peak RssFile 1552140 kB; exit 0 errors=0 maxTC=8.28s
+  decl 188.1 8308 ms 7972 products
+13:39:16 GLC188b2 rc=0 11s peak single-proc VmRSS 2845064 kB; peak RssAnon 1293768 kB; peak RssFile 1551296 kB; exit 0 errors=0 maxTC=8.41s
+  decl 188.2 8435 ms 7938 products
+13:39:23 GLC188b3 rc=0 3s peak single-proc VmRSS 1929668 kB; peak RssAnon 377160 kB; peak RssFile 1552508 kB; exit 0 errors=0 maxTC=1.50s
+  decl 188.3 1523 ms 1791 products
+13:39:23 GLC370b0 rc=0 7s peak single-proc VmRSS 2614596 kB; peak RssAnon 1059636 kB; peak RssFile 1554960 kB; exit 0 errors=0 maxTC=5.82s
+  decl 370.0 5841 ms 6203 products
+13:39:33 GLC370b1 rc=0 10s peak single-proc VmRSS 2703280 kB; peak RssAnon 1165816 kB; peak RssFile 1538404 kB; exit 0 errors=0 maxTC=6.95s
+  decl 370.1 6970 ms 6678 products
+13:39:33 GLC370b2 rc=0 8s peak single-proc VmRSS 2449700 kB; peak RssAnon 909792 kB; peak RssFile 1539908 kB; exit 0 errors=0 maxTC=5.19s
+  decl 370.2 5215 ms 4852 products
+13:39:40 GLC370b3 rc=0 7s peak single-proc VmRSS 2591068 kB; peak RssAnon 1050876 kB; peak RssFile 1541348 kB; exit 0 errors=0 maxTC=5.78s
+  decl 370.3 5799 ms 5863 products
+13:39:40 GLC370b4 rc=0 3s peak single-proc VmRSS 1969192 kB; peak RssAnon 426400 kB; peak RssFile 1542792 kB; exit 0 errors=0 maxTC=2.04s
+  decl 370.4 2053 ms 1582 products
+13:39:50 GLC197b0 rc=0 10s peak single-proc VmRSS 2861652 kB; peak RssAnon 1276392 kB; peak RssFile 1585260 kB; exit 0 errors=0 maxTC=7.99s
+  decl 197.0 8005 ms 7987 products
+13:39:50 GLC197b1 rc=0 10s peak single-proc VmRSS 2886076 kB; peak RssAnon 1302236 kB; peak RssFile 1583840 kB; exit 0 errors=0 maxTC=8.06s
+  decl 197.1 8083 ms 7872 products
+13:40:00 GLC197b2 rc=0 10s peak single-proc VmRSS 2841140 kB; peak RssAnon 1276368 kB; peak RssFile 1564772 kB; exit 0 errors=0 maxTC=7.35s
+  decl 197.2 7367 ms 7907 products
+13:40:00 GLC197b3 rc=0 3s peak single-proc VmRSS 1881384 kB; peak RssAnon 315740 kB; peak RssFile 1565644 kB; exit 0 errors=0 maxTC=1.16s
+  decl 197.3 1180 ms 1444 products
+13:40:10 GLC187b0 rc=0 10s peak single-proc VmRSS 2834428 kB; peak RssAnon 1280060 kB; peak RssFile 1554368 kB; exit 0 errors=0 maxTC=8.11s
+  decl 187.0 8149 ms 7998 products
+13:40:10 GLC187b1 rc=0 10s peak single-proc VmRSS 2863072 kB; peak RssAnon 1309268 kB; peak RssFile 1553804 kB; exit 0 errors=0 maxTC=8.33s
+  decl 187.1 8352 ms 7871 products
+13:40:20 GLC187b2 rc=0 10s peak single-proc VmRSS 2878692 kB; peak RssAnon 1331648 kB; peak RssFile 1547044 kB; exit 0 errors=0 maxTC=7.73s
+  decl 187.2 7758 ms 7976 products
+13:40:20 GLC187b3 rc=0 3s peak single-proc VmRSS 1843896 kB; peak RssAnon 295236 kB; peak RssFile 1548660 kB; exit 0 errors=0 maxTC=1.01s
+  decl 187.3 1028 ms 1193 products
+13:40:29 GLC195b0 rc=0 9s peak single-proc VmRSS 2829072 kB; peak RssAnon 1286996 kB; peak RssFile 1542968 kB; exit 0 errors=0 maxTC=7.67s
+  decl 195.0 7686 ms 7999 products
+13:40:30 GLC195b1 rc=0 9s peak single-proc VmRSS 2823892 kB; peak RssAnon 1281040 kB; peak RssFile 1542852 kB; exit 0 errors=0 maxTC=7.80s
+  decl 195.1 7827 ms 7782 products
+13:40:39 GLC195b2 rc=0 9s peak single-proc VmRSS 2852012 kB; peak RssAnon 1309128 kB; peak RssFile 1542884 kB; exit 0 errors=0 maxTC=7.71s
+  decl 195.2 7734 ms 7931 products
+13:40:39 GLC195b3 rc=0 2s peak single-proc VmRSS 1789588 kB; peak RssAnon 248136 kB; peak RssFile 1541452 kB; exit 0 errors=0 maxTC=0.76s
+  decl 195.3 775 ms 898 products
+13:40:48 GLC198b0 rc=0 9s peak single-proc VmRSS 2814908 kB; peak RssAnon 1270172 kB; peak RssFile 1544736 kB; exit 0 errors=0 maxTC=7.40s
+  decl 198.0 7420 ms 7992 products
+13:40:48 GLC198b1 rc=0 9s peak single-proc VmRSS 2824128 kB; peak RssAnon 1280684 kB; peak RssFile 1543444 kB; exit 0 errors=0 maxTC=7.46s
+  decl 198.1 7482 ms 7910 products
+13:40:58 GLC198b2 rc=0 10s peak single-proc VmRSS 2843660 kB; peak RssAnon 1294796 kB; peak RssFile 1548864 kB; exit 0 errors=0 maxTC=7.75s
+  decl 198.2 7769 ms 7938 products
+13:40:58 GLC198b3 rc=0 2s peak single-proc VmRSS 1693332 kB; peak RssAnon 143676 kB; peak RssFile 1549656 kB; exit 0 errors=0 maxTC=0.54s
+  decl 198.3 560 ms 647 products
+13:41:39 GLC196b0 rc=0 41s peak single-proc VmRSS 2667268 kB; peak RssAnon 1258080 kB; peak RssFile 1582056 kB; exit 0 errors=0 maxTC=38.30s
+  decl 196.0 38568 ms 7905 products
+13:41:39 GLC196b1 rc=0 41s peak single-proc VmRSS 2677332 kB; peak RssAnon 1280260 kB; peak RssFile 1585732 kB; exit 0 errors=0 maxTC=38.50s
+  decl 196.1 38568 ms 7929 products
+13:42:00 GLC196b2 rc=0 21s peak single-proc VmRSS 2864064 kB; peak RssAnon 1317628 kB; peak RssFile 1546436 kB; exit 0 errors=0 maxTC=7.97s
+  decl 196.2 7993 ms 7989 products
+13:42:00 GLC196b3 rc=0 13s peak single-proc VmRSS 1672348 kB; peak RssAnon 125140 kB; peak RssFile 1547208 kB; exit 0 errors=0 maxTC=0.27s
+  decl 196.3 287 ms 64 products
+13:42:13 GLC216b0 rc=0 13s peak single-proc VmRSS 2680828 kB; peak RssAnon 1259120 kB; peak RssFile 1594624 kB; exit 0 errors=0 maxTC=11.20s
+  decl 216.0 11184 ms 7991 products
+13:42:13 GLC216b1 rc=0 12s peak single-proc VmRSS 2585624 kB; peak RssAnon 1110536 kB; peak RssFile 1594624 kB; exit 0 errors=0 maxTC=9.36s
+  decl 216.1 9951 ms 6380 products
+13:42:27 GLC216b2 rc=0 14s peak single-proc VmRSS 2664892 kB; peak RssAnon 1135036 kB; peak RssFile 1529856 kB; exit 0 errors=0 maxTC=6.54s
+  decl 216.2 6565 ms 6385 products
+13:42:27 GLC216b3 rc=0 9s peak single-proc VmRSS 1929512 kB; peak RssAnon 398808 kB; peak RssFile 1530704 kB; exit 0 errors=0 maxTC=1.91s
+  decl 216.3 1934 ms 1579 products
+13:42:40 GLC215b0 rc=0 13s peak single-proc VmRSS 2506524 kB; peak RssAnon 1242648 kB; peak RssFile 1516248 kB; exit 0 errors=0 maxTC=11.10s
+  decl 215.0 11110 ms 7947 products
+13:42:40 GLC215b1 rc=0 13s peak single-proc VmRSS 2538480 kB; peak RssAnon 1227204 kB; peak RssFile 1516796 kB; exit 0 errors=0 maxTC=10.80s
+  decl 215.1 10883 ms 6954 products
+13:42:56 GLC215b2 rc=0 15s peak single-proc VmRSS 2458420 kB; peak RssAnon 1078828 kB; peak RssFile 1550716 kB; exit 0 errors=0 maxTC=9.41s
+  decl 215.2 9443 ms 6015 products
+13:42:56 GLC274b0 rc=0 16s peak single-proc VmRSS 2583296 kB; peak RssAnon 1254904 kB; peak RssFile 1551080 kB; exit 0 errors=0 maxTC=10.30s
+  decl 274.0 10303 ms 7963 products
+13:43:10 GLC274b1 rc=0 14s peak single-proc VmRSS 2890948 kB; peak RssAnon 1346500 kB; peak RssFile 1545596 kB; exit 0 errors=0 maxTC=9.04s
+  decl 274.1 9064 ms 7919 products
+13:43:10 GLC274b2 rc=0 11s peak single-proc VmRSS 2443644 kB; peak RssAnon 900324 kB; peak RssFile 1543320 kB; exit 0 errors=0 maxTC=5.74s
+  decl 274.2 5765 ms 5380 products
+13:43:23 GLC276b0 rc=0 12s peak single-proc VmRSS 2496200 kB; peak RssAnon 1247488 kB; peak RssFile 1548700 kB; exit 0 errors=0 maxTC=9.63s
+  decl 276.0 9879 ms 7923 products
+13:43:23 GLC276b1 rc=0 13s peak single-proc VmRSS 2473896 kB; peak RssAnon 1343436 kB; peak RssFile 1548852 kB; exit 0 errors=0 maxTC=10.40s
+  decl 276.1 10386 ms 7886 products
+13:43:37 GLC276b2 rc=0 11s peak single-proc VmRSS 2434456 kB; peak RssAnon 895500 kB; peak RssFile 1538956 kB; exit 0 errors=0 maxTC=5.67s
+  decl 276.2 5704 ms 5352 products
+13:43:37 GLC273b0 rc=0 14s peak single-proc VmRSS 2742604 kB; peak RssAnon 1251720 kB; peak RssFile 1542064 kB; exit 0 errors=0 maxTC=8.64s
+  decl 273.0 8658 ms 7905 products
+13:48:13 GLC273b1 rc=0 276s peak single-proc VmRSS 2880384 kB; peak RssAnon 1357056 kB; peak RssFile 1523328 kB; exit 0 errors=0 maxTC=11.50s
+  decl 273.1 11561 ms 7957 products
+13:48:13 GLC273b2 rc=0 272s peak single-proc VmRSS 2401600 kB; peak RssAnon 877288 kB; peak RssFile 1524312 kB; exit 0 errors=0 maxTC=7.39s
+  decl 273.2 7454 ms 5218 products
+13:48:28 GLC275b0 rc=0 15s peak single-proc VmRSS 2817840 kB; peak RssAnon 1262788 kB; peak RssFile 1555052 kB; exit 0 errors=0 maxTC=11.50s
+  decl 275.0 11570 ms 7973 products
+13:48:28 GLC275b1 rc=0 14s peak single-proc VmRSS 2910564 kB; peak RssAnon 1355568 kB; peak RssFile 1554996 kB; exit 0 errors=0 maxTC=10.70s
+  decl 275.1 10773 ms 7937 products
+13:48:40 GLC275b2 rc=0 8s peak single-proc VmRSS 2381612 kB; peak RssAnon 867048 kB; peak RssFile 1514564 kB; exit 0 errors=0 maxTC=4.84s
+  decl 275.2 4862 ms 5069 products
+13:48:40 GLC240b0 rc=0 12s peak single-proc VmRSS 2817008 kB; peak RssAnon 1303076 kB; peak RssFile 1513932 kB; exit 0 errors=0 maxTC=8.57s
+  decl 240.0 8595 ms 7824 products
+13:48:51 GLC240b1 rc=0 11s peak single-proc VmRSS 2847228 kB; peak RssAnon 1273164 kB; peak RssFile 1574064 kB; exit 0 errors=0 maxTC=8.38s
+  decl 240.1 8411 ms 7000 products
+13:48:51 GLC240b2 rc=0 10s peak single-proc VmRSS 2633376 kB; peak RssAnon 1059312 kB; peak RssFile 1574064 kB; exit 0 errors=0 maxTC=7.80s
+  decl 240.2 7836 ms 5758 products
+13:49:03 GLC217b0 rc=0 11s peak single-proc VmRSS 2851348 kB; peak RssAnon 1323500 kB; peak RssFile 1527848 kB; exit 0 errors=0 maxTC=9.03s
+  decl 217.0 9063 ms 7984 products
+13:49:03 GLC217b1 rc=0 9s peak single-proc VmRSS 2735496 kB; peak RssAnon 1205232 kB; peak RssFile 1530264 kB; exit 0 errors=0 maxTC=7.41s
+  decl 217.1 7445 ms 6569 products
+13:49:13 GLC217b2 rc=0 8s peak single-proc VmRSS 2489060 kB; peak RssAnon 981492 kB; peak RssFile 1507568 kB; exit 0 errors=0 maxTC=5.51s
+  decl 217.2 5529 ms 5320 products
+13:49:13 GLC270b0 rc=0 10s peak single-proc VmRSS 2771516 kB; peak RssAnon 1266120 kB; peak RssFile 1505396 kB; exit 0 errors=0 maxTC=7.50s
+  decl 270.0 7526 ms 7897 products
+13:49:23 GLC270b1 rc=0 10s peak single-proc VmRSS 2916988 kB; peak RssAnon 1343956 kB; peak RssFile 1573032 kB; exit 0 errors=0 maxTC=8.31s
+  decl 270.1 8348 ms 7976 products
+13:49:24 GLC270b2 rc=0 6s peak single-proc VmRSS 2335920 kB; peak RssAnon 762964 kB; peak RssFile 1572956 kB; exit 0 errors=0 maxTC=4.21s
+  decl 270.2 4227 ms 4477 products
+13:49:35 GLC218b0 rc=0 11s peak single-proc VmRSS 2827092 kB; peak RssAnon 1315676 kB; peak RssFile 1512384 kB; exit 0 errors=0 maxTC=9.47s
+  decl 218.0 9495 ms 7987 products
+13:49:35 GLC218b1 rc=0 10s peak single-proc VmRSS 2681292 kB; peak RssAnon 1171632 kB; peak RssFile 1509660 kB; exit 0 errors=0 maxTC=7.89s
+  decl 218.1 7923 ms 6540 products
+13:49:46 GLC218b2 rc=0 8s peak single-proc VmRSS 2510856 kB; peak RssAnon 970296 kB; peak RssFile 1540560 kB; exit 0 errors=0 maxTC=5.76s
+  decl 218.2 5775 ms 5261 products
+13:49:46 GLC278b0 rc=0 11s peak single-proc VmRSS 2818920 kB; peak RssAnon 1280472 kB; peak RssFile 1538448 kB; exit 0 errors=0 maxTC=8.22s
+  decl 278.0 8242 ms 7971 products
+13:49:56 GLC278b1 rc=0 10s peak single-proc VmRSS 2863452 kB; peak RssAnon 1335792 kB; peak RssFile 1527660 kB; exit 0 errors=0 maxTC=7.98s
+  decl 278.1 8006 ms 7902 products
+13:49:56 GLC278b2 rc=0 6s peak single-proc VmRSS 2272992 kB; peak RssAnon 743964 kB; peak RssFile 1529028 kB; exit 0 errors=0 maxTC=4.11s
+  decl 278.2 4130 ms 4324 products
+13:50:07 GLC184b0 rc=0 10s peak single-proc VmRSS 2801316 kB; peak RssAnon 1281560 kB; peak RssFile 1519756 kB; exit 0 errors=0 maxTC=8.47s
+  decl 184.0 8504 ms 7981 products
+13:50:07 GLC184b1 rc=0 11s peak single-proc VmRSS 2796436 kB; peak RssAnon 1279248 kB; peak RssFile 1517188 kB; exit 0 errors=0 maxTC=9.12s
+  decl 184.1 9146 ms 7931 products
+13:50:16 GLC184b2 rc=0 6s peak single-proc VmRSS 2078120 kB; peak RssAnon 536912 kB; peak RssFile 1541208 kB; exit 0 errors=0 maxTC=3.04s
+  decl 184.2 3062 ms 3136 products
+13:50:16 GLC314b0 rc=0 9s peak single-proc VmRSS 2711044 kB; peak RssAnon 1163592 kB; peak RssFile 1547452 kB; exit 0 errors=0 maxTC=7.05s
+  decl 314.0 7071 ms 7882 products
+13:50:26 GLC314b1 rc=0 10s peak single-proc VmRSS 2808568 kB; peak RssAnon 1280344 kB; peak RssFile 1528224 kB; exit 0 errors=0 maxTC=7.43s
+  decl 314.1 7450 ms 7901 products
+13:50:26 GLC314b2 rc=0 5s peak single-proc VmRSS 2148628 kB; peak RssAnon 618760 kB; peak RssFile 1529868 kB; exit 0 errors=0 maxTC=2.97s
+  decl 314.2 2986 ms 3807 products
+13:50:36 GLC212b0 rc=0 10s peak single-proc VmRSS 2875844 kB; peak RssAnon 1302132 kB; peak RssFile 1573712 kB; exit 0 errors=0 maxTC=8.71s
+  decl 212.0 8734 ms 7988 products
+13:50:36 GLC212b1 rc=0 8s peak single-proc VmRSS 2674012 kB; peak RssAnon 1100268 kB; peak RssFile 1573744 kB; exit 0 errors=0 maxTC=6.92s
+  decl 212.1 6951 ms 6343 products
+13:50:47 GLC212b2 rc=0 6s peak single-proc VmRSS 2299656 kB; peak RssAnon 776644 kB; peak RssFile 1523012 kB; exit 0 errors=0 maxTC=4.47s
+  decl 212.2 4505 ms 4227 products
+13:50:47 GLC205b0 rc=0 10s peak single-proc VmRSS 2884436 kB; peak RssAnon 1363328 kB; peak RssFile 1521108 kB; exit 0 errors=0 maxTC=8.70s
+  decl 205.0 8718 ms 7949 products
+13:50:58 GLC205b1 rc=0 11s peak single-proc VmRSS 2886744 kB; peak RssAnon 1358268 kB; peak RssFile 1528476 kB; exit 0 errors=0 maxTC=8.18s
+  decl 205.1 8197 ms 7998 products
+13:50:58 GLC205b2 rc=0 5s peak single-proc VmRSS 2053388 kB; peak RssAnon 524628 kB; peak RssFile 1528760 kB; exit 0 errors=0 maxTC=2.50s
+  decl 205.2 2518 ms 2930 products
+13:51:10 GLC267b0 rc=0 10s peak single-proc VmRSS 2882180 kB; peak RssAnon 1309048 kB; peak RssFile 1573132 kB; exit 0 errors=0 maxTC=8.70s
+  decl 267.0 8718 ms 7985 products
+13:51:10 GLC267b1 rc=0 12s peak single-proc VmRSS 2915032 kB; peak RssAnon 1341836 kB; peak RssFile 1573196 kB; exit 0 errors=0 maxTC=9.56s
+  decl 267.1 9581 ms 7994 products
+13:51:19 GLC267b2 rc=0 4s peak single-proc VmRSS 2003800 kB; peak RssAnon 481616 kB; peak RssFile 1522184 kB; exit 0 errors=0 maxTC=2.30s
+  decl 267.2 2327 ms 2609 products
+13:51:19 GLC183b0 rc=0 9s peak single-proc VmRSS 2806808 kB; peak RssAnon 1286576 kB; peak RssFile 1520232 kB; exit 0 errors=0 maxTC=8.05s
+  decl 183.0 8079 ms 7960 products
+13:51:30 GLC183b1 rc=0 11s peak single-proc VmRSS 2787324 kB; peak RssAnon 1270196 kB; peak RssFile 1517128 kB; exit 0 errors=0 maxTC=8.04s
+  decl 183.1 8073 ms 7854 products
+13:51:30 GLC183b2 rc=0 5s peak single-proc VmRSS 1988944 kB; peak RssAnon 471372 kB; peak RssFile 1517572 kB; exit 0 errors=0 maxTC=2.23s
+  decl 183.2 2254 ms 2637 products
+13:51:42 GLC204b0 rc=0 11s peak single-proc VmRSS 2888324 kB; peak RssAnon 1377224 kB; peak RssFile 1511100 kB; exit 0 errors=0 maxTC=8.98s
+  decl 204.0 9006 ms 7988 products
+13:51:42 GLC204b1 rc=0 12s peak single-proc VmRSS 2855744 kB; peak RssAnon 1344916 kB; peak RssFile 1510828 kB; exit 0 errors=0 maxTC=9.37s
+  decl 204.1 9397 ms 7991 products
+13:51:51 GLC204b2 rc=0 4s peak single-proc VmRSS 2000424 kB; peak RssAnon 465232 kB; peak RssFile 1535192 kB; exit 0 errors=0 maxTC=2.13s
+  decl 204.2 2154 ms 2478 products
+13:51:51 GLC266b0 rc=0 9s peak single-proc VmRSS 2858448 kB; peak RssAnon 1323448 kB; peak RssFile 1535000 kB; exit 0 errors=0 maxTC=7.99s
+  decl 266.0 8010 ms 7993 products
+13:52:02 GLC266b1 rc=0 10s peak single-proc VmRSS 2900964 kB; peak RssAnon 1370552 kB; peak RssFile 1530412 kB; exit 0 errors=0 maxTC=8.67s
+  decl 266.1 8703 ms 7968 products
+13:52:02 GLC266b2 rc=0 3s peak single-proc VmRSS 1974820 kB; peak RssAnon 443404 kB; peak RssFile 1531416 kB; exit 0 errors=0 maxTC=1.98s
+  decl 266.2 1995 ms 2376 products
+13:52:13 GLC214b0 rc=0 11s peak single-proc VmRSS 2756112 kB; peak RssAnon 1239568 kB; peak RssFile 1516544 kB; exit 0 errors=0 maxTC=7.55s
+  decl 214.0 7568 ms 7410 products
+13:52:13 GLC214b1 rc=0 9s peak single-proc VmRSS 2526460 kB; peak RssAnon 1012224 kB; peak RssFile 1514236 kB; exit 0 errors=0 maxTC=5.88s
+  decl 214.1 5904 ms 5707 products
+13:52:22 GLC214b2 rc=0 5s peak single-proc VmRSS 2281380 kB; peak RssAnon 756180 kB; peak RssFile 1525200 kB; exit 0 errors=0 maxTC=4.07s
+  decl 214.2 4094 ms 3942 products
+13:52:23 GLC174b0 rc=0 9s peak single-proc VmRSS 2839120 kB; peak RssAnon 1317168 kB; peak RssFile 1521952 kB; exit 0 errors=0 maxTC=7.74s
+  decl 174.0 7768 ms 7991 products
+13:52:33 GLC174b1 rc=0 10s peak single-proc VmRSS 2876916 kB; peak RssAnon 1351984 kB; peak RssFile 1524932 kB; exit 0 errors=0 maxTC=8.42s
+  decl 174.1 8453 ms 7814 products
+13:52:33 GLC174b2 rc=0 3s peak single-proc VmRSS 1828004 kB; peak RssAnon 305328 kB; peak RssFile 1522676 kB; exit 0 errors=0 maxTC=1.15s
+  decl 174.2 1169 ms 1192 products
+13:52:44 GLC171b0 rc=0 11s peak single-proc VmRSS 2805156 kB; peak RssAnon 1296268 kB; peak RssFile 1508888 kB; exit 0 errors=0 maxTC=8.48s
+  decl 171.0 8505 ms 7968 products
+13:52:44 GLC171b1 rc=0 11s peak single-proc VmRSS 2816188 kB; peak RssAnon 1306864 kB; peak RssFile 1509324 kB; exit 0 errors=0 maxTC=9.20s
+  decl 171.1 9226 ms 7556 products
+13:52:55 GLC264b0 rc=0 9s peak single-proc VmRSS 2683456 kB; peak RssAnon 1128552 kB; peak RssFile 1554904 kB; exit 0 errors=0 maxTC=6.75s
+  decl 264.0 6769 ms 7849 products
+13:52:55 GLC264b1 rc=0 11s peak single-proc VmRSS 2821608 kB; peak RssAnon 1272132 kB; peak RssFile 1549476 kB; exit 0 errors=0 maxTC=8.24s
+  decl 264.1 8262 ms 7852 products
+13:53:02 GLC427b0 rc=0 7s peak single-proc VmRSS 2589592 kB; peak RssAnon 1029744 kB; peak RssFile 1559848 kB; exit 0 errors=0 maxTC=5.95s
+  decl 427.0 5973 ms 6256 products
+13:53:02 GLC427b1 rc=0 6s peak single-proc VmRSS 2385324 kB; peak RssAnon 826964 kB; peak RssFile 1558360 kB; exit 0 errors=0 maxTC=4.61s
+  decl 427.1 4627 ms 4474 products
+13:53:09 GLC427b2 rc=0 7s peak single-proc VmRSS 2321368 kB; peak RssAnon 788964 kB; peak RssFile 1532404 kB; exit 0 errors=0 maxTC=4.25s
+  decl 427.2 4274 ms 4117 products
+13:53:09 GLC427b3 rc=0 3s peak single-proc VmRSS 1741316 kB; peak RssAnon 209288 kB; peak RssFile 1532028 kB; exit 0 errors=0 maxTC=0.83s
+  decl 427.3 850 ms 278 products
+13:53:18 GLC258b0 rc=0 8s peak single-proc VmRSS 2708164 kB; peak RssAnon 1128712 kB; peak RssFile 1579452 kB; exit 0 errors=0 maxTC=6.59s
+  decl 258.0 6630 ms 7927 products
+13:53:18 GLC258b1 rc=0 9s peak single-proc VmRSS 2740388 kB; peak RssAnon 1160668 kB; peak RssFile 1579720 kB; exit 0 errors=0 maxTC=7.21s
+  decl 258.1 7231 ms 7542 products
+13:53:29 GLC262b0 rc=0 11s peak single-proc VmRSS 2819256 kB; peak RssAnon 1290756 kB; peak RssFile 1528500 kB; exit 0 errors=0 maxTC=8.05s
+  decl 262.0 8075 ms 7966 products
+13:53:29 GLC262b1 rc=0 9s peak single-proc VmRSS 2659576 kB; peak RssAnon 1132812 kB; peak RssFile 1526764 kB; exit 0 errors=0 maxTC=6.56s
+  decl 262.1 6583 ms 6287 products
+13:53:38 GLC262b2 rc=0 3s peak single-proc VmRSS 1838064 kB; peak RssAnon 297344 kB; peak RssFile 1540720 kB; exit 0 errors=0 maxTC=1.13s
+  decl 262.2 1150 ms 1000 products
+13:53:38 GLC318b0 rc=0 9s peak single-proc VmRSS 2761424 kB; peak RssAnon 1220944 kB; peak RssFile 1540480 kB; exit 0 errors=0 maxTC=7.21s
+  decl 318.0 7232 ms 7960 products
+13:53:49 GLC318b1 rc=0 9s peak single-proc VmRSS 2726444 kB; peak RssAnon 1143116 kB; peak RssFile 1583328 kB; exit 0 errors=0 maxTC=6.81s
+  decl 318.1 6850 ms 7258 products
+13:53:49 GLC283b0 rc=0 11s peak single-proc VmRSS 2880044 kB; peak RssAnon 1295464 kB; peak RssFile 1584580 kB; exit 0 errors=0 maxTC=8.55s
+  decl 283.0 8575 ms 7981 products
+13:54:00 GLC283b1 rc=0 10s peak single-proc VmRSS 2694528 kB; peak RssAnon 1162212 kB; peak RssFile 1532316 kB; exit 0 errors=0 maxTC=7.48s
+  decl 283.1 7500 ms 6412 products
+13:54:00 GLC182b0 rc=0 11s peak single-proc VmRSS 2777652 kB; peak RssAnon 1245412 kB; peak RssFile 1532240 kB; exit 0 errors=0 maxTC=8.22s
+  decl 182.0 8244 ms 7971 products
+13:55:53 GLC182b1 rc=0 110s peak single-proc VmRSS 2489188 kB; peak RssAnon 956796 kB; peak RssFile 1532392 kB; exit 0 errors=0 maxTC=108.00s
+  decl 182.1 108409 ms 6134 products
+STOP slow decl in GLC182b1
+RESUME3 14:01:21 via drive_gl.sh (auto solo rerun on slow decl)
+14:01:34 GLC182b1 rc=0 10s peak single-proc VmRSS 2476160 kB; peak RssAnon 958796 kB; peak RssFile 1518320 kB; exit 0 errors=0 maxTC=6.43s
+  decl 182.1 6519 ms 6134 products
+14:01:34 GLC201b0 rc=0 13s peak single-proc VmRSS 2802056 kB; peak RssAnon 1284520 kB; peak RssFile 1517536 kB; exit 0 errors=0 maxTC=9.00s
+  decl 201.0 9032 ms 7999 products
+14:01:46 GLC201b1 rc=0 9s peak single-proc VmRSS 2451040 kB; peak RssAnon 891136 kB; peak RssFile 1559904 kB; exit 0 errors=0 maxTC=5.51s
+  decl 201.1 5556 ms 5671 products
+14:01:46 GLC172b0 rc=0 12s peak single-proc VmRSS 3003780 kB; peak RssAnon 1444956 kB; peak RssFile 1558824 kB; exit 0 errors=0 maxTC=9.16s
+  decl 172.0 9179 ms 7986 products
+14:01:58 GLC172b1 rc=0 8s peak single-proc VmRSS 2437428 kB; peak RssAnon 886992 kB; peak RssFile 1550436 kB; exit 0 errors=0 maxTC=4.89s
+  decl 172.1 4929 ms 4685 products
+14:01:58 GLC173b0 rc=0 12s peak single-proc VmRSS 2991792 kB; peak RssAnon 1445072 kB; peak RssFile 1546720 kB; exit 0 errors=0 maxTC=9.07s
+  decl 173.0 9108 ms 7986 products
+14:02:09 GLC173b1 rc=0 8s peak single-proc VmRSS 2403816 kB; peak RssAnon 886992 kB; peak RssFile 1516824 kB; exit 0 errors=0 maxTC=5.16s
+  decl 173.1 5177 ms 4685 products
+14:02:09 GLC254b0 rc=0 11s peak single-proc VmRSS 2921804 kB; peak RssAnon 1401188 kB; peak RssFile 1520616 kB; exit 0 errors=0 maxTC=8.42s
+  decl 254.0 8441 ms 7946 products
+14:02:20 GLC254b1 rc=0 7s peak single-proc VmRSS 2470644 kB; peak RssAnon 913880 kB; peak RssFile 1556764 kB; exit 0 errors=0 maxTC=4.92s
+  decl 254.1 4949 ms 4796 products
+14:02:20 GLC255b0 rc=0 11s peak single-proc VmRSS 2969868 kB; peak RssAnon 1415520 kB; peak RssFile 1554348 kB; exit 0 errors=0 maxTC=8.23s
+  decl 255.0 8257 ms 7983 products
+14:02:30 GLC255b1 rc=0 7s peak single-proc VmRSS 2426788 kB; peak RssAnon 901588 kB; peak RssFile 1525200 kB; exit 0 errors=0 maxTC=5.33s
+  decl 255.1 5349 ms 4731 products
+14:02:30 GLC179b0 rc=0 10s peak single-proc VmRSS 2930516 kB; peak RssAnon 1409368 kB; peak RssFile 1521148 kB; exit 0 errors=0 maxTC=8.05s
+  decl 179.0 8075 ms 7951 products
+14:02:40 GLC179b1 rc=0 6s peak single-proc VmRSS 2350036 kB; peak RssAnon 815376 kB; peak RssFile 1534660 kB; exit 0 errors=0 maxTC=4.00s
+  decl 179.1 4019 ms 4415 products
+14:02:40 GLC180b0 rc=0 10s peak single-proc VmRSS 2943404 kB; peak RssAnon 1409372 kB; peak RssFile 1534032 kB; exit 0 errors=0 maxTC=7.43s
+  decl 180.0 7454 ms 7951 products
+14:02:49 GLC180b1 rc=0 6s peak single-proc VmRSS 2400772 kB; peak RssAnon 815380 kB; peak RssFile 1585392 kB; exit 0 errors=0 maxTC=4.01s
+  decl 180.1 4031 ms 4415 products
+14:02:49 GLC253b0 rc=0 9s peak single-proc VmRSS 2986824 kB; peak RssAnon 1401232 kB; peak RssFile 1585592 kB; exit 0 errors=0 maxTC=7.47s
+  decl 253.0 7499 ms 7995 products
+14:02:58 GLC253b1 rc=0 7s peak single-proc VmRSS 2394008 kB; peak RssAnon 872772 kB; peak RssFile 1522204 kB; exit 0 errors=0 maxTC=4.47s
+  decl 253.1 4501 ms 4629 products
+14:02:58 GLC317b0 rc=0 9s peak single-proc VmRSS 2793436 kB; peak RssAnon 1272204 kB; peak RssFile 1521232 kB; exit 0 errors=0 maxTC=7.09s
+  decl 317.0 7119 ms 7979 products
+14:03:09 GLC317b1 rc=0 8s peak single-proc VmRSS 2414888 kB; peak RssAnon 897384 kB; peak RssFile 1517504 kB; exit 0 errors=0 maxTC=4.96s
+  decl 317.1 4977 ms 5246 products
+14:03:09 GLC252b0 rc=0 11s peak single-proc VmRSS 2925848 kB; peak RssAnon 1407364 kB; peak RssFile 1518484 kB; exit 0 errors=0 maxTC=7.88s
+  decl 252.0 7901 ms 7993 products
+14:03:18 GLC252b1 rc=0 6s peak single-proc VmRSS 2451060 kB; peak RssAnon 870724 kB; peak RssFile 1580336 kB; exit 0 errors=0 maxTC=4.61s
+  decl 252.1 4634 ms 4588 products
+14:03:18 GLC261b0 rc=0 9s peak single-proc VmRSS 2923752 kB; peak RssAnon 1343852 kB; peak RssFile 1579900 kB; exit 0 errors=0 maxTC=7.47s
+  decl 261.0 7489 ms 7969 products
+14:03:28 GLC261b1 rc=0 6s peak single-proc VmRSS 2288276 kB; peak RssAnon 751924 kB; peak RssFile 1536352 kB; exit 0 errors=0 maxTC=3.83s
+  decl 261.1 3866 ms 3929 products
+14:03:28 GLC256b0 rc=0 10s peak single-proc VmRSS 2964880 kB; peak RssAnon 1427836 kB; peak RssFile 1537044 kB; exit 0 errors=0 maxTC=7.73s
+  decl 256.0 7767 ms 7936 products
+14:03:38 GLC256b1 rc=0 6s peak single-proc VmRSS 2238988 kB; peak RssAnon 725280 kB; peak RssFile 1513708 kB; exit 0 errors=0 maxTC=3.67s
+  decl 256.1 3690 ms 3710 products
+14:03:38 GLC257b0 rc=0 10s peak single-proc VmRSS 2925952 kB; peak RssAnon 1414476 kB; peak RssFile 1511476 kB; exit 0 errors=0 maxTC=7.93s
+  decl 257.0 7946 ms 7932 products
+14:03:48 GLC257b1 rc=0 7s peak single-proc VmRSS 2309220 kB; peak RssAnon 723940 kB; peak RssFile 1585280 kB; exit 0 errors=0 maxTC=4.39s
+  decl 257.1 4405 ms 3705 products
+14:03:48 GLC251b0 rc=0 10s peak single-proc VmRSS 2945740 kB; peak RssAnon 1360168 kB; peak RssFile 1585572 kB; exit 0 errors=0 maxTC=7.61s
+  decl 251.0 7624 ms 7987 products
+14:03:57 GLC251b1 rc=0 4s peak single-proc VmRSS 2042540 kB; peak RssAnon 504284 kB; peak RssFile 1538256 kB; exit 0 errors=0 maxTC=2.15s
+  decl 251.1 2168 ms 2621 products
+14:03:57 GLC292b0 rc=0 9s peak single-proc VmRSS 2812192 kB; peak RssAnon 1272064 kB; peak RssFile 1540128 kB; exit 0 errors=0 maxTC=6.61s
+  decl 292.0 6624 ms 7929 products
+14:04:06 GLC292b1 rc=0 2s peak single-proc VmRSS 1702456 kB; peak RssAnon 166012 kB; peak RssFile 1536444 kB; exit 0 errors=0 maxTC=0.58s
+  decl 292.1 593 ms 1018 products
+14:04:06 GLC282b0 rc=0 9s peak single-proc VmRSS 2822532 kB; peak RssAnon 1284368 kB; peak RssFile 1538164 kB; exit 0 errors=0 maxTC=7.24s
+  decl 282.0 7281 ms 7977 products
+14:04:11 GLC282b1 rc=0 3s peak single-proc VmRSS 1710560 kB; peak RssAnon 184456 kB; peak RssFile 1526104 kB; exit 0 errors=0 maxTC=0.49s
+  decl 282.1 513 ms 739 products
+14:04:11 GLC128b0 rc=0 5s peak single-proc VmRSS 2122060 kB; peak RssAnon 596016 kB; peak RssFile 1526044 kB; exit 0 errors=0 maxTC=2.68s
+  decl 128.0 2705 ms 3013 products
+14:04:15 GLC128b1 rc=0 4s peak single-proc VmRSS 2149292 kB; peak RssAnon 564064 kB; peak RssFile 1585228 kB; exit 0 errors=0 maxTC=2.80s
+  decl 128.1 2830 ms 2627 products
+14:04:15 GLC128b2 rc=0 2s peak single-proc VmRSS 1681756 kB; peak RssAnon 108444 kB; peak RssFile 1573312 kB; exit 0 errors=0 maxTC=0.24s
+  decl 128.2 260 ms 189 products
+14:04:21 GLC129b0 rc=0 5s peak single-proc VmRSS 2144688 kB; peak RssAnon 616792 kB; peak RssFile 1527896 kB; exit 0 errors=0 maxTC=2.97s
+  decl 129.0 2987 ms 2990 products
+14:04:21 GLC129b1 rc=0 3s peak single-proc VmRSS 1746040 kB; peak RssAnon 217384 kB; peak RssFile 1528656 kB; exit 0 errors=0 maxTC=0.87s
+  decl 129.1 891 ms 899 products
+14:04:25 GLC131b0 rc=0 4s peak single-proc VmRSS 2117240 kB; peak RssAnon 585900 kB; peak RssFile 1531340 kB; exit 0 errors=0 maxTC=2.61s
+  decl 131.0 2632 ms 2928 products
+14:04:25 GLC131b1 rc=0 2s peak single-proc VmRSS 1670168 kB; peak RssAnon 139396 kB; peak RssFile 1530772 kB; exit 0 errors=0 maxTC=0.50s
+  decl 131.1 522 ms 620 products
+14:04:30 GLC132b0 rc=0 5s peak single-proc VmRSS 2104616 kB; peak RssAnon 571736 kB; peak RssFile 1532880 kB; exit 0 errors=0 maxTC=2.35s
+  decl 132.0 2371 ms 2792 products
+14:04:30 GLC132b1 rc=0 3s peak single-proc VmRSS 1697696 kB; peak RssAnon 166164 kB; peak RssFile 1531532 kB; exit 0 errors=0 maxTC=0.30s
+  decl 132.1 322 ms 318 products
+14:04:34 GLC156b0 rc=0 4s peak single-proc VmRSS 2096312 kB; peak RssAnon 569572 kB; peak RssFile 1526740 kB; exit 0 errors=0 maxTC=2.42s
+  decl 156.0 2434 ms 2789 products
+14:04:34 GLC156b1 rc=0 2s peak single-proc VmRSS 1412412 kB; peak RssAnon 77712 kB; peak RssFile 1334700 kB; exit 0 errors=0 maxTC=0.17s
+  decl 156.1 195 ms 155 products
+14:04:36 GLF476 rc=0 2s peak single-proc VmRSS 1689724 kB; peak RssAnon 119012 kB; peak RssFile 1570712 kB; exit 0 errors=0 maxTC=0.00s
+14:04:36 GLF302 rc=0 2s peak single-proc VmRSS 1677672 kB; peak RssAnon 112624 kB; peak RssFile 1565048 kB; exit 0 errors=0 maxTC=0.00s
+14:04:39 GLF303 rc=0 2s peak single-proc VmRSS 1661644 kB; peak RssAnon 116868 kB; peak RssFile 1544776 kB; exit 0 errors=0 maxTC=0.00s
+14:04:39 GLF375 rc=0 2s peak single-proc VmRSS 1661800 kB; peak RssAnon 119012 kB; peak RssFile 1542788 kB; exit 0 errors=0 maxTC=0.00s
+14:04:41 GLF239 rc=0 2s peak single-proc VmRSS 1686692 kB; peak RssAnon 118940 kB; peak RssFile 1567752 kB; exit 0 errors=0 maxTC=0.00s
+14:04:41 GLF428 rc=0 2s peak single-proc VmRSS 1689244 kB; peak RssAnon 118988 kB; peak RssFile 1570256 kB; exit 0 errors=0 maxTC=0.00s
+14:04:43 GLF300 rc=0 2s peak single-proc VmRSS 1676304 kB; peak RssAnon 118408 kB; peak RssFile 1557896 kB; exit 0 errors=0 maxTC=0.00s
+14:04:43 GLF246 rc=0 2s peak single-proc VmRSS 1676060 kB; peak RssAnon 118496 kB; peak RssFile 1557564 kB; exit 0 errors=0 maxTC=0.00s
+14:04:45 GLF444 rc=0 2s peak single-proc VmRSS 1648116 kB; peak RssAnon 116888 kB; peak RssFile 1531228 kB; exit 0 errors=0 maxTC=0.00s
+14:04:45 GLF343 rc=0 2s peak single-proc VmRSS 1649084 kB; peak RssAnon 116864 kB; peak RssFile 1532220 kB; exit 0 errors=0 maxTC=0.00s
+14:04:47 GLF238 rc=0 2s peak single-proc VmRSS 1438432 kB; peak RssAnon 77720 kB; peak RssFile 1360712 kB; exit 0 errors=0 maxTC=0.00s
+14:04:47 GLF442 rc=0 2s peak single-proc VmRSS 1661736 kB; peak RssAnon 120628 kB; peak RssFile 1541108 kB; exit 0 errors=0 maxTC=0.00s
+14:04:49 GLF242 rc=0 2s peak single-proc VmRSS 1444232 kB; peak RssAnon 79772 kB; peak RssFile 1364460 kB; exit 0 errors=0 maxTC=0.00s
+14:04:49 GLF323 rc=0 2s peak single-proc VmRSS 1441488 kB; peak RssAnon 79776 kB; peak RssFile 1361712 kB; exit 0 errors=0 maxTC=0.00s
+14:04:51 GLF372 rc=0 2s peak single-proc VmRSS 1685768 kB; peak RssAnon 120408 kB; peak RssFile 1565360 kB; exit 0 errors=0 maxTC=0.00s
+14:04:51 GLF321 rc=0 2s peak single-proc VmRSS 1483692 kB; peak RssAnon 77724 kB; peak RssFile 1405968 kB; exit 0 errors=0 maxTC=0.00s
+14:04:53 GLF244 rc=0 2s peak single-proc VmRSS 1666500 kB; peak RssAnon 123064 kB; peak RssFile 1543436 kB; exit 0 errors=0 maxTC=0.00s
+14:04:53 GLF341 rc=0 2s peak single-proc VmRSS 1417340 kB; peak RssAnon 75648 kB; peak RssFile 1341692 kB; exit 0 errors=0 maxTC=0.00s
+14:04:56 GLF431 rc=0 3s peak single-proc VmRSS 1666528 kB; peak RssAnon 126876 kB; peak RssFile 1539652 kB; exit 0 errors=0 maxTC=0.00s
+14:04:56 GLF191 rc=0 2s peak single-proc VmRSS 1428216 kB; peak RssAnon 77808 kB; peak RssFile 1350408 kB; exit 0 errors=0 maxTC=0.00s
+14:04:58 GLF190 rc=0 1s peak single-proc VmRSS 1415284 kB; peak RssAnon 77704 kB; peak RssFile 1337580 kB; exit 0 errors=0 maxTC=0.00s
+14:04:58 GLF277 rc=0 2s peak single-proc VmRSS 1413180 kB; peak RssAnon 77704 kB; peak RssFile 1335476 kB; exit 0 errors=0 maxTC=0.00s
+14:05:00 GLF298 rc=0 2s peak single-proc VmRSS 1654912 kB; peak RssAnon 118932 kB; peak RssFile 1535980 kB; exit 0 errors=0 maxTC=0.00s
+14:05:00 GLF213 rc=0 2s peak single-proc VmRSS 1649544 kB; peak RssAnon 116892 kB; peak RssFile 1532652 kB; exit 0 errors=0 maxTC=0.00s
+14:05:02 GLF230 rc=0 2s peak single-proc VmRSS 1648888 kB; peak RssAnon 116852 kB; peak RssFile 1532036 kB; exit 0 errors=0 maxTC=0.00s
+14:05:02 GLF272 rc=0 2s peak single-proc VmRSS 1647744 kB; peak RssAnon 116888 kB; peak RssFile 1530856 kB; exit 0 errors=0 maxTC=0.00s
+14:05:04 GLF194 rc=0 2s peak single-proc VmRSS 1589564 kB; peak RssAnon 100260 kB; peak RssFile 1489304 kB; exit 0 errors=0 maxTC=0.00s
+14:05:04 GLF229 rc=0 2s peak single-proc VmRSS 1586688 kB; peak RssAnon 100256 kB; peak RssFile 1486432 kB; exit 0 errors=0 maxTC=0.00s
+14:05:06 GLF200 rc=0 2s peak single-proc VmRSS 1397664 kB; peak RssAnon 80360 kB; peak RssFile 1317304 kB; exit 0 errors=0 maxTC=0.00s
+14:05:06 GLF192 rc=0 2s peak single-proc VmRSS 1403684 kB; peak RssAnon 85852 kB; peak RssFile 1317832 kB; exit 0 errors=0 maxTC=0.00s
+14:05:08 GLF199 rc=0 2s peak single-proc VmRSS 1393668 kB; peak RssAnon 78288 kB; peak RssFile 1315380 kB; exit 0 errors=0 maxTC=0.00s
+14:05:08 GLF188 rc=0 2s peak single-proc VmRSS 1392124 kB; peak RssAnon 78292 kB; peak RssFile 1313832 kB; exit 0 errors=0 maxTC=0.00s
+14:05:10 GLF370 rc=0 2s peak single-proc VmRSS 1637908 kB; peak RssAnon 114836 kB; peak RssFile 1523072 kB; exit 0 errors=0 maxTC=0.00s
+14:05:10 GLF197 rc=0 2s peak single-proc VmRSS 1637080 kB; peak RssAnon 114980 kB; peak RssFile 1522100 kB; exit 0 errors=0 maxTC=0.00s
+14:05:13 GLF187 rc=0 3s peak single-proc VmRSS 1636340 kB; peak RssAnon 114824 kB; peak RssFile 1521516 kB; exit 0 errors=0 maxTC=0.00s
+14:05:13 GLF195 rc=0 3s peak single-proc VmRSS 1636272 kB; peak RssAnon 114820 kB; peak RssFile 1521452 kB; exit 0 errors=0 maxTC=0.00s
+14:05:15 GLF198 rc=0 2s peak single-proc VmRSS 1380840 kB; peak RssAnon 78288 kB; peak RssFile 1302552 kB; exit 0 errors=0 maxTC=0.00s
+14:05:15 GLF196 rc=0 2s peak single-proc VmRSS 1377704 kB; peak RssAnon 78292 kB; peak RssFile 1299412 kB; exit 0 errors=0 maxTC=0.00s
+14:05:17 GLF216 rc=0 2s peak single-proc VmRSS 1647612 kB; peak RssAnon 118932 kB; peak RssFile 1528680 kB; exit 0 errors=0 maxTC=0.00s
+14:05:17 GLF215 rc=0 2s peak single-proc VmRSS 1645232 kB; peak RssAnon 118928 kB; peak RssFile 1526304 kB; exit 0 errors=0 maxTC=0.00s
+14:05:19 GLF274 rc=0 2s peak single-proc VmRSS 1672352 kB; peak RssAnon 114836 kB; peak RssFile 1557516 kB; exit 0 errors=0 maxTC=0.00s
+14:05:19 GLF276 rc=0 2s peak single-proc VmRSS 1668484 kB; peak RssAnon 114800 kB; peak RssFile 1553684 kB; exit 0 errors=0 maxTC=0.00s
+14:05:21 GLF273 rc=0 2s peak single-proc VmRSS 1393660 kB; peak RssAnon 79352 kB; peak RssFile 1314308 kB; exit 0 errors=0 maxTC=0.00s
+14:05:21 GLF275 rc=0 2s peak single-proc VmRSS 1395364 kB; peak RssAnon 82128 kB; peak RssFile 1313236 kB; exit 0 errors=0 maxTC=0.00s
+14:05:23 GLF240 rc=0 2s peak single-proc VmRSS 1692904 kB; peak RssAnon 112692 kB; peak RssFile 1580212 kB; exit 0 errors=0 maxTC=0.00s
+14:05:23 GLF217 rc=0 2s peak single-proc VmRSS 1699352 kB; peak RssAnon 116880 kB; peak RssFile 1582472 kB; exit 0 errors=0 maxTC=0.00s
+14:05:25 GLF270 rc=0 2s peak single-proc VmRSS 1647716 kB; peak RssAnon 116884 kB; peak RssFile 1530832 kB; exit 0 errors=0 maxTC=0.00s
+14:05:25 GLF218 rc=0 2s peak single-proc VmRSS 1642896 kB; peak RssAnon 114808 kB; peak RssFile 1528088 kB; exit 0 errors=0 maxTC=0.00s
+14:05:27 GLF278 rc=0 2s peak single-proc VmRSS 1429156 kB; peak RssAnon 78292 kB; peak RssFile 1350864 kB; exit 0 errors=0 maxTC=0.00s
+14:05:27 GLF184 rc=0 2s peak single-proc VmRSS 1686100 kB; peak RssAnon 112756 kB; peak RssFile 1573344 kB; exit 0 errors=0 maxTC=0.00s
+14:05:30 GLF314 rc=0 2s peak single-proc VmRSS 1393464 kB; peak RssAnon 78288 kB; peak RssFile 1315176 kB; exit 0 errors=0 maxTC=0.00s
+14:05:30 GLF212 rc=0 2s peak single-proc VmRSS 1662876 kB; peak RssAnon 125072 kB; peak RssFile 1537804 kB; exit 0 errors=0 maxTC=0.00s
+14:05:32 GLF205 rc=0 2s peak single-proc VmRSS 1387476 kB; peak RssAnon 78292 kB; peak RssFile 1309184 kB; exit 0 errors=0 maxTC=0.00s
+14:05:32 GLF267 rc=0 2s peak single-proc VmRSS 1386460 kB; peak RssAnon 78288 kB; peak RssFile 1308172 kB; exit 0 errors=0 maxTC=0.00s
+14:05:33 GLF183 rc=0 1s peak single-proc VmRSS 1385044 kB; peak RssAnon 78292 kB; peak RssFile 1306752 kB; exit 0 errors=0 maxTC=0.00s
+14:05:33 GLF204 rc=0 1s peak single-proc VmRSS 1383120 kB; peak RssAnon 78288 kB; peak RssFile 1304832 kB; exit 0 errors=0 maxTC=0.00s
+14:05:35 GLF266 rc=0 2s peak single-proc VmRSS 1429956 kB; peak RssAnon 79776 kB; peak RssFile 1350180 kB; exit 0 errors=0 maxTC=0.00s
+14:05:35 GLF214 rc=0 2s peak single-proc VmRSS 1431712 kB; peak RssAnon 79772 kB; peak RssFile 1351940 kB; exit 0 errors=0 maxTC=0.00s
+14:05:37 GLF174 rc=0 2s peak single-proc VmRSS 1440560 kB; peak RssAnon 77724 kB; peak RssFile 1362836 kB; exit 0 errors=0 maxTC=0.00s
+14:05:37 GLF171 rc=0 2s peak single-proc VmRSS 1439172 kB; peak RssAnon 77720 kB; peak RssFile 1361452 kB; exit 0 errors=0 maxTC=0.00s
+14:05:39 GLF264 rc=0 2s peak single-proc VmRSS 1456172 kB; peak RssAnon 77716 kB; peak RssFile 1378456 kB; exit 0 errors=0 maxTC=0.00s
+14:05:39 GLF427 rc=0 2s peak single-proc VmRSS 1456284 kB; peak RssAnon 77716 kB; peak RssFile 1378568 kB; exit 0 errors=0 maxTC=0.00s
+14:05:41 GLF258 rc=0 2s peak single-proc VmRSS 1424000 kB; peak RssAnon 77720 kB; peak RssFile 1346280 kB; exit 0 errors=0 maxTC=0.00s
+14:05:41 GLF262 rc=0 2s peak single-proc VmRSS 1421328 kB; peak RssAnon 77720 kB; peak RssFile 1343608 kB; exit 0 errors=0 maxTC=0.00s
+14:05:43 GLF318 rc=0 1s peak single-proc VmRSS 1409760 kB; peak RssAnon 77720 kB; peak RssFile 1332040 kB; exit 0 errors=0 maxTC=0.00s
+14:05:43 GLF283 rc=0 2s peak single-proc VmRSS 1411608 kB; peak RssAnon 77716 kB; peak RssFile 1333892 kB; exit 0 errors=0 maxTC=0.00s
+14:05:45 GLF182 rc=0 2s peak single-proc VmRSS 1689000 kB; peak RssAnon 114796 kB; peak RssFile 1574204 kB; exit 0 errors=0 maxTC=0.00s
+14:05:45 GLF201 rc=0 2s peak single-proc VmRSS 1688588 kB; peak RssAnon 114796 kB; peak RssFile 1573792 kB; exit 0 errors=0 maxTC=0.00s
+14:05:47 GLF172 rc=0 2s peak single-proc VmRSS 1417688 kB; peak RssAnon 75648 kB; peak RssFile 1342040 kB; exit 0 errors=0 maxTC=0.00s
+14:05:47 GLF173 rc=0 2s peak single-proc VmRSS 1419736 kB; peak RssAnon 75648 kB; peak RssFile 1344088 kB; exit 0 errors=0 maxTC=0.00s
+14:05:49 GLF254 rc=0 2s peak single-proc VmRSS 1367404 kB; peak RssAnon 78292 kB; peak RssFile 1289112 kB; exit 0 errors=0 maxTC=0.00s
+14:05:49 GLF255 rc=0 2s peak single-proc VmRSS 1366324 kB; peak RssAnon 78288 kB; peak RssFile 1288036 kB; exit 0 errors=0 maxTC=0.00s
+14:05:51 GLF179 rc=0 2s peak single-proc VmRSS 1692216 kB; peak RssAnon 112636 kB; peak RssFile 1579580 kB; exit 0 errors=0 maxTC=0.00s
+14:05:51 GLF180 rc=0 2s peak single-proc VmRSS 1696420 kB; peak RssAnon 115796 kB; peak RssFile 1580624 kB; exit 0 errors=0 maxTC=0.00s
+14:05:54 GLF253 rc=0 3s peak single-proc VmRSS 1694516 kB; peak RssAnon 112660 kB; peak RssFile 1581856 kB; exit 0 errors=0 maxTC=0.00s
+14:05:54 GLF317 rc=0 3s peak single-proc VmRSS 1697052 kB; peak RssAnon 114820 kB; peak RssFile 1582232 kB; exit 0 errors=0 maxTC=0.00s
+14:05:56 GLF252 rc=0 2s peak single-proc VmRSS 1664464 kB; peak RssAnon 112748 kB; peak RssFile 1551716 kB; exit 0 errors=0 maxTC=0.00s
+14:05:56 GLF261 rc=0 2s peak single-proc VmRSS 1671648 kB; peak RssAnon 116892 kB; peak RssFile 1554756 kB; exit 0 errors=0 maxTC=0.00s
+14:05:58 GLF256 rc=0 2s peak single-proc VmRSS 1660212 kB; peak RssAnon 112696 kB; peak RssFile 1547516 kB; exit 0 errors=0 maxTC=0.00s
+14:05:58 GLF257 rc=0 2s peak single-proc VmRSS 1666436 kB; peak RssAnon 114800 kB; peak RssFile 1551636 kB; exit 0 errors=0 maxTC=0.00s
+14:06:00 GLF251 rc=0 2s peak single-proc VmRSS 1665772 kB; peak RssAnon 100260 kB; peak RssFile 1565512 kB; exit 0 errors=0 maxTC=0.00s
+14:06:00 GLF292 rc=0 2s peak single-proc VmRSS 1696980 kB; peak RssAnon 114812 kB; peak RssFile 1582168 kB; exit 0 errors=0 maxTC=0.00s
+14:06:02 GLF282 rc=0 2s peak single-proc VmRSS 1441956 kB; peak RssAnon 78288 kB; peak RssFile 1363668 kB; exit 0 errors=0 maxTC=0.00s
+14:06:02 GLF128 rc=0 2s peak single-proc VmRSS 1442044 kB; peak RssAnon 78188 kB; peak RssFile 1363856 kB; exit 0 errors=0 maxTC=0.00s
+14:06:04 GLF129 rc=0 2s peak single-proc VmRSS 1388516 kB; peak RssAnon 78292 kB; peak RssFile 1310224 kB; exit 0 errors=0 maxTC=0.00s
+14:06:04 GLF131 rc=0 2s peak single-proc VmRSS 1656480 kB; peak RssAnon 112760 kB; peak RssFile 1543720 kB; exit 0 errors=0 maxTC=0.00s
+14:06:06 GLF132 rc=0 2s peak single-proc VmRSS 1407720 kB; peak RssAnon 78292 kB; peak RssFile 1329428 kB; exit 0 errors=0 maxTC=0.00s
+14:06:06 GLF156 rc=0 2s peak single-proc VmRSS 1406856 kB; peak RssAnon 78288 kB; peak RssFile 1328568 kB; exit 0 errors=0 maxTC=0.00s
+GROUPDONE 14:06:06
+ALLDONE 14:06:06
+14:21:20 GLC191b0 rc=0 13s peak single-proc VmRSS 2853460 kB; peak RssAnon 1255560 kB; peak RssFile 1597900 kB; exit 0 errors=0 maxTC=9.57s
+  decl 191.0 9596 ms 7959 products
+14:21:32 GLC273b1 rc=0 12s peak single-proc VmRSS 2956788 kB; peak RssAnon 1356324 kB; peak RssFile 1600464 kB; exit 0 errors=0 maxTC=10.20s
+  decl 273.1 10213 ms 7957 products
+14:21:40 GLC273b2 rc=0 8s peak single-proc VmRSS 2477592 kB; peak RssAnon 876176 kB; peak RssFile 1601416 kB; exit 0 errors=0 maxTC=6.38s
+  decl 273.2 6397 ms 5218 products
+GROUPDONE 14:21:40

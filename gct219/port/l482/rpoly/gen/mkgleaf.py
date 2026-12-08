@@ -290,6 +290,60 @@ def ast_of(n):
     if n == 'NB': return ('sub', ('mul', ('v', B.IDX['z2']), ('sub', ('sub', ('c', 1), B.atom('B1', 2, 1)), B.atom('B2', 2, 1))), ('c', 1))
     if fam_of(n): return B.fam_ast(n)
     return B.parse_explicit(B.defbody(n))
+
+# ---------------- t557u: chunked mirror checks (pR / Y1 families), existing lemmas only ----------------
+CHUNK_FAM = os.environ.get('CHUNK_FAM', 'pRC,Y1C').split(',')
+def chunked(n): return fam_of(n) is not None and n[:3] in CHUNK_FAM
+def chunk_ast(n, j, k):
+    T = [B.M482E(B.UNIT[u]) for u in range(4)]
+    mono = n[3:7]
+    if n.startswith('pRC'):
+        return B.sum5(lambda l: ('mul', B.dl3E(j, k, l), B.KE('pR', mono, None, T, {'j': j, 'k': k, 'l': l})))
+    x = B.uBE(int(n[-1]))
+    return B.sum5(lambda l: B.sum5(lambda m: ('mul', B.dl4E(j, k, l, m), B.KE('Y1', mono, x, T, {'j': j, 'k': k, 'l': l, 'n': m}))))
+def emit_chunks(o, n, en, Pl):
+    from math import lcm as _lcm
+    Tl = "(M482E U1) (M482E U2) (M482E U3) (M482E U4)"
+    if n.startswith('pRC'):
+        o.append(f"def ch_{n} (j k : Fin 5) : E := sum5 fun l => .mul (dl3E j k l) (pRKE{n[3:7]} {Tl} j k l)")
+    else:
+        o.append(f"def ch_{n} (j k : Fin 5) : E := sum5 fun l => sum5 fun n => .mul (dl4E j k l n) (Y1KE{n[3:7]} (uBE {n[-1]}) {Tl} j k l n)")
+    o.append(f"theorem split_{n} : {en} = sum5 fun j => sum5 fun k => ch_{n} j k := rfl")
+    dfull, _ = B.toP(ast_of(n))
+    ch = {}
+    for j in range(5):
+        for k in range(5):
+            d, p = B.toP(chunk_ast(n, j, k)); ch[(j, k)] = (d, p)
+            o.append(f'#eval show IO Unit from do IO.println s!"T {n}.{j}{k} start {{← IO.monoMsNow}}"')
+            o.append(f"def P_{n}_{j}{k} : RK.Poly := {lit(p)}")
+            o.append(f"theorem t_{n}_{j}{k} : RB.toP {NV} (ch_{n} {j} {k}) = some ({d}, P_{n}_{j}{k}) := by decide +kernel")
+            o.append(f'#eval show IO Unit from do IO.println s!"T {n}.{j}{k} end {{← IO.monoMsNow}} products {sum(len(v) for v in [p])}"')
+    L = _lcm(dfull, *[d for d, _ in ch.values()])
+    kk = {jk: L // d for jk, (d, _) in ch.items()}; Mm = L // dfull
+    tot = {}
+    for jk, (d, p) in ch.items():
+        for key_, v in p.items(): tot[key_] = tot.get(key_, 0) + kk[jk] * v
+    tot = {a: b for a, b in tot.items() if b}
+    assert tot == {a: Mm * b for a, b in Pl.items()}, f'chunk sum {n}'
+    cs = ', '.join(f"({lit({0: kk[(j, k)]})}, P_{n}_{j}{k})" for j in range(5) for k in range(5)) + f", ({lit({0: -Mm})}, P_{n})"
+    o.append(f'#eval show IO Unit from do IO.println s!"T {n}.sum start {{← IO.monoMsNow}}"')
+    o.append(f"theorem c_{n} : RF.checkCombF {NV} 64 [{cs}] [] = true := by decide +kernel")
+    o.append(f'#eval show IO Unit from do IO.println s!"T {n}.sum end {{← IO.monoMsNow}} products 0"')
+    o.append(f"theorem zz_{n} (y : ℕ → ℂ) (he : ({en}).eval y = 0) : RK.eval y {NV} P_{n} = 0 := by")
+    o.append(f"  have hs : ({en}).eval y = ∑ j : Fin 5, ∑ k : Fin 5, (ch_{n} j k).eval y := by")
+    o.append(f"    rw [split_{n}, eval_sum5]; simp only [eval_sum5]")
+    o.append(f"  simp only [Fin.sum_univ_five] at hs")
+    for j in range(5):
+        for k in range(5):
+            o.append(f"  obtain ⟨_, q{j}{k}⟩ := RB.toP_sound (x := y) {NV} _ _ _ t_{n}_{j}{k}")
+    o.append(f"  have s := RG.checkCombF_id (x := y) c_{n}")
+    o.append(f"  simp only [List.map_cons, List.map_nil, List.sum_cons, List.sum_nil, RK.eval_cons, RK.eval_nil, RK.monK_zero, mul_one, add_zero,")
+    o.append(f"    Int.ofNat_eq_coe, Int.cast_natCast, Int.cast_negSucc, Nat.cast_ofNat, Nat.cast_one] at s")
+    o.append(f"  simp only [Nat.cast_ofNat, Nat.cast_one] at {' '.join(f'q{j}{k}' for j in range(5) for k in range(5))}")
+    terms = ' + '.join(f"({kk[(j, k)]} : ℂ) * q{j}{k}" for j in range(5) for k in range(5))
+    o.append(f"  have hM : ({Mm} : ℂ) * RK.eval y {NV} P_{n} = 0 := by")
+    o.append(f"    linear_combination (-1 : ℂ) * s + {terms} + (-{L} : ℂ) * hs + ({L} : ℂ) * he")
+    o.append(f"  exact (mul_eq_zero.mp hM).resolve_left (by norm_num)")
 def mirror(o, n, ast):
     en = 'e_' + n
     _, Pl = B.toP(ast)
@@ -297,7 +351,10 @@ def mirror(o, n, ast):
     if n.startswith('Y1C'): o.append(f"def {en} : E := Y1CE{n[3:7]} (uBE {n[-1]}) (M482E U1) (M482E U2) (M482E U3) (M482E U4)")
     elif n[:3] in ('pRC', 'yWC'): o.append(f"def {en} : E := {n[:2]}CE{n[3:7]} (M482E U1) (M482E U2) (M482E U3) (M482E U4)")
     else: o.append(f"def {en} : E := {B.lean(ast)}")
-    o.append(f"theorem k_{n} : chk {NV} {en} P_{n} = true := by decide +kernel")
+    if chunked(n): emit_chunks(o, n, en, Pl)
+    else:
+        o.append(f"theorem k_{n} : chk {NV} {en} P_{n} = true := by decide +kernel")
+        o.append(f"theorem zz_{n} (y : ℕ → ℂ) (he : ({en}).eval y = 0) : RK.eval y {NV} P_{n} = 0 := chk_zero k_{n} he")
     o.append(f"theorem v_{n} : ({en}).eval (yv A1 A2 B1 B2 l p q) = {leanside(n)} := by")
     if fam_of(n):
         u = "uBE_eval, " if n.startswith('Y1C') else ""
@@ -390,7 +447,7 @@ for n in names:
     o.append(f"  have z_{n} : RK.eval {y} {NV} {M}.P_{n} = 0 := chk_zero {M}.k_{n} {hz}")
 for g in orig:
     n, N, zs = combo[g]; bm = bmod_of[g]
-    o.append(f"  have z_{n} : RK.eval {y} {NV} {bm}.P_{n} = 0 := chk_zero {bm}.k_{n} (by rw [{bm}.v_{n} A1 A2 B1 B2 l p q]; exact h_{n})")
+    o.append(f"  have z_{n} : RK.eval {y} {NV} {bm}.P_{n} = 0 := {bm}.zz_{n} {y} (by rw [{bm}.v_{n} A1 A2 B1 B2 l p q]; exact h_{n})")
     if N is None:
         o.append(f"  have h{g} : RK.eval {y} {NV} {D}.G{g} = 0 := z_{n}"); continue
     o.append(f"  have h{g} : RK.eval {y} {NV} {D}.G{g} = 0 := by")
@@ -404,7 +461,12 @@ if LEAF: o.append(f"  exact {P}X.final {y} {' '.join('h%d' % g for g in fdeps)}"
 else: o.append(f"  exact h{target}")
 o.append(f"#print axioms {Lm}.{'leaf' if LEAF else 'fact' + target + '_of_leaf'}")
 o += [f"end {Lm}", ""]; files[Lm] = o
-for nm, lines in files.items(): open(f'{nm}.lean', 'w').write('\n'.join(lines))
+CHANGED = []
+for nm, lines in files.items():
+    txt = '\n'.join(lines)
+    if os.path.exists(f'{nm}.lean') and open(f'{nm}.lean').read() == txt: continue   # t557u: never rewrite an unchanged module (runs read them)
+    CHANGED.append(nm); open(f'{nm}.lean', 'w').write(txt)
+print('changed modules', CHANGED)
 print('modules', len(files), 'orig', len(orig), 'facts', len(facts), 'Dmods', len(dmods), 'batches', sum(v['batches'] for v in fplan.values()))
 json.dump({'D': [f"{D}{i}" for i in range(len(dmods))] + [D], 'M': M, 'B': [f"{P}B{i}" for i in range(len(bmods))], 'facts': {j: allmods[i] for i, j in enumerate(order)},
            'X': (P + 'X') if LEAF else None, 'L': Lm, 'fplan': fplan, 'prod': prod, 'S': SV,

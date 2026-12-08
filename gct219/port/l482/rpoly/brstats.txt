@@ -1,0 +1,71 @@
+  0 pQc10          total    0.5 s  max chunk decl -  module GLB0 RssAnon 0.41 GB
+  1 pQc9           total    1.0 s  max chunk decl -  module GLB0 RssAnon 0.41 GB
+  2 pQc8           total    0.5 s  max chunk decl -  module GLB0 RssAnon 0.41 GB
+  3 pQc7           total    1.4 s  max chunk decl -  module GLB0 RssAnon 0.41 GB
+  4 pQc6           total    1.5 s  max chunk decl -  module GLB1 RssAnon 0.44 GB
+  5 pQc5           total    0.8 s  max chunk decl -  module GLB1 RssAnon 0.44 GB
+  6 pQc4           total    1.6 s  max chunk decl -  module GLB1 RssAnon 0.44 GB
+  7 pQc3           total    1.4 s  max chunk decl -  module GLB1 RssAnon 0.44 GB
+  8 pQc2           total    2.3 s  max chunk decl -  module GLB2 RssAnon 0.64 GB
+  9 pQc1           total    1.0 s  max chunk decl -  module GLB2 RssAnon 0.64 GB
+ 10 pRC0003        total    4.4 s  max chunk decl 0.2 s  module GLB2 RssAnon 0.64 GB
+ 11 pRC0012        total   10.9 s  max chunk decl 0.7 s  module GLB2 RssAnon 0.64 GB
+ 12 pRC0021        total   10.9 s  max chunk decl 0.7 s  module GLB3 RssAnon 1.11 GB
+ 14 pRC0102        total   14.0 s  max chunk decl 0.8 s  module GLB3 RssAnon 1.11 GB
+ 15 pRC0111        total   36.9 s  max chunk decl 2.7 s  module GLB3 RssAnon 1.11 GB
+ 16 pRC0120        total   15.2 s  max chunk decl 1.0 s  module GLB3 RssAnon 1.11 GB
+ 17 pRC0201        total   17.2 s  max chunk decl 1.0 s  module GLB4 RssAnon 1.24 GB
+ 18 pRC0210        total   17.6 s  max chunk decl 1.2 s  module GLB4 RssAnon 1.24 GB
+ 20 pRC1002        total   14.1 s  max chunk decl 0.8 s  module GLB4 RssAnon 1.24 GB
+ 21 pRC1011        total   33.1 s  max chunk decl 2.4 s  module GLB4 RssAnon 1.24 GB
+ 22 pRC1020        total   13.4 s  max chunk decl 0.8 s  module GLB5 RssAnon 1.44 GB
+ 23 pRC1101        total   43.6 s  max chunk decl 2.9 s  module GLB5 RssAnon 1.44 GB
+ 24 pRC1110        total   43.4 s  max chunk decl 2.8 s  module GLB5 RssAnon 1.44 GB
+ 26 pRC2001        total   18.0 s  max chunk decl 1.0 s  module GLB5 RssAnon 1.44 GB
+ 27 pRC2010        total   16.0 s  max chunk decl 1.0 s  module GLB6 RssAnon 0.71 GB
+ 65 R1u0c5         total    0.2 s  max chunk decl -  module GLB6 RssAnon 0.71 GB
+ 66 R1u0c2         total    0.4 s  max chunk decl -  module GLB6 RssAnon 0.71 GB
+ 67 R1u0c1         total    0.2 s  max chunk decl -  module GLB6 RssAnon 0.71 GB
+ 68 R1u1c5         total    0.2 s  max chunk decl -  module GLB7 RssAnon 0.33 GB
+ 69 R1u1c2         total    0.3 s  max chunk decl -  module GLB7 RssAnon 0.33 GB
+ 70 R1u1c1         total    0.2 s  max chunk decl -  module GLB7 RssAnon 0.33 GB
+ 71 R1u2c7         total    0.2 s  max chunk decl -  module GLB7 RssAnon 0.33 GB
+ 72 R1u2c6         total    0.3 s  max chunk decl -  module GLB8 RssAnon 0.67 GB
+ 73 R1u2c5         total    0.2 s  max chunk decl -  module GLB8 RssAnon 0.67 GB
+ 74 Y1C0102_u0     total    6.4 s  max chunk decl 0.5 s  module GLB8 RssAnon 0.67 GB
+ 75 Y1C0111_u0     total   13.9 s  max chunk decl 1.3 s  module GLB8 RssAnon 0.67 GB
+ 76 Y1C0120_u0     total    9.1 s  max chunk decl 1.0 s  module GLB9 RssAnon 0.59 GB
+ 77 Y1C0201_u0     total   10.6 s  max chunk decl 1.0 s  module GLB9 RssAnon 0.59 GB
+ 78 Y1C0210_u0     total   10.0 s  max chunk decl 1.0 s  module GLB9 RssAnon 0.59 GB
+ 80 Y1C1002_u0     total   10.7 s  max chunk decl 0.8 s  module GLB9 RssAnon 0.59 GB
+ 81 Y1C1011_u0     total   16.3 s  max chunk decl 1.6 s  module GLB10 RssAnon 0.82 GB
+ 82 Y1C1020_u0     total    7.9 s  max chunk decl 0.6 s  module GLB10 RssAnon 0.82 GB
+ 83 Y1C1101_u0     total   20.4 s  max chunk decl 2.2 s  module GLB10 RssAnon 0.82 GB
+ 84 Y1C1110_u0     total   19.7 s  max chunk decl 2.1 s  module GLB10 RssAnon 0.82 GB
+ 86 Y1C2001_u0     total    9.3 s  max chunk decl 0.8 s  module GLB11 RssAnon 0.73 GB
+ 87 Y1C2010_u0     total   10.0 s  max chunk decl 1.0 s  module GLB11 RssAnon 0.73 GB
+ 90 Y1C0102_u1     total    7.9 s  max chunk decl 0.7 s  module GLB11 RssAnon 0.73 GB
+ 91 Y1C0111_u1     total   15.7 s  max chunk decl 1.6 s  module GLB11 RssAnon 0.73 GB
+ 92 Y1C0120_u1     total    7.6 s  max chunk decl 0.7 s  module GLB12 RssAnon 0.61 GB
+ 93 Y1C0201_u1     total    8.8 s  max chunk decl 0.8 s  module GLB12 RssAnon 0.61 GB
+ 94 Y1C0210_u1     total    9.1 s  max chunk decl 0.8 s  module GLB12 RssAnon 0.61 GB
+ 96 Y1C1002_u1     total    7.8 s  max chunk decl 0.7 s  module GLB12 RssAnon 0.61 GB
+ 97 Y1C1011_u1     total   15.2 s  max chunk decl 1.5 s  module GLB13 RssAnon 0.83 GB
+ 98 Y1C1020_u1     total    7.3 s  max chunk decl 0.6 s  module GLB13 RssAnon 0.83 GB
+ 99 Y1C1101_u1     total   19.6 s  max chunk decl 2.1 s  module GLB13 RssAnon 0.83 GB
+100 Y1C1110_u1     total   20.4 s  max chunk decl 2.4 s  module GLB13 RssAnon 0.83 GB
+102 Y1C2001_u1     total    8.2 s  max chunk decl 0.8 s  module GLB14 RssAnon 0.56 GB
+103 Y1C2010_u1     total    8.9 s  max chunk decl 0.9 s  module GLB14 RssAnon 0.56 GB
+106 Y1C0003_u2     total    3.0 s  max chunk decl 0.1 s  module GLB14 RssAnon 0.56 GB
+107 Y1C0012_u2     total    5.4 s  max chunk decl 0.4 s  module GLB14 RssAnon 0.56 GB
+108 Y1C0021_u2     total    5.3 s  max chunk decl 0.4 s  module GLB15 RssAnon 0.68 GB
+109 Y1C0030_u2     total    2.7 s  max chunk decl 0.2 s  module GLB15 RssAnon 0.68 GB
+113 Y1C0201_u2     total    8.8 s  max chunk decl 0.8 s  module GLB15 RssAnon 0.68 GB
+114 Y1C0210_u2     total    9.5 s  max chunk decl 0.8 s  module GLB15 RssAnon 0.68 GB
+118 Y1C1101_u2     total   19.7 s  max chunk decl 2.0 s  module GLB16 RssAnon 0.84 GB
+119 Y1C1110_u2     total   21.0 s  max chunk decl 2.4 s  module GLB16 RssAnon 0.84 GB
+120 Y1C2001_u2     total   12.6 s  max chunk decl 1.5 s  module GLB16 RssAnon 0.84 GB
+121 Y1C2010_u2     total   12.8 s  max chunk decl 1.3 s  module GLB16 RssAnon 0.84 GB
+122 NA             total    0.1 s  max chunk decl -  module GLB17 RssAnon 0.30 GB
+123 NB             total    0.1 s  max chunk decl -  module GLB17 RssAnon 0.30 GB
+generators 70 time min/median/max 0.1/8.9/43.6 s max chunk decl 2.9 s module RssAnon max 1.44 GB
